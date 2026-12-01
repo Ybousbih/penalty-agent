@@ -20,7 +20,7 @@ STAGES_PEN = [
     ("+ effectif (continuité)", {"continuity_eta": [0.0, 1.0, 2.0]}),
     ("+ domicile / extérieur", {"venue_mix": [0.0, 0.5, 1.0]}),
     ("+ mois de la rencontre", {"month_tau": [0.0, 30.0, 100.0]}),
-    ("+ écart de niveau", {"dominance_beta": [0.0, 0.25, 0.5, 1.0]}),
+    ("+ écart de niveau", {"dominance_beta": [0.0, 0.5, 1.0, 1.5, 2.0, 3.0]}),
     ("+ xG", {"xg_gamma": [0.0, 0.5, 1.0]}),
 ]
 
