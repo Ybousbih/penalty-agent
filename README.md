@@ -73,7 +73,7 @@ Onglet **Actions → Test sur une période → Run workflow**, puis choisis les 
 | Réglage | Rôle | Défaut |
 |---|---|---|
 | `hours_ahead` | fenêtre des matchs analysés | 36 h |
-| `min_probability` | seuil « fort potentiel » | 0.40 |
+| `min_probability` | seuil « fort potentiel » | 0.35 |
 | `top_n` | nombre max de matchs envoyés | 15 |
 | `previous_season_weight` | poids de la saison dernière | 0.6 (remplacé par l'auto-réglage) |
 | `leagues` | championnats suivis (id API-Football) | ~40 ligues |

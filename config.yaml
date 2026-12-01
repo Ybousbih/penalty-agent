@@ -8,7 +8,7 @@ timezone: Europe/Paris
 hours_ahead: 36
 
 # Seuil « fort potentiel » : probabilité minimale d'au moins 1 penalty
-min_probability: 0.40
+min_probability: 0.35
 
 # Nombre maximum de matchs envoyés sur Telegram
 top_n: 15

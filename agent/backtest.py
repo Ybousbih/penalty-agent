@@ -17,7 +17,7 @@ def _dt(s: str) -> datetime:
 def walk_forward(matches, model_kwargs=None, warmup_days: int = 35, step_days: int = 7,
                  test_days: int | None = None, test_from: datetime | None = None,
                  test_to: datetime | None = None, keep_rows: bool = False,
-                 thresholds=(0.35, 0.40, 0.45, 0.50)) -> dict:
+                 thresholds=(0.30, 0.33, 0.35, 0.38, 0.40, 0.45)) -> dict:
     model_kwargs = model_kwargs or {}
     ms = sorted(matches, key=lambda m: m.kickoff)
     if len(ms) < 200:
@@ -99,10 +99,10 @@ def summarize(rows, thresholds) -> dict:
 
 
 DEFAULT_GRID = {
-    "team_prior": [4.0, 10.0, 25.0],
-    "referee_prior": [4.0, 10.0, 25.0],
+    "team_prior": [10.0, 25.0, 60.0],
+    "referee_prior": [10.0, 25.0, 60.0],
     "prev_season_weight": [0.5, 1.0],
-    "shrink": [0.6, 1.0],
+    "shrink": [0.8, 1.0, 1.25],
 }
 
 
