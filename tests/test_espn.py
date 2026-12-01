@@ -52,4 +52,4 @@ def test_espn_sync_end_to_end(tmp_path):
     s2 = run_sync_espn(Espn(session=fake, sleep=lambda x: None, workers=4), conn, CFG)
     new = fake.calls[n0:]
     assert sum(1 for c in new if c[1] == "summary") == 0
-    assert sum(1 for c in new if c[1] == "scoreboard") <= 3 * 3
+    assert sum(1 for c in new if c[1] == "scoreboard") <= 3 * 10  # seulement les jours récents/à venir

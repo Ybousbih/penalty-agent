@@ -87,12 +87,15 @@ class FakeEspn:
         if slug not in self.slugs.values():
             return FakeResponse({"code": 400, "message": "unknown league"}, {}, status=400)
         if ep == "scoreboard":
-            a, b = params["dates"].split("-")
-            a = datetime.strptime(a, "%Y%m%d").strftime("%Y-%m-%d")
-            b = datetime.strptime(b, "%Y%m%d").strftime("%Y-%m-%d") + "T23:59Z"
-            evs = [ev for s, ev, _ in self.events.values() if s == slug and a <= ev["date"] <= b]
-            return FakeResponse({"leagues": [{"name": f"League {slug}", "season": {"year": 2026}}],
-                                 "events": evs}, {})
+            if "dates" in params:
+                assert "-" not in params["dates"], "ESPN refuse les plages de dates"
+                day = datetime.strptime(params["dates"], "%Y%m%d").strftime("%Y-%m-%d")
+            else:
+                day = now_utc().strftime("%Y-%m-%d")
+            evs = [ev for s, ev, _ in self.events.values() if s == slug and ev["date"][:10] == day]
+            cal = sorted({ev["date"][:10] + "T07:00Z" for s, ev, _ in self.events.values() if s == slug})
+            return FakeResponse({"leagues": [{"name": f"League {slug}", "season": {"year": 2026},
+                                              "calendar": cal}], "events": evs}, {})
         if ep == "summary":
             fid = int(params["event"])
             return FakeResponse(self.events[fid][2], {})

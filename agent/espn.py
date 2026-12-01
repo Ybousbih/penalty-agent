@@ -23,7 +23,7 @@ log = logging.getLogger(__name__)
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 PLAYED = ("FT", "AET", "PEN")
 TERMINAL = PLAYED + ("CANC", "ABD", "AWD")
-HISTORY_MONTHS = 24  # couvre saison en cours + saison précédente (ligues « été » et « année civile »)
+HISTORY_MONTHS = 23  # couvre saison en cours + saison précédente (ligues « été » et « année civile »)
 
 
 class Espn:
@@ -60,8 +60,8 @@ class Espn:
         self.errors += 1
         return None
 
-    def scoreboard(self, slug: str, start: date, end: date):
-        return self.get(f"{slug}/scoreboard", dates=f"{start:%Y%m%d}-{end:%Y%m%d}", limit=1000)
+    def scoreboard(self, slug: str, day: date | None = None):
+        return self.get(f"{slug}/scoreboard", **({"dates": f"{day:%Y%m%d}"} if day else {}))
 
     def summary(self, slug: str, event_id: int):
         return self.get(f"{slug}/summary", event=event_id)
@@ -204,15 +204,6 @@ def referee_from_summary(summ: dict) -> str | None:
 # --------------------------------------------------------------------------
 # Synchronisation
 # --------------------------------------------------------------------------
-def _months(start: date, end: date):
-    y, m = start.year, start.month
-    while (y, m) <= (end.year, end.month):
-        first = date(y, m, 1)
-        nxt = date(y + (m == 12), m % 12 + 1, 1)
-        yield first, nxt - timedelta(days=1)
-        y, m = nxt.year, nxt.month
-
-
 def upsert(conn, slug: str, f: dict):
     conn.execute(
         """INSERT INTO fixtures(id,league_id,season,kickoff,status,home_id,home_name,away_id,away_name,updated_at)
@@ -225,43 +216,73 @@ def upsert(conn, slug: str, f: dict):
     )
 
 
-def sync_league_calendar(espn: Espn, conn, slug: str, today: date) -> dict:
-    info = {"name": None, "events": 0, "ok": True}
-    start = date(today.year, today.month, 1) - timedelta(days=31 * (HISTORY_MONTHS - 1))
-    end = today + timedelta(days=3)
-    known = conn.execute("SELECT 1 FROM leagues WHERE id=?", (slug,)).fetchone()
-    if not known:  # ligue jamais vue : on vérifie d'abord que le slug existe
-        probe = espn.scoreboard(slug, today - timedelta(days=7), today)
-        if probe is None or not (probe.get("leagues") or []):
-            info["ok"] = False
-            return info
-    for m_start, m_end in _months(start, end):
-        key = m_start.strftime("%Y-%m")
-        row = conn.execute("SELECT state FROM month_sync WHERE league_id=? AND month=?", (slug, key)).fetchone()
-        if row and row["state"] == "complete":
+def _calendar_dates(lg: dict) -> set:
+    out = set()
+    for c in lg.get("calendar") or []:
+        if isinstance(c, dict):
+            c = c.get("startDate") or c.get("value") or ""
+        try:
+            out.add(datetime.fromisoformat(str(c).replace("Z", "+00:00")).date())
+        except ValueError:
             continue
-        sb = espn.scoreboard(slug, m_start, min(m_end, end))
+    return out
+
+
+def _store_events(conn, slug: str, sb: dict) -> list[str]:
+    lg = (sb.get("leagues") or [{}])[0]
+    default_season = (lg.get("season") or {}).get("year")
+    statuses = []
+    for ev in sb.get("events") or []:
+        f = parse_event(ev, default_season)
+        if f and f["kickoff"]:
+            upsert(conn, slug, f)
+            statuses.append(f["status"])
+    return statuses
+
+
+def sync_league_calendar(espn: Espn, conn, slug: str, today: date) -> dict:
+    """ESPN n'accepte qu'UNE date par requête : on lit le calendrier de la
+    ligue (jours où il y a des matchs) puis on télécharge ces jours-là."""
+    info = {"name": None, "events": 0, "ok": True, "days": 0}
+    start = today - timedelta(days=HISTORY_MONTHS * 31)
+    end = today + timedelta(days=2)
+    done = {r["month"] for r in conn.execute(
+        "SELECT month FROM month_sync WHERE league_id=? AND state='complete'", (slug,))}
+    cal = set()
+    for probe in (None, today - timedelta(days=180), today - timedelta(days=365), today - timedelta(days=545)):
+        if probe is not None and probe.isoformat() in done and cal:
+            continue
+        sb = espn.get(f"{slug}/scoreboard", **({"dates": f"{probe:%Y%m%d}"} if probe else {}))
         if sb is None:
-            info["ok"] = False
+            if probe is None:
+                info["ok"] = False
+                return info
             continue
         lg = (sb.get("leagues") or [{}])[0]
         info["name"] = info["name"] or lg.get("name")
-        default_season = (lg.get("season") or {}).get("year")
-        statuses = []
-        for ev in sb.get("events") or []:
-            f = parse_event(ev, default_season)
-            if not f or not f["kickoff"]:
+        cal |= _calendar_dates(lg)
+        info["events"] += len(_store_events(conn, slug, sb))
+    if not cal:  # pas de calendrier : tous les jours de la période
+        cal = {start + timedelta(days=i) for i in range((end - start).days + 1)}
+    cal |= {today + timedelta(days=i) for i in range(-3, 3)}  # résultats récents + matchs à venir
+    days = sorted(d for d in cal if start <= d <= end and d.isoformat() not in done)
+
+    def fetch(d):
+        return d, espn.get(f"{slug}/scoreboard", dates=f"{d:%Y%m%d}")
+
+    with ThreadPoolExecutor(max_workers=espn.workers) as pool:
+        for d, sb in pool.map(fetch, days):
+            if sb is None:
                 continue
-            upsert(conn, slug, f)
-            statuses.append(f["status"])
-            info["events"] += 1
-        done = m_end < today - timedelta(days=4) and all(s in TERMINAL + ("PST",) for s in statuses)
-        conn.execute(
-            "INSERT INTO month_sync(league_id,month,state,last_sync) VALUES(?,?,?,?) "
-            "ON CONFLICT(league_id,month) DO UPDATE SET state=excluded.state, last_sync=excluded.last_sync",
-            (slug, key, "complete" if done else "partial", iso(now_utc())),
-        )
-        conn.commit()
+            statuses = _store_events(conn, slug, sb)
+            info["events"] += len(statuses)
+            info["days"] += 1
+            complete = d < today - timedelta(days=4) and all(s in TERMINAL + ("PST",) for s in statuses)
+            conn.execute(
+                "INSERT INTO month_sync(league_id,month,state,last_sync) VALUES(?,?,?,?) "
+                "ON CONFLICT(league_id,month) DO UPDATE SET state=excluded.state, last_sync=excluded.last_sync",
+                (slug, d.isoformat(), "complete" if complete else "partial", iso(now_utc())))
+    conn.commit()
     if info["name"]:
         row = conn.execute("SELECT MAX(season) s FROM fixtures WHERE league_id=?", (slug,)).fetchone()
         conn.execute(

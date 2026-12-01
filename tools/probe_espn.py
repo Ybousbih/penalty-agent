@@ -17,21 +17,26 @@ today = date.today()
 
 print("=== Identifiants de ligues ===")
 for l in cfg["leagues"]:
-    sb = espn.scoreboard(l["espn"], today - timedelta(days=30), today)
+    sb = espn.scoreboard(l["espn"])
     if sb is None:
         print(f"  ❌ {l['espn']:18s} {l['name']}")
         continue
     lg = (sb.get("leagues") or [{}])[0]
     print(f"  ✅ {l['espn']:18s} {l['name']:32s} -> {lg.get('name')} | saison {(lg.get('season') or {}).get('year')} "
-          f"| {len(sb.get('events') or [])} matchs sur 30 j")
+          f"| {len(lg.get('calendar') or [])} jours au calendrier")
 
 print("\n=== Types d'événements (échantillon de matchs terminés) ===")
 types = collections.Counter()
 detail_types = collections.Counter()
 pen_samples, off_samples, keys_seen = [], [], collections.Counter()
 for slug in ("eng.1", "fra.1", "esp.1", "ita.1", "ger.1"):
-    sb = espn.scoreboard(slug, today - timedelta(days=45), today) or {}
-    done = [e for e in sb.get("events", []) if ((e["competitions"][0].get("status") or {}).get("type") or {}).get("completed")]
+    from agent.espn import _calendar_dates
+    lg0 = ((espn.scoreboard(slug) or {}).get("leagues") or [{}])[0]
+    days = sorted(d for d in _calendar_dates(lg0) if today - timedelta(days=40) <= d < today)[-4:]
+    done = []
+    for d in days:
+        sb = espn.scoreboard(slug, d) or {}
+        done += [e for e in sb.get("events", []) if ((e["competitions"][0].get("status") or {}).get("type") or {}).get("completed")]
     for ev in done[:25]:
         s = espn.summary(slug, ev["id"]) or {}
         keys_seen.update(s.keys())
