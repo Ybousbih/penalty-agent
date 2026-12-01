@@ -6,6 +6,8 @@ Il tourne tout seul sur **GitHub Actions** (gratuit). Tu n'as besoin ni d'ordina
 
 ---
 
+> 📘 **Le détail des calculs et de chaque coefficient est dans [MODELE.md](MODELE.md).**
+
 ## Ce que fait l'agent
 
 1. **Collecte** : calendrier, résultats, penalties (marqués, ratés ou arrêtés) et arbitre de chaque match, **saison en cours + saison dernière**. Tout est gardé en mémoire et un match terminé n'est jamais retéléchargé.
@@ -21,7 +23,7 @@ Il tourne tout seul sur **GitHub Actions** (gratuit). Tu n'as besoin ni d'ordina
 
    La saison en cours pèse plus lourd que la saison dernière. Une équipe ou un arbitre avec peu de matchs reste proche de la moyenne, pour éviter de s'emballer sur 2 ou 3 penalties isolés.
 4. **Rapport Telegram** + fichiers CSV et Markdown dans le dossier `reports/` du dépôt.
-5. **Chaque lundi**, un **backtest** : l'agent rejoue les 6 derniers mois « à l'aveugle » et vérifie s'il bat la simple moyenne du championnat. Il teste aussi plusieurs réglages et garde le meilleur.
+5. **Chaque lundi**, un **auto-réglage** : l'agent re-teste chaque coefficient (surface, ancienneté, domicile/extérieur, écart de niveau, effectif, mois, xG…) sur les semaines précédentes, garde ce qui améliore les prédictions et t'envoie le bilan sur Telegram.
 6. **Bilan des picks** : il suit ses propres pronostics et t'indique le taux de réussite réel sur 30 jours.
 7. **Autres paris** donnés pour chaque match :
    - ⚽ **quelle équipe marque sur penalty** (probabilité par équipe, en tenant compte du taux de réussite de ses tireurs), avec un top 5 du jour ;

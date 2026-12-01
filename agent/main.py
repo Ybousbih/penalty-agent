@@ -386,12 +386,12 @@ def cmd_experiment(args) -> int:
     until = _parse_day(args.date_from)
     test_to = _parse_day(args.date_to) + timedelta(days=1, seconds=-1)
     base = dict(cfg.get("model") or {})
-    for k in ("box_gamma", "player_kappa"):
-        base.pop(k, None)
+    base.update(load_params(p["params"])[0])
     log.info("Expérience penalties (%d matchs)…", len(matches))
     pen = run_penalty(matches, base, players, until, test_to, tune_days=args.days, log=log.info)
     log.info("Expérience buts…")
-    goals = run_goals(matches, dict(cfg.get("goal_model") or {}), until, test_to, tune_days=args.days, log=log.info)
+    gbase = load_goal_params(cfg, p["params"])
+    goals = run_goals(matches, gbase, until, test_to, tune_days=args.days, log=log.info)
     md = format_markdown(pen, goals, f"{args.date_from} → {args.date_to}")
     print(md)
     step_summary(md)
@@ -400,7 +400,16 @@ def cmd_experiment(args) -> int:
         with open(args.out, "w", encoding="utf-8") as fh:
             fh.write(md + "\n")
     if args.save:
-        save_params(p["params"], params=pen["params"], goals=goals["params"])
+        save_params(p["params"], params=pen["params"], goals=goals["params"],
+                    skill=pen["table"][-1]["skill"])
+    if args.telegram:
+        last, first = pen["table"][-1], pen["table"][0]
+        changed = {k: v for k, v in pen["params"].items() if base.get(k) != v}
+        text = (f"⚙️ <b>Auto-réglage hebdomadaire</b> ({args.date_from} → {args.date_to})\n"
+                f"Gain vs moyenne : {first['skill']*100:+.2f} % avant → <b>{last['skill']*100:+.2f} %</b> après\n"
+                f"10 % les plus probables : penalty réel {last['top10']*100:.0f} % (prévu {last['top10_pred']*100:.0f} %)\n"
+                + (f"Coefficients modifiés : {changed}" if changed else "Coefficients inchangés."))
+        send_telegram(os.environ.get("TELEGRAM_BOT_TOKEN", ""), os.environ.get("TELEGRAM_CHAT_ID", ""), text)
     return 0
 
 
@@ -446,6 +455,7 @@ def main(argv=None) -> int:
     e.add_argument("--days", type=int, default=56, help="échantillon de réglage avant la période (jours)")
     e.add_argument("--out", help="fichier markdown du rapport")
     e.add_argument("--save", action="store_true", help="enregistrer les réglages finaux")
+    e.add_argument("--telegram", action="store_true", help="envoyer un résumé sur Telegram")
     sub.add_parser("status")
     sub.add_parser("telegram-id")
     args = ap.parse_args(argv)

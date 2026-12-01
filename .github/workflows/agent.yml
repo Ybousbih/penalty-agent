@@ -6,7 +6,7 @@ on:
   workflow_dispatch:          # bouton « Run workflow » pour lancer à la main
     inputs:
       tune:
-        description: "Lancer aussi le backtest + auto-réglage"
+        description: "Lancer aussi l'auto-réglage des coefficients"
         type: boolean
         default: false
 
@@ -46,13 +46,15 @@ jobs:
       - name: Collecte + pronostics + Telegram
         run: python -m agent run
 
-      - name: Backtest + auto-réglage (le lundi, ou à la demande)
+      - name: Auto-réglage des coefficients (le lundi, ou à la demande)
         if: always()
         run: |
           if [ "$(date -u +%u)" = "1" ] || [ "${{ inputs.tune }}" = "true" ]; then
-            python -m agent backtest --tune
+            mkdir -p reports
+            python -m agent experiment --from "$(date -u -d '28 days ago' +%F)" --to "$(date -u -d 'yesterday' +%F)" \
+              --save --telegram --out reports/auto-reglage-hebdo.md
           else
-            echo "Pas de backtest aujourd'hui."
+            echo "Pas d'auto-réglage aujourd'hui."
           fi
 
       - name: Sauvegarder la base de données

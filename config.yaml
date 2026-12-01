@@ -17,20 +17,34 @@ top_n: 15
 top_n_team_penalty: 5   # équipes les plus susceptibles de marquer sur penalty
 top_n_btts: 0           # « les deux équipes marquent » : désactivé (pas meilleur que la moyenne en novembre 2026)
 
-# Réglages du modèle (appris sur les matchs d'avant le 01/11/2026).
-# Remplacés automatiquement par l'auto-réglage du lundi.
+# ------------------------------------------------------------
+# COEFFICIENTS DU MODÈLE PENALTY — voir MODELE.md pour le détail.
+# Réglés sur les 8 semaines avant le 01/11/2026, vérifiés sur novembre 2026
+# (expérience « Expérience coefficients »). Remplacés par l'auto-réglage.
+# ------------------------------------------------------------
 model:
   team_prior: 60          # lissage des équipes (plus grand = plus prudent)
   referee_prior: 25       # lissage des arbitres
-  prev_season_weight: 0.5 # poids de la saison dernière (1 = même poids que la saison en cours)
+  prev_season_weight: 0.5 # saison dernière = 0,5 ; saison en cours = 1 (testé : 0,3 / 0,5 / 0,714 / 1)
+  half_life_days: 365     # ancienneté : un match perd la moitié de son poids en 1 an (testé : aucun / 365 / 180 / 90)
+  box_gamma: 1.0          # présence dans la surface (tirs dans la surface pour / contre)
+  venue_mix: 0.5          # domicile / extérieur : facteurs à moitié séparés selon le lieu
+  dominance_beta: 1.5     # écart de niveau : le favori obtient plus de penalties, l'outsider moins
+  continuity_eta: 0.0     # effectif (changements d'une saison à l'autre) : testé, sans gain -> désactivé
+  month_tau: 0.0          # mois de la rencontre : testé, sans gain -> désactivé
+  xg_gamma: 0.0           # xG : testé, n'apporte rien de plus que la surface -> désactivé
+  player_kappa: 0.0       # absence des joueurs qui obtiennent / concèdent : testé, sans gain -> désactivé
   shrink: 1.25
 
 # Modèle de buts (« l'équipe marque », « les 2 équipes marquent »), réglé avant le 01/11/2026.
 goal_model:
   team_prior: 30
   shrink: 1.0
-  btts_a: 0.199
-  btts_b: 0.6136
+  half_life_days: 180     # testé : aucun / 180 / 90
+  xg_gamma: 0.0           # xG : testé, sans gain
+  venue_mix: 0.0          # domicile / extérieur : testé, dégrade -> désactivé
+  btts_a: 0.2063
+  btts_b: 0.5689
 
 # Source des données :
 #   auto         -> API-Football si ta clé est en plan payant, sinon ESPN (recommandé)
