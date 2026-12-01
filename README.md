@@ -23,6 +23,9 @@ Il tourne tout seul sur **GitHub Actions** (gratuit). Tu n'as besoin ni d'ordina
 4. **Rapport Telegram** + fichiers CSV et Markdown dans le dossier `reports/` du dépôt.
 5. **Chaque lundi**, un **backtest** : l'agent rejoue les 6 derniers mois « à l'aveugle » et vérifie s'il bat la simple moyenne du championnat. Il teste aussi plusieurs réglages et garde le meilleur.
 6. **Bilan des picks** : il suit ses propres pronostics et t'indique le taux de réussite réel sur 30 jours.
+7. **Autres paris** donnés pour chaque match :
+   - ⚽ **quelle équipe marque sur penalty** (probabilité par équipe, en tenant compte du taux de réussite de ses tireurs), avec un top 5 du jour ;
+   - 🎯 **chaque équipe marque-t-elle ?** et 🥅 **les deux équipes marquent** (modèle attaque/défense). Le classement « les deux équipes marquent » est désactivé par défaut (`top_n_btts: 0`), car au test de novembre 2026 il ne faisait pas mieux que la moyenne.
 
 ### Exemple de message
 
@@ -30,6 +33,8 @@ Il tourne tout seul sur **GitHub Actions** (gratuit). Tu n'as besoin ni d'ordina
 1. OM – Lens
    Ligue 1 · mer. 21:00
    🎯 47 % · cote juste 2.13 · moy. ligue 31 %
+   ⚽ Pen. marqué : OM 24 % · Lens 12 %
+   🥅 Les 2 marquent 54 % · dom. marque 78 % · ext. marque 62 %
    👨‍⚖️ Turpin ×1.32 (14 pen. en 31 m.) · OM obtient ×1.25 · Lens concède ×1.10
 ```
 

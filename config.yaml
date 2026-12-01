@@ -15,7 +15,7 @@ top_n: 15
 
 # Sections supplémentaires du message (0 pour masquer)
 top_n_team_penalty: 5   # équipes les plus susceptibles de marquer sur penalty
-top_n_btts: 5           # matchs « les deux équipes marquent » les plus probables
+top_n_btts: 0           # « les deux équipes marquent » : désactivé (pas meilleur que la moyenne en novembre 2026)
 
 # Réglages du modèle (appris sur les matchs d'avant le 01/11/2026).
 # Remplacés automatiquement par l'auto-réglage du lundi.
@@ -29,6 +29,8 @@ model:
 goal_model:
   team_prior: 30
   shrink: 1.0
+  btts_a: 0.199
+  btts_b: 0.6136
 
 # Source des données :
 #   auto         -> API-Football si ta clé est en plan payant, sinon ESPN (recommandé)
