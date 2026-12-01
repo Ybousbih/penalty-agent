@@ -1,0 +1,92 @@
+date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalties_dom;penalties_ext;penalty_oui
+29/11/2026 01:00;Brazilian Serie A;Botafogo;Bahia;Ramon Abatti Abel;21.9;4.56;23.4;1;0;oui
+29/11/2026 02:00;Mexican Liga BBVA MX;Atlas;Toluca;;42.8;2.34;34.9;1;1;oui
+29/11/2026 02:00;Argentine Liga Profesional de Fútbol;Instituto (Córdoba);River Plate;;20.0;5.01;21.9;0;1;oui
+29/11/2026 02:30;MLS;LAFC;St. Louis CITY SC;;21.7;4.62;25.9;1;0;oui
+29/11/2026 04:10;Mexican Liga BBVA MX;América;Monterrey;;29.6;3.37;34.9;0;2;oui
+29/11/2026 05:00;MLS;Portland Timbers;FC Dallas;;26.3;3.81;25.9;1;0;oui
+29/11/2026 06:00;Japanese J.League;Yokohama F. Marinos;FC Tokyo;;18.2;5.49;18.6;0;0;non
+29/11/2026 06:00;Japanese J.League;Mito Hollyhock;V-Varen Nagasaki;;20.5;4.88;18.6;0;0;non
+29/11/2026 07:00;Japanese J.League;Nagoya Grampus;Avispa Fukuoka;;14.3;6.97;18.6;0;0;non
+29/11/2026 07:00;Japanese J.League;Kawasaki Frontale;Gamba Osaka;;15.6;6.41;18.6;0;0;non
+29/11/2026 08:00;Japanese J.League;Machida Zelvia;Tokyo Verdy 1969;;13.2;7.55;18.6;0;0;non
+29/11/2026 11:30;Turkish Super Lig;Çorum FK;Kocaelispor;;18.5;5.41;26.2;0;1;oui
+29/11/2026 12:15;Dutch Eredivisie;ADO Den Haag;FC Utrecht;Serdar Gözübüyük;10.8;9.25;22.5;0;0;non
+29/11/2026 12:30;Italian Serie A;Udinese;Fiorentina;Federico La Penna;17.7;5.65;23.4;0;0;non
+29/11/2026 13:00;English Premier League;Everton;Liverpool;Michael Oliver;6.9;14.60;20.9;0;0;non
+29/11/2026 13:00;English League Championship;Swansea City;Cardiff City;Ruebyn Ricardo;29.1;3.44;18.3;0;0;non
+29/11/2026 13:30;Belgian Pro League;Sint-Truidense;Racing Genk;;27.8;3.60;28.3;0;0;non
+29/11/2026 13:30;German 2. Bundesliga;SpVgg Greuther Fürth;Arminia Bielefeld;;29.1;3.44;26.4;0;0;non
+29/11/2026 13:30;German 2. Bundesliga;TSV Eintracht Braunschweig;VfL Wolfsburg;;26.9;3.71;26.4;0;0;non
+29/11/2026 13:30;German 2. Bundesliga;1. FC Magdeburg;Energie Cottbus;;31.7;3.16;26.4;0;0;non
+29/11/2026 14:00;Danish Superliga;Lyngby Boldklub;Viborg FF;;27.1;3.70;24.1;0;0;non
+29/11/2026 14:00;Danish Superliga;Randers FC;AC Horsens;;27.5;3.63;24.1;0;0;non
+29/11/2026 14:00;Spanish LALIGA;Valencia;Osasuna;Javier Alberola Rojas;32.2;3.11;28.1;0;0;non
+29/11/2026 14:00;Spanish LALIGA 2;Granada;Ceuta;;26.1;3.83;26.3;2;0;oui
+29/11/2026 14:00;Turkish Super Lig;Eyupspor;Istanbul Basaksehir;;23.6;4.24;26.2;0;0;non
+29/11/2026 14:30;Norwegian Eliteserien;Fredrikstad;Aalesund;;20.4;4.91;27.4;1;1;oui
+29/11/2026 14:30;Dutch Eredivisie;Fortuna Sittard;Heerenveen;Jannick van der Laan;12.6;7.94;22.5;0;0;non
+29/11/2026 14:30;Dutch Eredivisie;Feyenoord Rotterdam;Ajax Amsterdam;Allard Lindhout;17.0;5.88;22.5;1;0;oui
+29/11/2026 14:30;Austrian Bundesliga;SV Josko Ried;TSV Hartberg;;26.4;3.79;27.0;0;0;non
+29/11/2026 14:30;Austrian Bundesliga;SK Sturm Graz;WSG Swarovski Tirol;;36.9;2.71;27.0;0;1;oui
+29/11/2026 15:00;Swedish Allsvenskan;Degerfors IF;Örgryte IS;;29.7;3.37;21.1;0;0;non
+29/11/2026 15:00;Swedish Allsvenskan;Malmö FF;IF Brommapojkarna;;16.1;6.20;21.1;0;0;non
+29/11/2026 15:00;Swedish Allsvenskan;Kalmar FF;AIK;;16.2;6.18;21.1;0;0;non
+29/11/2026 15:00;Swedish Allsvenskan;IFK Göteborg;IK Sirius;;36.5;2.74;21.1;0;0;non
+29/11/2026 15:00;Swedish Allsvenskan;Halmstads BK;Mjällby AIF;;14.1;7.10;21.1;0;0;non
+29/11/2026 15:00;Swedish Allsvenskan;IF Elfsborg;GAIS;;17.6;5.69;21.1;1;0;oui
+29/11/2026 15:00;Swedish Allsvenskan;Djurgården;BK Häcken;;11.0;9.09;21.1;0;0;non
+29/11/2026 15:00;Swedish Allsvenskan;Västerås SK;Hammarby IF;;27.4;3.65;21.1;0;0;non
+29/11/2026 15:00;Italian Serie A;Sassuolo;Napoli;Marco Guida;22.9;4.36;23.4;0;0;non
+29/11/2026 15:00;French Ligue 1;AJ Auxerre;Marseille;François Letexier;27.7;3.61;27.9;0;1;oui
+29/11/2026 15:00;Italian Serie B;Sudtirol;Mantova;;19.1;5.24;22.0;1;1;oui
+29/11/2026 15:00;Italian Serie B;Modena;Padova;;22.1;4.53;22.0;0;0;non
+29/11/2026 15:05;English Premier League;Sunderland;Tottenham Hotspur;Peter Bankes;16.0;6.24;20.9;0;0;non
+29/11/2026 15:05;English Premier League;Fulham;AFC Bournemouth;Stuart Attwell;22.4;4.46;20.9;1;0;oui
+29/11/2026 15:05;English Premier League;Crystal Palace;Hull City;Jarred Gillett;25.5;3.92;20.9;0;0;non
+29/11/2026 15:05;English Premier League;Brighton & Hove Albion;Newcastle United;Simon Hooper;24.0;4.17;20.9;0;1;oui
+29/11/2026 15:30;German Bundesliga;SC Freiburg;RB Leipzig;Benjamin Brand;14.2;7.03;26.5;1;1;oui
+29/11/2026 16:00;Danish Superliga;F.C. København;FC Midtjylland;;28.8;3.48;24.1;0;0;non
+29/11/2026 16:00;Scottish Premiership;Heart of Midlothian;Celtic;;26.9;3.71;27.8;0;0;non
+29/11/2026 16:00;Belgian Pro League;Antwerp;Anderlecht;;32.8;3.05;28.3;0;0;non
+29/11/2026 16:00;Greek Super League;Atromitos;Panathinaikos;;34.1;2.93;28.9;0;1;oui
+29/11/2026 16:15;Spanish LALIGA 2;Mallorca;Castellón;;28.6;3.50;26.3;0;0;non
+29/11/2026 16:15;Spanish LALIGA;Deportivo;Barcelona;Isidro Díaz de Mera;19.4;5.16;28.1;0;0;non
+29/11/2026 16:30;Greek Super League;OFI Crete;Levadiakos;;28.3;3.53;28.9;0;0;non
+29/11/2026 16:45;Dutch Eredivisie;PEC Zwolle;AZ Alkmaar;Marc Nagtegaal;27.6;3.63;22.5;0;0;non
+29/11/2026 16:45;Dutch Keuken Kampioen Divisie;Roda JC Kerkrade;De Graafschap;;21.1;4.74;23.3;0;0;non
+29/11/2026 17:00;Norwegian Eliteserien;IK Start;Sarpsborg FK;;36.1;2.77;27.4;0;0;non
+29/11/2026 17:00;Norwegian Eliteserien;SK Brann;Kristiansund BK;;39.6;2.52;27.4;0;0;non
+29/11/2026 17:00;Norwegian Eliteserien;Sandefjord;Tromso;;20.6;4.87;27.4;0;0;non
+29/11/2026 17:00;Austrian Bundesliga;RB Salzburg;LASK Linz;;26.1;3.83;27.0;0;0;non
+29/11/2026 17:00;Turkish Super Lig;Fenerbahce;Erzurum BB;;21.5;4.66;26.2;0;0;non
+29/11/2026 17:15;French Ligue 1;Toulouse;Stade Rennais;Guillaume Paradis;25.5;3.92;27.9;1;1;oui
+29/11/2026 17:15;Italian Serie B;Sampdoria;Cremonese;;20.2;4.94;22.0;0;0;non
+29/11/2026 17:30;English Premier League;Arsenal;Manchester City;John Brooks;18.7;5.34;20.9;0;0;non
+29/11/2026 17:30;German Bundesliga;TSG Hoffenheim;FC Augsburg;Matthias Jöllenbeck;42.6;2.35;26.5;0;0;non
+29/11/2026 18:00;Danish Superliga;Silkeborg IF;AGF;;24.7;4.05;24.1;0;1;oui
+29/11/2026 18:00;Italian Serie A;AS Roma;Monza;Giuseppe Collu;22.7;4.40;23.4;0;0;non
+29/11/2026 18:00;Greek Super League;Aris;Olympiacos;;25.3;3.96;28.9;0;0;non
+29/11/2026 18:30;Belgian Pro League;Standard Liege;Club Brugge;;27.0;3.71;28.3;0;0;non
+29/11/2026 18:30;Spanish LALIGA;Celta Vigo;Villarreal;Jon González Esteban;28.1;3.56;28.1;0;1;oui
+29/11/2026 18:30;Spanish LALIGA 2;Cádiz;Córdoba;;21.4;4.66;26.3;0;0;non
+29/11/2026 19:00;Portuguese Primeira Liga;Gil Vicente;Estoril;Anzhony Rodrigues;33.6;2.98;29.4;0;0;non
+29/11/2026 19:15;Norwegian Eliteserien;Viking FK;Vålerenga;;41.8;2.39;27.4;0;0;non
+29/11/2026 19:15;Belgian Pro League;Union St.-Gilloise;KAA Gent;;23.7;4.21;28.3;0;0;non
+29/11/2026 19:30;German Bundesliga;Borussia Dortmund;Bayer Leverkusen;Daniel Schlager;20.4;4.90;26.5;0;0;non
+29/11/2026 19:30;Italian Serie B;Arezzo;Pisa;;21.6;4.62;22.0;0;0;non
+29/11/2026 20:00;Brazilian Serie A;Vitória;Santos;Wilton Sampaio;30.1;3.32;23.4;0;1;oui
+29/11/2026 20:00;Brazilian Serie A;Coritiba;Flamengo;Fernando de Salles Nascimento;17.1;5.85;23.4;0;1;oui
+29/11/2026 20:00;Dutch Eredivisie;NEC Nijmegen;FC Twente;Sander Van der Eijk;23.3;4.29;22.5;0;0;non
+29/11/2026 20:00;Greek Super League;AEK Athens;PAOK;;31.9;3.14;28.9;0;0;non
+29/11/2026 20:45;Italian Serie A;Como;Juventus;Maurizio Mariani;18.7;5.35;23.4;0;0;non
+29/11/2026 20:45;French Ligue 1;Lyon;AS Monaco;Jérôme Brisard;11.0;9.11;27.9;0;0;non
+29/11/2026 21:00;Spanish LALIGA;Real Sociedad;Sevilla;Carlos Muñiz Muñoz;27.9;3.59;28.1;0;0;non
+29/11/2026 21:00;Spanish LALIGA 2;Almería;Sporting Gijón;;34.0;2.94;26.3;0;0;non
+29/11/2026 21:00;Argentine Liga Profesional de Fútbol;Rosario Central;Barracas Central;;15.4;6.50;21.9;0;0;non
+29/11/2026 21:30;Portuguese Primeira Liga;FC Porto;Sporting CP;João Pinheiro;29.5;3.39;29.4;0;0;non
+29/11/2026 22:30;Brazilian Serie A;Mirassol;Athletico-PR;Savio Pereira Sampaio;31.2;3.20;23.4;0;0;non
+29/11/2026 22:30;Brazilian Serie A;Internacional;Red Bull Bragantino;Rodrigo Pereira de Lima;29.3;3.41;23.4;0;0;non
+29/11/2026 22:30;Brazilian Serie A;Corinthians;Grêmio;Davi de Oliveira Lacerda;19.1;5.24;23.4;0;0;non
+29/11/2026 23:30;Brazilian Serie A;Atlético-MG;Vasco da Gama;Rafael Klein;13.2;7.56;23.4;0;0;non
+30/11/2026 00:30;Argentine Liga Profesional de Fútbol;Boca Juniors;Gimnasia La Plata;;25.0;4.00;21.9;0;0;non
