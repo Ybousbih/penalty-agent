@@ -1,6 +1,6 @@
 🔬 <b>Avant / après (surface + joueurs)</b>
 Réglages : surface γ=1.0, joueurs κ=0.0, lissage équipes=60
-• Gain vs moyenne de la ligue (Brier) : 0.3 % → <b>0.5 %</b>
+• Gain vs moyenne de la ligue (Brier) : 0.4 % → <b>0.5 %</b>
 • 10 % les plus probables : penalty réel : 41.7 % → <b>38.9 %</b>
 • Matchs ≥33 % : 68 matchs à 46 % → <b>90 matchs à 38 %</b>
 • Matchs ≥35 % : 43 matchs à 47 % → <b>61 matchs à 39 %</b>
@@ -24,15 +24,15 @@ Gain de précision vs « moyenne de la ligue » : +0.5 % (Brier)
 • ≥35 % : 61 matchs, penalty dans 39 % → rentable si cote moyenne > 2.54
 • ≥38 % : 33 matchs, penalty dans 33 % → rentable si cote moyenne > 3.00
 • ≥40 % : 21 matchs, penalty dans 38 % → rentable si cote moyenne > 2.62 (échantillon trop petit)
-• ≥45 % : 7 matchs, penalty dans 57 % → rentable si cote moyenne > 1.75 (échantillon trop petit)
+• ≥45 % : 6 matchs, penalty dans 67 % → rentable si cote moyenne > 1.50 (échantillon trop petit)
 
 <b>⚽ Équipe qui marque sur penalty</b> (2166 prédictions)
 Réalisé dans 11 % des cas · gain vs moyenne : +0.8 %
 10 % les plus probables : réalisé 20 % (prévu 22 %)
 • prévu 0-20 % : 10 % → 10 % (2046)
 • prévu 20-30 % : 23 % → 25 % (100)
-• prévu 30-40 % : 33 % → 12 % (17)
-• prévu 40-50 % : 41 % → 0 % (2)
+• prévu 30-40 % : 34 % → 11 % (18)
+• prévu 40-50 % : 41 % → 0 % (1)
 • prévu 50-100 % : 52 % → 0 % (1)
 • ≥15 % : 351 paris, réussite 20 % → rentable si cote moy. > 4.94
 • ≥20 % : 120 paris, réussite 22 % → rentable si cote moy. > 4.44
@@ -97,13 +97,13 @@ Réalisé dans 54 % des cas · gain vs moyenne : +0.1 %
 <b>Les 30 matchs les plus probables</b> : penalty dans 11/30
 ❌ 60 % · 05/11 Benfica – Lech Poznan (UEFA Europa League) · 0-0 pen.
 ❌ 48 % · 07/11 Sporting CP – Moreirense (Portuguese Primeira Liga) · 0-0 pen.
-❌ 47 % · 20/11 Bayern Munich – FC Cologne (German Bundesliga) · 0-0 pen.
 ✅ 46 % · 22/11 Panathinaikos – OFI Crete (Greek Super League) · 1-1 pen.
 ✅ 46 % · 26/11 Toluca – Atlas (Mexican Liga BBVA MX) · 1-0 pen.
 ✅ 46 % · 28/11 Paris Saint-Germain – Lorient (French Ligue 1) · 0-1 pen.
 ✅ 45 % · 26/11 Union St.-Gilloise – Lech Poznan (UEFA Europa League) · 1-0 pen.
-❌ 44 % · 22/11 Trabzonspor – Eyupspor (Turkish Super Lig) · 0-0 pen.
+❌ 44 % · 20/11 Bayern Munich – FC Cologne (German Bundesliga) · 0-0 pen.
 ✅ 44 % · 22/11 Barcelona – Villarreal (Spanish LALIGA) · 1-0 pen.
+❌ 44 % · 22/11 Trabzonspor – Eyupspor (Turkish Super Lig) · 0-0 pen.
 ✅ 43 % · 02/11 Benfica – Alverca (Portuguese Primeira Liga) · 1-0 pen.
 ✅ 42 % · 28/11 Al Ahli – Al Taawoun (Saudi Pro League) · 1-0 pen.
 ❌ 42 % · 28/11 Real Madrid – Alavés (Spanish LALIGA) · 0-0 pen.
@@ -128,8 +128,8 @@ Réalisé dans 54 % des cas · gain vs moyenne : +0.1 %
 
 <b>⚽ Les 30 équipes jugées les plus susceptibles de marquer sur penalty</b> : réussi 4/30
 ❌ 52 % · 05/11 <b>Benfica</b> (Benfica – Lech Poznan)
-❌ 41 % · 20/11 <b>Bayern Munich</b> (Bayern Munich – FC Cologne)
 ❌ 41 % · 07/11 <b>Sporting CP</b> (Sporting CP – Moreirense)
+❌ 38 % · 20/11 <b>Bayern Munich</b> (Bayern Munich – FC Cologne)
 ❌ 36 % · 22/11 <b>Panathinaikos</b> (Panathinaikos – OFI Crete)
 ❌ 35 % · 22/11 <b>Barcelona</b> (Barcelona – Villarreal)
 ✅ 35 % · 02/11 <b>Benfica</b> (Benfica – Alverca)
@@ -154,8 +154,8 @@ Réalisé dans 54 % des cas · gain vs moyenne : +0.1 %
 ❌ 29 % · 28/11 <b>Frosinone</b> (Frosinone – Parma)
 ❌ 29 % · 05/11 <b>FC Lugano</b> (FC Lugano – Kauno Zalgiris)
 ❌ 28 % · 01/11 <b>Trabzonspor</b> (Trabzonspor – Gaziantep FK)
-❌ 27 % · 27/11 <b>Al Qadsiah</b> (Al Qadsiah – Al Fayha)
 ❌ 27 % · 07/11 <b>Paris Saint-Germain</b> (Paris Saint-Germain – Troyes)
+❌ 27 % · 27/11 <b>Al Qadsiah</b> (Al Qadsiah – Al Fayha)
 ✅ 27 % · 02/11 <b>Cruz Azul</b> (Cruz Azul – León)
 
 <b>🥅 Les 30 matchs jugés les plus probables pour « les deux équipes marquent »</b> : réussi 20/30
