@@ -234,7 +234,7 @@ def _calendar_dates(lg: dict) -> set:
                     walk(c["entries"])
                     continue
                 a, b = parse(c.get("startDate") or c.get("value") or ""), parse(c.get("endDate") or "")
-                if a and b and 0 <= (b - a).days <= 150:
+                if a and b and 0 <= (b - a).days <= 400:
                     out.update(a + timedelta(days=i) for i in range((b - a).days + 1))
                 elif a:
                     out.add(a)
