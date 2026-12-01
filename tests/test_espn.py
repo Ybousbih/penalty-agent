@@ -47,6 +47,19 @@ def test_espn_sync_end_to_end(tmp_path):
         got = (r["home_pens"], r["away_pens"], r["home_pen_goals"], r["away_pen_goals"],
                r["home_goals"], r["away_goals"], r["referee"])
         assert got == truth[r["id"]], (r["id"], got, truth[r["id"]])
+    # commentaire : tirs dans la surface, penalties détaillés, compositions
+    truth_box = {m.fixture_id: (m.home_box, m.away_box) for m in matches}
+    for r in conn.execute("SELECT fixture_id, side, box_shots FROM match_stats").fetchall():
+        assert r["box_shots"] == truth_box[r["fixture_id"]][0 if r["side"] == "home" else 1]
+    n_pen = conn.execute("SELECT COUNT(*) n, SUM(scored) s FROM pen_events WHERE taker IS NOT NULL").fetchone()
+    assert n_pen["n"] == sum(m.home_pens + m.away_pens for m in matches)
+    assert n_pen["s"] == sum(m.home_pen_goals + m.away_pen_goals for m in matches)
+    assert conn.execute("SELECT COUNT(*) FROM appearances").fetchone()[0] == 12 * 2 * len(matches)
+    from agent.players import PlayerData
+    pdata = PlayerData.load(conn, ["aaa.1", "bbb.1"])
+    t = matches[-1].home_id
+    pres = pdata.presence(t, "2099-01-01T00:00:00+00:00")
+    assert f"p{t} 10" in pres and f"p{t} 13" not in pres
     upcoming = conn.execute("SELECT COUNT(*) n FROM fixtures WHERE status='NS'").fetchone()
     assert upcoming["n"] > 0
     # 2e passage : les mois terminés et les matchs déjà analysés ne sont pas retéléchargés

@@ -22,15 +22,18 @@ def _dt(s: str) -> datetime:
 def load_matches(conn, league_ids) -> list[Match]:
     q = ",".join("?" * len(league_ids))
     rows = conn.execute(
-        f"""SELECT id,league_id,season,kickoff,home_id,away_id,referee,home_pens,away_pens,
-                   home_pen_goals,away_pen_goals,home_goals,away_goals
-            FROM fixtures WHERE events_state=1 AND status IN ('FT','AET','PEN')
-              AND league_id IN ({q})""",
+        f"""SELECT f.id,league_id,season,kickoff,home_id,away_id,referee,home_pens,away_pens,
+                   home_pen_goals,away_pen_goals,home_goals,away_goals,
+                   sh.box_shots AS home_box, sa.box_shots AS away_box
+            FROM fixtures f
+            LEFT JOIN match_stats sh ON sh.fixture_id=f.id AND sh.side='home'
+            LEFT JOIN match_stats sa ON sa.fixture_id=f.id AND sa.side='away'
+            WHERE events_state=1 AND status IN ('FT','AET','PEN') AND league_id IN ({q})""",
         list(league_ids),
     ).fetchall()
     return [Match(r["id"], r["league_id"], r["season"], r["kickoff"], r["home_id"], r["away_id"],
                   r["referee"], r["home_pens"], r["away_pens"], r["home_pen_goals"], r["away_pen_goals"],
-                  r["home_goals"], r["away_goals"]) for r in rows]
+                  r["home_goals"], r["away_goals"], r["home_box"], r["away_box"]) for r in rows]
 
 
 def upcoming(conn, league_ids, hours_ahead: float):
@@ -46,10 +49,13 @@ def upcoming(conn, league_ids, hours_ahead: float):
     ).fetchall()
 
 
-def predict_rows(model: PenaltyModel, rows, goal_model=None) -> list[dict]:
+def predict_rows(model: PenaltyModel, rows, goal_model=None, players=None) -> list[dict]:
     out = []
     for r in rows:
-        p = model.predict(r["league_id"], r["home_id"], r["away_id"], r["referee"])
+        ph = players.presence(r["home_id"], r["kickoff"]) if players else None
+        pa = players.presence(r["away_id"], r["kickoff"]) if players else None
+        p = model.predict(r["league_id"], r["home_id"], r["away_id"], r["referee"], ph, pa)
+        p.factors["players"] = player_notes(model, r, ph, pa)
         g = goal_model.predict(r["league_id"], r["home_id"], r["away_id"]) if goal_model else None
         out.append({"row": r, "pred": p, "goals": g})
     out.sort(key=lambda x: x["pred"].prob, reverse=True)
@@ -88,6 +94,33 @@ def _surname(name: str | None) -> str:
     if not name:
         return "?"
     return name.split(",")[0].strip()
+
+
+def _short(name: str) -> str:
+    parts = (name or "").split()
+    return parts[-1].capitalize() if parts else "?"
+
+
+def player_notes(model, r, ph, pa) -> str:
+    """Ex. « 👤 Tireur Lyon : Lacazette 7/8 · obtient : Fofana (3) · Brest concède : Lees-Melou (2) »"""
+    if getattr(model, "players", None) is None:
+        return ""
+    bits = []
+    for team, name, present, opp_team, opp_present in ((r["home_id"], r["home_name"], ph, r["away_id"], pa),
+                                                      (r["away_id"], r["away_name"], pa, r["home_id"], ph)):
+        mt = model.main_taker(team, present)
+        dr = model.top_player(model.drawn_by, team, present)
+        sub = []
+        if mt and mt[1] >= 1.5:
+            sub.append(f"tireur {_short(mt[0])} {mt[2]:.0f}/{mt[1]:.0f}")
+        if dr and dr[1] >= 1.5:
+            sub.append(f"obtient {_short(dr[0])} ({dr[1]:.0f})")
+        cc = model.top_player(model.conceded_by, opp_team, opp_present)
+        if cc and cc[1] >= 1.5:
+            sub.append(f"face à {_short(cc[0])} qui concède ({cc[1]:.0f})")
+        if sub:
+            bits.append(f"{html.escape(name, quote=False)} : " + ", ".join(sub))
+    return " | ".join(bits)
 
 
 def explain(x) -> str:
@@ -143,6 +176,7 @@ def format_telegram(preds, cfg, summary, record, n_matches: int, tz: ZoneInfo,
                f"{x['goals'].prob_home_scores*100:.0f} % · ext. marque {x['goals'].prob_away_scores*100:.0f} %\n"
                if x.get("goals") else "")
             + f"   {explain(x)}"
+            + (f"\n   👤 {p.factors['players']}" if p.factors.get("players") else "")
         )
     blocks += extra_sections(preds, cfg, tz)
     foot = ["💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste."]

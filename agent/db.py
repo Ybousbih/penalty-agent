@@ -39,6 +39,18 @@ CREATE TABLE IF NOT EXISTS month_sync(  -- source ESPN : mois déjà télécharg
     league_id TEXT, month TEXT, state TEXT, last_sync TEXT,
     PRIMARY KEY(league_id, month)
 );
+CREATE TABLE IF NOT EXISTS match_stats(   -- stats d'équipe par match (commentaire + boxscore)
+    fixture_id INTEGER, side TEXT, box_shots INTEGER, shots REAL, corners REAL,
+    possession REAL, crosses REAL, PRIMARY KEY(fixture_id, side)
+);
+CREATE TABLE IF NOT EXISTS pen_events(    -- penalties détaillés : qui obtient, qui concède, qui tire
+    fixture_id INTEGER, side TEXT, idx INTEGER, winner TEXT, conceder TEXT, taker TEXT,
+    scored INTEGER, handball INTEGER, PRIMARY KEY(fixture_id, side, idx)
+);
+CREATE TABLE IF NOT EXISTS appearances(   -- joueurs ayant joué chaque match
+    fixture_id INTEGER, side TEXT, player TEXT, starter INTEGER, PRIMARY KEY(fixture_id, side, player)
+);
+CREATE INDEX IF NOT EXISTS ix_app_fix ON appearances(fixture_id);
 CREATE TABLE IF NOT EXISTS picks(
     fixture_id INTEGER PRIMARY KEY,
     created_at TEXT,

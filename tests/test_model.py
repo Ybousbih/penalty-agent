@@ -98,3 +98,11 @@ def test_platt_recalibration():
     assert 0.3 < b < 0.75
     gm = GoalModel(btts_a=a, btts_b=b)
     assert abs(gm.calibrate_btts(0.75) - 0.625) < 0.04
+
+
+def test_box_presence_improves_synthetic():
+    matches, _ = make_world(seed=7)
+    r0 = walk_forward(matches, {"team_prior": 25}, step_days=14)
+    r1 = walk_forward(matches, {"team_prior": 25, "box_gamma": 1.0}, step_days=14)
+    print("skill sans surface", round(r0["skill"], 4), "avec surface", round(r1["skill"], 4))
+    assert r1["skill"] > r0["skill"]

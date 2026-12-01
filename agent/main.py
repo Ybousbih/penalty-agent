@@ -20,6 +20,7 @@ import yaml
 from .api import ApiFootball
 from .backtest import format_extra, format_report, tune, tune_goals, walk_forward
 from .goals import GoalModel
+from .players import PlayerData
 from datetime import datetime, timedelta, timezone
 
 from .collect import run_sync
@@ -170,9 +171,10 @@ def cmd_run(args) -> int:
     else:
         kwargs = dict(cfg.get("model") or {})
         kwargs.update(params)  # réglages issus du dernier auto-réglage, s'il existe
-        model = PenaltyModel(**kwargs).fit(matches)
+        players = PlayerData.load(conn, ids)
+        model = PenaltyModel(**kwargs).fit(matches, players)
         goal_model = GoalModel(**load_goal_params(cfg, p["params"])).fit(matches)
-        preds = predict_rows(model, rows, goal_model)
+        preds = predict_rows(model, rows, goal_model, players)
         save_picks(conn, preds, cfg["min_probability"])
         text = format_telegram(preds, cfg, summary, picks_record(conn), len(matches), tz, note)
         csv_path, md_path = write_files(preds, p["reports"], tz, cfg["min_probability"])
@@ -196,8 +198,15 @@ def cmd_backtest(args) -> int:
     if args.tune:
         until = _parse_day(args.until) if args.until else None
         text = ""
-        if args.what in ("all", "penalty"):
-            res = tune(matches, test_days=args.days, until=until)
+        if args.what in ("all", "penalty", "features"):
+            from .backtest import FEATURE_GRID
+            if args.what == "features":  # facteurs surface + joueurs, autres réglages conservés
+                base = dict(cfg.get("model") or {})
+                base.update(load_params(p["params"])[0])
+                res = tune(matches, grid=FEATURE_GRID, test_days=args.days, until=until, base=base,
+                           players=PlayerData.load(conn, league_keys(cfg)))
+            else:
+                res = tune(matches, test_days=args.days, until=until)
             if not res["ok"]:
                 text = f"Backtest impossible : {res['reason']}"
             else:
@@ -205,7 +214,7 @@ def cmd_backtest(args) -> int:
                 text = format_report(res["result"]) + f"\n\n⚙️ Réglages retenus : {res['params']}"
                 if until:
                     text = text.replace("<b>Backtest</b>", f"<b>Auto-réglage (matchs avant le {args.until})</b>", 1)
-        if args.what in ("all", "goals"):
+        if args.what in ("all", "goals") and args.what != "features":
             g = tune_goals(matches, test_days=args.days, until=until)
             if g["ok"]:
                 save_params(p["params"], goals=g["params"])
@@ -215,11 +224,20 @@ def cmd_backtest(args) -> int:
         params.update(load_params(p["params"])[0])
         t_from = _parse_day(args.date_from) if args.date_from else None
         t_to = _parse_day(args.date_to) + timedelta(days=1, seconds=-1) if args.date_to else None
+        players = PlayerData.load(conn, league_keys(cfg))
         res = walk_forward(matches, params, test_days=None if t_from else args.days,
                            test_from=t_from, test_to=t_to, keep_rows=True,
-                           goal_kwargs=load_goal_params(cfg, p["params"]))
+                           goal_kwargs=load_goal_params(cfg, p["params"]), players=players)
+        compare_txt = ""
+        if args.compare and res.get("ok"):
+            old = {k: v for k, v in params.items() if k not in ("box_gamma", "player_kappa")}
+            r0 = walk_forward(matches, old, test_from=t_from, test_to=t_to,
+                              goal_kwargs=load_goal_params(cfg, p["params"]))
+            compare_txt = format_compare(r0, res, params)
         title = f" du {args.date_from} au {args.date_to}" if t_from else ""
         text = format_report(res).replace("<b>Backtest</b>", f"<b>Backtest{title}</b>", 1)
+        if compare_txt:
+            text = compare_txt + "\n\n" + text
         if res.get("ok"):
             if res.get("extra"):
                 text += "\n\n" + format_extra(res)
@@ -233,6 +251,27 @@ def cmd_backtest(args) -> int:
     if not args.no_telegram:
         send_telegram(os.environ.get("TELEGRAM_BOT_TOKEN", ""), os.environ.get("TELEGRAM_CHAT_ID", ""), text)
     return 0
+
+
+def format_compare(r0, r1, params) -> str:
+    def line(label, a, b, pct=True):
+        f = (lambda v: f"{v*100:.1f} %") if pct else (lambda v: f"{v:.4f}")
+        return f"• {label} : {f(a)} → <b>{f(b)}</b>"
+    lines = ["🔬 <b>Avant / après (surface + joueurs)</b>",
+             f"Réglages : surface γ={params.get('box_gamma', 0)}, joueurs κ={params.get('player_kappa', 0)}, "
+             f"lissage équipes={params.get('team_prior')}",
+             line("Gain vs moyenne de la ligue (Brier)", r0["skill"], r1["skill"]),
+             line("10 % les plus probables : penalty réel", r0["top10"]["hit_rate"], r1["top10"]["hit_rate"])]
+    p0 = {p["threshold"]: p for p in r0["picks"]}
+    for p in r1["picks"]:
+        if p["threshold"] in (0.33, 0.35) and p["threshold"] in p0:
+            a = p0[p["threshold"]]
+            lines.append(f"• Matchs ≥{p['threshold']*100:.0f} % : {a['n']} matchs à {a['hit_rate']*100:.0f} % → "
+                         f"<b>{p['n']} matchs à {p['hit_rate']*100:.0f} %</b>")
+    e0, e1 = (r0.get("extra") or {}).get("team_pen_goal"), (r1.get("extra") or {}).get("team_pen_goal")
+    if e0 and e1:
+        lines.append(line("Équipe qui marque sur penalty, gain vs moyenne", e0["skill"], e1["skill"]))
+    return "\n".join(lines)
 
 
 def _names(conn, fid):
@@ -364,7 +403,9 @@ def main(argv=None) -> int:
     b.add_argument("--tune", action="store_true", help="tester plusieurs réglages et garder le meilleur")
     b.add_argument("--days", type=int, default=120, help="période testée (jours)")
     b.add_argument("--until", help="auto-réglage avec les matchs d'avant cette date seulement (AAAA-MM-JJ)")
-    b.add_argument("--what", choices=["all", "penalty", "goals"], default="all", help="modèle(s) à régler")
+    b.add_argument("--what", choices=["all", "penalty", "goals", "features"], default="all",
+                   help="modèle(s) à régler (features = surface + joueurs)")
+    b.add_argument("--compare", action="store_true", help="compare avec le modèle sans surface ni joueurs")
     b.add_argument("--from", dest="date_from", help="début de la période testée (AAAA-MM-JJ)")
     b.add_argument("--to", dest="date_to", help="fin de la période testée (AAAA-MM-JJ)")
     b.add_argument("--top", type=int, default=25, help="nombre de meilleurs matchs listés")

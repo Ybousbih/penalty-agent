@@ -54,6 +54,8 @@ def make_world(seed=1, n_leagues=3, n_teams=20, n_refs=16, sigma_team=0.4, sigma
                     as_ = sum(rng.random() < truth["conv"][a] for _ in range(ap))
                     hg = hs + poisson(rng, 1.45 * truth["gatt"][h] * truth["gdef"][a])
                     ag = as_ + poisson(rng, 1.15 * truth["gatt"][a] * truth["gdef"][h])
-                    matches.append(Match(fid, L, season, ko.isoformat(), h, a, ref, hp, ap, hs, as_, hg, ag))
+                    hb = poisson(rng, 6 * truth["att"][h] ** 0.8 * truth["def"][a] ** 0.8)
+                    ab = poisson(rng, 5 * truth["att"][a] ** 0.8 * truth["def"][h] ** 0.8)
+                    matches.append(Match(fid, L, season, ko.isoformat(), h, a, ref, hp, ap, hs, as_, hg, ag, hb, ab))
                     fid += 1
     return matches, truth

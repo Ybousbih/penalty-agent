@@ -20,7 +20,7 @@ on:
       reglage_quoi:
         description: "Modèle(s) à régler"
         type: choice
-        options: [all, penalty, goals]
+        options: [all, penalty, goals, features]
         default: all
 
 permissions:
@@ -68,7 +68,7 @@ jobs:
         run: |
           mkdir -p reports
           python -m agent backtest --from "${{ inputs.date_from }}" --to "${{ inputs.date_to }}" \
-            --top 30 --csv "reports/backtest-${{ inputs.date_from }}_${{ inputs.date_to }}.csv" \
+            --top 30 --compare --csv "reports/backtest-${{ inputs.date_from }}_${{ inputs.date_to }}.csv" \
             | tee "reports/backtest-${{ inputs.date_from }}_${{ inputs.date_to }}.txt"
 
       - name: Sauvegarder la base de données

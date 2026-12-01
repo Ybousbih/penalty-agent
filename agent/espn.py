@@ -337,6 +337,28 @@ def sync_league_calendar(espn: Espn, conn, slug: str, today: date) -> dict:
     return info
 
 
+def store_details(conn, fid: int, summ: dict, home_name: str, away_name: str):
+    """Commentaire (tirs dans la surface, penalties détaillés), stats d'équipe, compositions."""
+    from .commentary import norm_name, parse_commentary, parse_rosters, team_stats
+    com = parse_commentary(summ, home_name or "", away_name or "")
+    st = team_stats(summ)
+    for side in ("home", "away"):
+        t = st.get(side) or {}
+        conn.execute(
+            "INSERT OR REPLACE INTO match_stats(fixture_id,side,box_shots,shots,corners,possession,crosses) "
+            "VALUES(?,?,?,?,?,?,?)",
+            (fid, side, (com["box"] or {}).get(side) if com["box"] else None,
+             t.get("shots"), t.get("corners"), t.get("possession"), t.get("crosses")))
+    conn.execute("DELETE FROM pen_events WHERE fixture_id=?", (fid,))
+    for p in com["pens"]:
+        conn.execute("INSERT INTO pen_events VALUES(?,?,?,?,?,?,?,?)",
+                     (fid, p["side"], p["idx"], norm_name(p["winner"]) or None, norm_name(p["conceder"]) or None,
+                      norm_name(p["taker"]) or None, p["scored"], p["handball"]))
+    for side, players in parse_rosters(summ).items():
+        for name, starter in players.items():
+            conn.execute("INSERT OR REPLACE INTO appearances VALUES(?,?,?,?)", (fid, side, name, starter))
+
+
 def pending_summaries(conn, slugs) -> list[tuple[str, int, int, int, str]]:
     q = ",".join("?" * len(slugs))
     retry_after = iso(now_utc() - timedelta(days=3))
@@ -375,6 +397,8 @@ def sync_summaries(espn: Espn, conn, items, max_items: int | None = None) -> int
             slug, fid, hid, aid, _ = it
             if summ is None:
                 continue
+            names = conn.execute("SELECT home_name, away_name FROM fixtures WHERE id=?", (fid,)).fetchone()
+            store_details(conn, fid, summ, names["home_name"], names["away_name"])
             ref = referee_from_summary(summ)
             h, a, hs, as_, ok = penalties_from_summary(summ, hid, aid)
             if ok:
@@ -418,9 +442,12 @@ def migrate_new_columns(conn):
                            "AND home_goals IS NULL").fetchall()
     for r in missing:  # scores manquants : on relit les journées concernées
         conn.execute("DELETE FROM month_sync WHERE league_id=? AND month NOT LIKE 'fd-%'", (r["league_id"],))
-    if n or missing:
-        log.info("Migration : %d matchs avec penalty à relire, %d ligues à rescanner pour les scores",
-                 n, len(missing))
+    # v3 : commentaire détaillé (surface, joueurs) et compositions -> relire les résumés
+    n3 = conn.execute("UPDATE fixtures SET events_state=0 WHERE events_state=1 AND "
+                      "id NOT IN (SELECT fixture_id FROM match_stats)").rowcount
+    if n or missing or n3:
+        log.info("Migration : %d matchs avec penalty à relire, %d ligues à rescanner pour les scores, "
+                 "%d résumés à relire pour les joueurs et la surface", n, len(missing), n3)
     conn.commit()
 
 

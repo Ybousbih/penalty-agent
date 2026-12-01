@@ -18,6 +18,7 @@ def _dt(s: str) -> datetime:
 def walk_forward(matches, model_kwargs=None, warmup_days: int = 35, step_days: int = 7,
                  test_days: int | None = None, test_from: datetime | None = None,
                  test_to: datetime | None = None, keep_rows: bool = False, goal_kwargs=None,
+                 players=None,
                  thresholds=(0.30, 0.33, 0.35, 0.38, 0.40, 0.45)) -> dict:
     model_kwargs = model_kwargs or {}
     ms = sorted(matches, key=lambda m: m.kickoff)
@@ -42,12 +43,14 @@ def walk_forward(matches, model_kwargs=None, warmup_days: int = 35, step_days: i
         train = ms[:i0]
         test = [m for m in ms[i0:] if _dt(m.kickoff) < min(nxt, end + timedelta(seconds=1))]
         if train and test:
-            model = PenaltyModel(**model_kwargs).fit(train)
+            model = PenaltyModel(**model_kwargs).fit(train, players)
             gm = GoalModel(**(goal_kwargs or {})).fit(train)
             for m in test:
                 if m.league_id not in model.base:
                     continue
-                pr = model.predict(m.league_id, m.home_id, m.away_id, m.referee)
+                pres_h = players.presence(m.home_id, m.kickoff) if players else None
+                pres_a = players.presence(m.away_id, m.kickoff) if players else None
+                pr = model.predict(m.league_id, m.home_id, m.away_id, m.referee, pres_h, pres_a)
                 pb = model.league_prob(m.league_id)
                 rows.append((pr.prob, pb, 1 if (m.home_pens + m.away_pens) > 0 else 0, m))
                 if m.home_pen_goals is not None:
@@ -141,7 +144,15 @@ DEFAULT_GRID = {
 }
 
 
-def tune(matches, grid=None, test_days: int = 120, step_days: int = 7, until: datetime | None = None) -> dict:
+FEATURE_GRID = {
+    "team_prior": [25.0, 60.0, 120.0],
+    "box_gamma": [0.0, 0.5, 1.0, 1.5],
+    "player_kappa": [0.0, 0.4, 0.8],
+}
+
+
+def tune(matches, grid=None, test_days: int = 120, step_days: int = 7, until: datetime | None = None,
+         base: dict | None = None, players=None) -> dict:
     """Teste plusieurs réglages sur les derniers mois et garde le meilleur
     (log-loss la plus basse). `until` : n'utilise que les matchs d'avant
     cette date (pour tester ensuite une période sans tricher)."""
@@ -152,8 +163,8 @@ def tune(matches, grid=None, test_days: int = 120, step_days: int = 7, until: da
     keys = list(grid)
     best = None
     for values in itertools.product(*(grid[k] for k in keys)):
-        params = dict(zip(keys, values))
-        res = walk_forward(matches, params, step_days=step_days, test_days=test_days)
+        params = dict(base or {}, **dict(zip(keys, values)))
+        res = walk_forward(matches, params, step_days=step_days, test_days=test_days, players=players)
         if not res.get("ok"):
             return {"ok": False, "reason": res.get("reason")}
         if best is None or res["logloss_model"] < best[1]["logloss_model"]:

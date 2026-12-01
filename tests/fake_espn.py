@@ -72,7 +72,27 @@ class FakeEspn:
         ev = self._event(m.fixture_id, m.season, ko, m.home_id, m.away_id,
                          {"name": "STATUS_FULL_TIME", "state": "post", "completed": True},
                          goals[m.home_id], goals[m.away_id])
-        summ = {"keyEvents": key,
+        com, seq = [{"sequence": 0, "text": "First Half begins.", "play": {"period": {"number": 1}}}], 0
+        for team, opp, n, n_sc, nb in ((m.home_id, m.away_id, m.home_pens, m.home_pen_goals, m.home_box),
+                                       (m.away_id, m.home_id, m.away_pens, m.away_pen_goals, m.away_box)):
+            for _ in range(nb or 0):
+                seq += 1
+                com.append({"sequence": seq, "text": f"Attempt missed. P{team}_9 (Team{team}) right footed shot "
+                            "from the centre of the box is close.", "play": {"period": {"number": 1},
+                                                                             "team": {"displayName": f"Team{team}"}}})
+            for i in range(n):
+                seq += 1
+                com.append({"sequence": seq, "text": f"Penalty Team{team}. P{team}_{7 + i % 2} draws a foul in the penalty area.",
+                            "play": {"period": {"number": 2}}})
+                com.append({"sequence": seq + 0.5, "text": f"Penalty conceded by P{opp}_4 (Team{opp}) after a foul in the penalty area.",
+                            "play": {"period": {"number": 2}}})
+                txt = (f"Goal! Team{m.home_id} 1, Team{m.away_id} 0. P{team}_10 (Team{team}) converts the penalty with a right footed shot."
+                       if i < n_sc else f"Penalty saved! Team{m.home_id} 0, Team{m.away_id} 0. P{team}_10 (Team{team}) fails to capitalise on this great opportunity.")
+                com.append({"sequence": seq + 0.7, "text": txt, "play": {"period": {"number": 2}}})
+        rosters = [{"homeAway": side, "roster": [{"starter": k <= 11, "subbedIn": k == 12,
+                                                  "athlete": {"displayName": f"P{tid}_{k}"}} for k in range(1, 15)]}
+                   for side, tid in (("home", m.home_id), ("away", m.away_id))]
+        summ = {"keyEvents": key, "commentary": com, "rosters": rosters,
                 "header": {"competitions": [{"competitors": ev["competitions"][0]["competitors"],
                                              "details": details}]},
                 "gameInfo": {"officials": [

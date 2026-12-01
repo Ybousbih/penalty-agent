@@ -36,6 +36,8 @@ class Match:
     away_pen_goals: int | None = None
     home_goals: int | None = None       # score final
     away_goals: int | None = None
+    home_box: int | None = None         # tirs dans la surface adverse
+    away_box: int | None = None
 
 
 @dataclass
@@ -90,6 +92,9 @@ class PenaltyModel:
         max_factor: float = 3.0,
         shrink: float = 1.0,            # <1 : rapproche les probas de la moyenne (anti-excès de confiance)
         conversion_prior: float = 15.0,  # penalties fictifs pour lisser le taux de réussite d'une équipe
+        box_gamma: float = 0.0,          # poids de la présence dans la surface (tirs dans la surface)
+        player_kappa: float = 0.0,       # poids de l'absence des joueurs qui obtiennent / concèdent
+        taker_prior: float = 8.0,        # lissage du taux de réussite d'un tireur
     ):
         self.prev_w = prev_season_weight
         self.team_prior = team_prior
@@ -100,6 +105,8 @@ class PenaltyModel:
         self.min_f, self.max_f = min_factor, max_factor
         self.shrink = shrink
         self.conv_prior = conversion_prior
+        self.box_gamma, self.player_kappa, self.taker_prior = box_gamma, player_kappa, taker_prior
+        self.players = None
         self.fitted = False
 
     # ------------------------------------------------------------------ fit
@@ -117,9 +124,35 @@ class PenaltyModel:
     def _clamp(self, x):
         return min(self.max_f, max(self.min_f, x))
 
-    def fit(self, matches: list[Match]) -> "PenaltyModel":
+    def _box_priors(self, data):
+        """Présence dans la surface : tirs dans la surface pour / contre, rapportés à la moyenne
+        de la ligue du match. Sert de point de départ (a priori) aux facteurs penalty."""
+        lb, ln = defaultdict(float), defaultdict(float)
+        for m, wi in data:
+            if m.home_box is not None and m.away_box is not None:
+                lb[m.league_id] += wi * (m.home_box + m.away_box) / 2
+                ln[m.league_id] += wi
+        lavg = {L: lb[L] / ln[L] for L in lb if ln[L] > 0 and lb[L] > 0}
+        bf, bfe, ba, bae = defaultdict(float), defaultdict(float), defaultdict(float), defaultdict(float)
+        for m, wi in data:
+            if m.home_box is None or m.away_box is None or m.league_id not in lavg:
+                continue
+            avg = lavg[m.league_id]
+            bf[m.home_id] += wi * m.home_box; bfe[m.home_id] += wi * avg
+            bf[m.away_id] += wi * m.away_box; bfe[m.away_id] += wi * avg
+            ba[m.home_id] += wi * m.away_box; bae[m.home_id] += wi * avg
+            ba[m.away_id] += wi * m.home_box; bae[m.away_id] += wi * avg
+        k = 3 * (sum(lavg.values()) / len(lavg)) if lavg else 1.0  # ~3 matchs fictifs
+        g = self.box_gamma
+        self.box_att = {t: ((bf[t] + k) / (bfe[t] + k)) ** g for t in bfe}
+        self.box_def = {t: ((ba[t] + k) / (bae[t] + k)) ** g for t in bae}
+
+    def fit(self, matches: list[Match], players=None) -> "PenaltyModel":
         w = self._weights(matches)
         data = [(m, wi) for m, wi in zip(matches, w) if wi > 0]
+        self.box_att, self.box_def = {}, {}
+        if self.box_gamma:
+            self._box_priors(data)
         self.n_matches = len(data)
         tot_w = sum(wi for _, wi in data) or 1.0
         tot_p = sum(wi * (m.home_pens + m.away_pens) for m, wi in data)
@@ -159,7 +192,8 @@ class PenaltyModel:
                 E[m.home_id] += wi * mu_h / att.get(m.home_id, 1.0)
                 A[m.away_id] += wi * m.away_pens
                 E[m.away_id] += wi * mu_a / att.get(m.away_id, 1.0)
-            att = {t: self._clamp((A[t] + self.team_prior) / (E[t] + self.team_prior)) for t in E}
+            att = {t: self._clamp((A[t] + self.team_prior * self.box_att.get(t, 1.0)) / (E[t] + self.team_prior))
+                   for t in E}
             # 2) tendance à concéder des penalties
             C, E = defaultdict(float), defaultdict(float)
             for (m, wi), rk in zip(data, rkeys):
@@ -168,7 +202,8 @@ class PenaltyModel:
                 E[m.away_id] += wi * mu_h / dfn.get(m.away_id, 1.0)
                 C[m.home_id] += wi * m.away_pens
                 E[m.home_id] += wi * mu_a / dfn.get(m.home_id, 1.0)
-            dfn = {t: self._clamp((C[t] + self.team_prior) / (E[t] + self.team_prior)) for t in E}
+            dfn = {t: self._clamp((C[t] + self.team_prior * self.box_def.get(t, 1.0)) / (E[t] + self.team_prior))
+                   for t in E}
             # 3) arbitre
             R, E = defaultdict(float), defaultdict(float)
             for (m, wi), rk in zip(data, rkeys):
@@ -203,6 +238,25 @@ class PenaltyModel:
                 tot_s += wi * sc
         self.conv_global = (tot_s / tot_a) if tot_a else 0.78
         self.conv = {t: (ss[t] + self.conv_prior * self.conv_global) / (sa[t] + self.conv_prior) for t in sa}
+        # joueurs : qui obtient / concède les penalties de chaque équipe, et les tireurs
+        self.drawn_by, self.conceded_by = defaultdict(lambda: defaultdict(float)), defaultdict(lambda: defaultdict(float))
+        self.taker_stats = defaultdict(lambda: [0.0, 0.0])            # joueur -> [tirés, marqués]
+        self.team_takers = defaultdict(lambda: defaultdict(float))     # équipe -> joueur -> tirs
+        self.players = players
+        if players is not None:
+            for m, wi in data:
+                for ev in players.events.get(m.fixture_id, ()):
+                    side, winner, conceder, taker, scored = ev
+                    team = m.home_id if side == "home" else m.away_id
+                    opp = m.away_id if side == "home" else m.home_id
+                    if winner:
+                        self.drawn_by[team][winner] += wi
+                    if conceder:
+                        self.conceded_by[opp][conceder] += wi
+                    if taker and scored is not None:
+                        self.taker_stats[taker][0] += wi
+                        self.taker_stats[taker][1] += wi * scored
+                        self.team_takers[team][taker] += wi
         # stats brutes pour les explications
         self.team_n = defaultdict(float)
         self.ref_stats = defaultdict(lambda: [0, 0])  # matchs, penalties (saisons en cours + préc.)
@@ -219,13 +273,48 @@ class PenaltyModel:
     def league_prob(self, league_id: int) -> float:
         return 1 - math.exp(-self.base.get(league_id, self.g_rate))
 
-    def predict(self, league_id: int, home_id: int, away_id: int, referee: str | None) -> Prediction:
+    def _absent_share(self, table, team, present) -> float:
+        """Part des penalties (obtenus ou concédés) de l'équipe due à des joueurs absents."""
+        hist = table.get(team) if table is not None else None
+        if not hist or present is None:
+            return 0.0
+        tot = sum(hist.values())
+        return sum(v for p, v in hist.items() if p not in present) / tot if tot else 0.0
+
+    def main_taker(self, team, present=None):
+        """Tireur habituel encore présent : (nom, tirés, marqués) ou None."""
+        cands = self.team_takers.get(team) if hasattr(self, "team_takers") else None
+        if not cands:
+            return None
+        for name, _ in sorted(cands.items(), key=lambda kv: kv[1], reverse=True):
+            if present is None or name in present:
+                a, sc = self.taker_stats[name]
+                return name, a, sc
+        return None
+
+    def top_player(self, table, team, present=None):
+        hist = table.get(team) if table is not None else None
+        if not hist:
+            return None
+        for name, v in sorted(hist.items(), key=lambda kv: kv[1], reverse=True):
+            if present is None or name in present:
+                return name, v
+        return None
+
+    def predict(self, league_id: int, home_id: int, away_id: int, referee: str | None,
+                present_home=None, present_away=None) -> Prediction:
         b = self.base.get(league_id, self.g_rate)
         s = self.share.get(league_id, self.g_share)
         rk = referee_key(referee)
         r = self.ref.get(rk, 1.0) if rk else 1.0
         ah, aa = self.att.get(home_id, 1.0), self.att.get(away_id, 1.0)
         dh, da = self.dfn.get(home_id, 1.0), self.dfn.get(away_id, 1.0)
+        if self.player_kappa and self.players is not None:
+            k = self.player_kappa
+            ah *= max(0.5, 1 - k * self._absent_share(self.drawn_by, home_id, present_home))
+            aa *= max(0.5, 1 - k * self._absent_share(self.drawn_by, away_id, present_away))
+            dh *= max(0.5, 1 - k * self._absent_share(self.conceded_by, home_id, present_home))
+            da *= max(0.5, 1 - k * self._absent_share(self.conceded_by, away_id, present_away))
         mu_h = b * s * ah * da * r
         mu_a = b * (1 - s) * aa * dh * r
         if self.shrink != 1.0 and b > 0:
@@ -235,6 +324,15 @@ class PenaltyModel:
         rs = self.ref_stats.get(rk) if rk else None
         ch = self.conv.get(home_id, self.conv_global)
         ca = self.conv.get(away_id, self.conv_global)
+        if self.players is not None:  # tireur habituel présent : son propre taux de réussite
+            for side, team, present in (("h", home_id, present_home), ("a", away_id, present_away)):
+                mt = self.main_taker(team, present)
+                if mt:
+                    c = (mt[2] + self.taker_prior * self.conv_global) / (mt[1] + self.taker_prior)
+                    if side == "h":
+                        ch = c
+                    else:
+                        ca = c
         return Prediction(
             prob_home_pen_goal=1 - math.exp(-mu_h * ch),
             prob_away_pen_goal=1 - math.exp(-mu_a * ca),
