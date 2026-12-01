@@ -1,0 +1,99 @@
+"""Faux serveur ESPN (format scoreboard / summary) pour tester la source gratuite."""
+import random
+from datetime import datetime, timedelta
+
+from agent.db import iso, now_utc
+from tests.fake_api import FakeResponse
+
+
+class FakeEspn:
+    def __init__(self, matches, slugs: dict, n_upcoming=10, seed=0):
+        """slugs : {league_id synthétique -> slug ESPN}"""
+        self.headers = {}
+        self.rng = random.Random(seed)
+        self.slugs = slugs
+        self.events = {}   # id -> (slug, event json, summary json)
+        self.calls = []
+        for m in matches:
+            self._add_played(m)
+        fid = 800_000
+        cur = max(m.season for m in matches)
+        for L, slug in slugs.items():
+            teams = sorted({m.home_id for m in matches if m.league_id == L})[:n_upcoming]
+            for i in range(0, len(teams) - 1, 2):
+                ko = now_utc() + timedelta(hours=4 + 3 * i)
+                ev = self._event(fid, cur, ko.strftime("%Y-%m-%dT%H:%MZ"), teams[i], teams[i + 1],
+                                 {"name": "STATUS_SCHEDULED", "state": "pre", "completed": False}, 0, 0)
+                summ = {"gameInfo": {"officials": [{"fullName": f"Ref Surname{L}x1",
+                                                    "position": {"name": "Referee"}, "order": 1}]}}
+                self.events[fid] = (slug, ev, summ)
+                fid += 1
+
+    def _event(self, fid, season, date, h, a, stype, hs, as_):
+        return {"id": str(fid), "date": date, "season": {"year": season},
+                "competitions": [{"competitors": [
+                    {"homeAway": "home", "team": {"id": str(h), "displayName": f"Team{h}"}, "score": str(hs)},
+                    {"homeAway": "away", "team": {"id": str(a), "displayName": f"Team{a}"}, "score": str(as_)}],
+                    "status": {"type": stype}}]}
+
+    def _add_played(self, m):
+        slug = self.slugs.get(m.league_id)
+        if not slug:
+            return
+        ko = datetime.fromisoformat(m.kickoff).strftime("%Y-%m-%dT%H:%MZ")
+        key, details = [], []
+        goals = {m.home_id: 0, m.away_id: 0}
+        key.append({"type": {"text": "Kickoff", "type": "kickoff"}, "period": {"number": 1},
+                    "clock": {"displayValue": "0'"}})
+        for team, n in ((m.home_id, m.home_pens), (m.away_id, m.away_pens)):
+            for _ in range(n):
+                minute = self.rng.randint(1, 95)
+                period = 1 if minute <= 45 else 2
+                disp = f"{min(minute, 90)}'" + (f"+{minute-90}'" if minute > 90 else "")
+                outcome = self.rng.choice(["Scored", "Scored", "Missed", "Saved"])
+                ev = {"type": {"text": f"Penalty - {outcome}", "type": f"penalty---{outcome.lower()}"},
+                      "period": {"number": period}, "clock": {"displayValue": disp},
+                      "team": {"id": str(team)}, "scoringPlay": outcome == "Scored"}
+                key.append(ev)
+                if outcome == "Scored":
+                    goals[team] += 1
+                    details.append({"type": {"text": "Goal"}, "penaltyKick": True, "scoringPlay": True,
+                                    "period": {"number": period}, "clock": {"displayValue": disp},
+                                    "team": {"id": str(team)}})
+        if m.fixture_id % 5 == 0:  # bruit à ignorer
+            goals[m.home_id] += 1
+            key.append({"type": {"text": "Goal", "type": "goal"}, "period": {"number": 2},
+                        "clock": {"displayValue": "70'"}, "team": {"id": str(m.home_id)}, "scoringPlay": True})
+            key.append({"type": {"text": "Penalty - Scored", "type": "penalty---scored"}, "period": {"number": 3},
+                        "clock": {"displayValue": "105'"}, "team": {"id": str(m.away_id)}})
+            key.append({"type": {"text": "Penalty - Scored", "type": "penalty---scored"}, "period": {"number": 5},
+                        "clock": {"displayValue": "120'"}, "team": {"id": str(m.home_id)}, "shootout": True})
+        ev = self._event(m.fixture_id, m.season, ko, m.home_id, m.away_id,
+                         {"name": "STATUS_FULL_TIME", "state": "post", "completed": True},
+                         goals[m.home_id], goals[m.away_id])
+        summ = {"keyEvents": key,
+                "header": {"competitions": [{"competitors": ev["competitions"][0]["competitors"],
+                                             "details": details}]},
+                "gameInfo": {"officials": [
+                    {"fullName": "Some Assistant", "position": {"name": "Assistant Referee"}, "order": 2},
+                    {"fullName": m.referee.split(",")[0], "position": {"name": "Referee"}, "order": 1}]}}
+        self.events[m.fixture_id] = (slug, ev, summ)
+
+    def get(self, url, params=None, timeout=None):
+        params = params or {}
+        path = url.split("/soccer/")[-1]
+        slug, ep = path.rsplit("/", 1)
+        self.calls.append((slug, ep, dict(params)))
+        if slug not in self.slugs.values():
+            return FakeResponse({"code": 400, "message": "unknown league"}, {}, status=400)
+        if ep == "scoreboard":
+            a, b = params["dates"].split("-")
+            a = datetime.strptime(a, "%Y%m%d").strftime("%Y-%m-%d")
+            b = datetime.strptime(b, "%Y%m%d").strftime("%Y-%m-%d") + "T23:59Z"
+            evs = [ev for s, ev, _ in self.events.values() if s == slug and a <= ev["date"] <= b]
+            return FakeResponse({"leagues": [{"name": f"League {slug}", "season": {"year": 2026}}],
+                                 "events": evs}, {})
+        if ep == "summary":
+            fid = int(params["event"])
+            return FakeResponse(self.events[fid][2], {})
+        return FakeResponse({}, {}, status=404)

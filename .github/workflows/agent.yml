@@ -1,0 +1,71 @@
+name: Agent Penalty
+
+on:
+  schedule:
+    - cron: "41 6 * * *"     # tous les jours à 07:41 (heure de Paris, hiver) / 08:41 (été)
+  workflow_dispatch:          # bouton « Run workflow » pour lancer à la main
+    inputs:
+      tune:
+        description: "Lancer aussi le backtest + auto-réglage"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: penalty-agent
+  cancel-in-progress: false
+
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Restaurer la base de données
+        uses: actions/cache/restore@v4
+        with:
+          path: data
+          key: penalty-db-${{ github.run_id }}
+          restore-keys: penalty-db-
+
+      - name: Collecte + pronostics + Telegram
+        run: python -m agent run
+
+      - name: Backtest + auto-réglage (le lundi, ou à la demande)
+        if: always()
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "${{ inputs.tune }}" = "true" ]; then
+            python -m agent backtest --tune
+          else
+            echo "Pas de backtest aujourd'hui."
+          fi
+
+      - name: Sauvegarder la base de données
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data
+          key: penalty-db-${{ github.run_id }}
+
+      - name: Publier le rapport dans le dépôt
+        if: always()
+        run: |
+          git config user.name "agent-penalty[bot]"
+          git config user.email "agent-penalty@users.noreply.github.com"
+          git add reports || true
+          git diff --cached --quiet || git commit -m "Rapport du $(date -u +%Y-%m-%d)"
+          git push || echo "Rien à publier"

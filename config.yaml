@@ -1,0 +1,86 @@
+# ============================================================
+#  Agent Penalty — réglages
+# ============================================================
+
+timezone: Europe/Paris
+
+# Fenêtre analysée : matchs qui commencent dans les X prochaines heures
+hours_ahead: 36
+
+# Seuil « fort potentiel » : probabilité minimale d'au moins 1 penalty
+min_probability: 0.40
+
+# Nombre maximum de matchs envoyés sur Telegram
+top_n: 15
+
+# Poids de la saison dernière par rapport à la saison en cours (1 = même poids).
+# Remplacé automatiquement par l'auto-réglage hebdomadaire.
+previous_season_weight: 0.6
+
+# Source des données :
+#   espn         -> GRATUIT, sans clé (par défaut)
+#   api-football -> clé API-Football requise (secret API_FOOTBALL_KEY)
+source: espn
+
+api:
+  daily_reserve: 3        # requêtes gardées en réserve chaque jour
+  min_interval: 0.25      # secondes entre 2 requêtes (passé à 6.5 auto en plan gratuit)
+
+# ------------------------------------------------------------
+# Championnats analysés.
+#   espn         : identifiant ESPN (utilisé si source: espn)
+#   api_football : id API-Football (utilisé si source: api-football)
+# Pour en retirer un : supprime la ligne. Un identifiant inconnu est
+# signalé sur Telegram et simplement ignoré.
+# ------------------------------------------------------------
+leagues:
+  # --- Coupes d'Europe
+  - {espn: "uefa.champions", api_football: 2, name: "UEFA Champions League"}
+  - {espn: "uefa.europa", api_football: 3, name: "UEFA Europa League"}
+  - {espn: "uefa.europa.conf", api_football: 848, name: "UEFA Conference League"}
+  # --- France
+  - {espn: "fra.1", api_football: 61, name: "Ligue 1"}
+  - {espn: "fra.2", api_football: 62, name: "Ligue 2"}
+  # --- Angleterre
+  - {espn: "eng.1", api_football: 39, name: "Premier League"}
+  - {espn: "eng.2", api_football: 40, name: "Championship"}
+  - {espn: "eng.3", api_football: 41, name: "League One"}
+  - {espn: "eng.4", api_football: 42, name: "League Two"}
+  # --- Espagne
+  - {espn: "esp.1", api_football: 140, name: "La Liga"}
+  - {espn: "esp.2", api_football: 141, name: "Segunda División"}
+  # --- Italie
+  - {espn: "ita.1", api_football: 135, name: "Serie A"}
+  - {espn: "ita.2", api_football: 136, name: "Serie B"}
+  # --- Allemagne
+  - {espn: "ger.1", api_football: 78, name: "Bundesliga"}
+  - {espn: "ger.2", api_football: 79, name: "2. Bundesliga"}
+  # --- Reste de l'Europe
+  - {espn: "ned.1", api_football: 88, name: "Eredivisie"}
+  - {espn: "ned.2", api_football: 89, name: "Eerste Divisie"}
+  - {espn: "por.1", api_football: 94, name: "Primeira Liga"}
+  - {espn: "bel.1", api_football: 144, name: "Jupiler Pro League"}
+  - {espn: "sco.1", api_football: 179, name: "Premiership (Écosse)"}
+  - {espn: "tur.1", api_football: 203, name: "Süper Lig"}
+  - {espn: "sui.1", api_football: 207, name: "Super League (Suisse)"}
+  - {espn: "aut.1", api_football: 218, name: "Bundesliga (Autriche)"}
+  - {espn: "den.1", api_football: 119, name: "Superliga (Danemark)"}
+  - {espn: "nor.1", api_football: 103, name: "Eliteserien"}
+  - {espn: "swe.1", api_football: 113, name: "Allsvenskan"}
+  - {espn: "gre.1", api_football: 197, name: "Super League (Grèce)"}
+  - {espn: "pol.1", api_football: 106, name: "Ekstraklasa"}
+  - {espn: "cze.1", api_football: 345, name: "Czech Liga"}
+  - {espn: "cro.1", api_football: 210, name: "HNL (Croatie)"}
+  - {espn: "rou.1", api_football: 283, name: "Liga I (Roumanie)"}
+  - {espn: "ukr.1", api_football: 333, name: "Premier League (Ukraine)"}
+  # --- Amériques
+  - {espn: "usa.1", api_football: 253, name: "MLS"}
+  - {espn: "bra.1", api_football: 71, name: "Brasileirão"}
+  - {espn: "arg.1", api_football: 128, name: "Liga Profesional Argentina"}
+  - {espn: "mex.1", api_football: 262, name: "Liga MX"}
+  # --- Asie / Océanie
+  - {espn: "ksa.1", api_football: 307, name: "Saudi Pro League"}
+  - {espn: "jpn.1", api_football: 98, name: "J1 League"}
+  - {espn: "kor.1", api_football: 292, name: "K League 1"}
+  - {espn: "aus.1", api_football: 188, name: "A-League"}
+  - {espn: "chn.1", api_football: 169, name: "Chinese Super League"}
