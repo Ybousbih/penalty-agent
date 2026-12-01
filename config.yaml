@@ -13,9 +13,13 @@ min_probability: 0.35
 # Nombre maximum de matchs envoyés sur Telegram
 top_n: 15
 
-# Poids de la saison dernière par rapport à la saison en cours (1 = même poids).
-# Remplacé automatiquement par l'auto-réglage hebdomadaire.
-previous_season_weight: 0.6
+# Réglages du modèle (appris sur les matchs d'avant le 01/11/2026).
+# Remplacés automatiquement par l'auto-réglage du lundi.
+model:
+  team_prior: 60          # lissage des équipes (plus grand = plus prudent)
+  referee_prior: 25       # lissage des arbitres
+  prev_season_weight: 0.5 # poids de la saison dernière (1 = même poids que la saison en cours)
+  shrink: 1.25
 
 # Source des données :
 #   auto         -> API-Football si ta clé est en plan payant, sinon ESPN (recommandé)

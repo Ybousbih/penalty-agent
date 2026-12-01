@@ -148,7 +148,7 @@ def cmd_run(args) -> int:
                 text += f"\n⚠️ {html.escape(w, quote=False)}"
         preds = []
     else:
-        kwargs = {"prev_season_weight": float(cfg.get("previous_season_weight", 0.6))}
+        kwargs = dict(cfg.get("model") or {})
         kwargs.update(params)  # réglages issus du dernier auto-réglage, s'il existe
         model = PenaltyModel(**kwargs).fit(matches)
         preds = predict_rows(model, rows)
@@ -186,7 +186,8 @@ def cmd_backtest(args) -> int:
             if until:
                 text = text.replace("<b>Backtest</b>", f"<b>Auto-réglage (matchs avant le {args.until})</b>", 1)
     else:
-        params, _ = load_params(p["params"])
+        params = dict(cfg.get("model") or {})
+        params.update(load_params(p["params"])[0])
         t_from = _parse_day(args.date_from) if args.date_from else None
         t_to = _parse_day(args.date_to) + timedelta(days=1, seconds=-1) if args.date_to else None
         res = walk_forward(matches, params, test_days=None if t_from else args.days,
