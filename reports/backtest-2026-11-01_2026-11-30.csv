@@ -22,8 +22,8 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 01/11/2026 14:00;Danish Superliga;Viborg FF;AC Horsens;;24.9;4.02;24.9;0;0;non
 01/11/2026 14:00;Danish Superliga;Odense Boldklub;Silkeborg IF;;24.7;4.05;24.9;0;0;non
 01/11/2026 14:00;Scottish Premiership;Falkirk;Celtic;;25.4;3.94;26.6;0;0;non
-01/11/2026 14:00;Spanish LALIGA;Getafe;Sevilla;Víctor García Verdura;26.8;3.73;28.1;0;0;non
-01/11/2026 14:00;Spanish LALIGA 2;Eldense;Granada;;25.5;3.91;25.2;0;0;non
+01/11/2026 14:00;Spanish LALIGA;Getafe;Sevilla;Víctor García Verdura;27.1;3.69;28.3;0;0;non
+01/11/2026 14:00;Spanish LALIGA 2;Eldense;Granada;;25.5;3.92;25.2;0;0;non
 01/11/2026 14:00;Turkish Super Lig;Istanbul Basaksehir;Samsunspor;;27.0;3.70;27.3;0;0;non
 01/11/2026 14:00;Turkish Super Lig;Trabzonspor;Gaziantep FK;;28.7;3.49;27.3;0;0;non
 01/11/2026 14:30;Norwegian Eliteserien;SK Brann;Molde;;28.3;3.53;27.4;0;1;oui
@@ -32,9 +32,9 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 01/11/2026 14:30;Dutch Keuken Kampioen Divisie;FC Emmen;FC Den Bosch;;23.8;4.19;23.8;0;0;non
 01/11/2026 14:30;Austrian Bundesliga;Wolfsberger;SK Sturm Graz;;27.7;3.61;27.6;0;1;oui
 01/11/2026 14:30;Austrian Bundesliga;RB Salzburg;Austria Lustenau;;27.0;3.71;27.6;0;0;non
-01/11/2026 15:00;Italian Serie A;Frosinone;Torino;Giuseppe Mucera;22.1;4.53;23.4;0;0;non
+01/11/2026 15:00;Italian Serie A;Frosinone;Torino;Giuseppe Mucera;22.1;4.52;23.4;0;0;non
 01/11/2026 15:00;Italian Serie A;Lazio;Cagliari;Andrea Colombo;22.2;4.51;23.4;0;0;non
-01/11/2026 15:00;French Ligue 1;Strasbourg;AJ Auxerre;Guillaume Paradis;26.7;3.75;29.3;1;0;oui
+01/11/2026 15:00;French Ligue 1;Strasbourg;AJ Auxerre;Guillaume Paradis;26.7;3.74;29.4;1;0;oui
 01/11/2026 15:00;English League One;Sheffield Wednesday;Blackpool;;18.1;5.53;17.8;0;0;non
 01/11/2026 15:00;Italian Serie B;Empoli;Juve Stabia;;22.2;4.51;21.8;0;0;non
 01/11/2026 15:00;Italian Serie B;US Avellino;Pisa;;21.5;4.66;21.8;0;0;non
@@ -43,7 +43,7 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 01/11/2026 16:00;Danish Superliga;FC Nordsjælland;FC Midtjylland;;24.6;4.07;24.9;0;0;non
 01/11/2026 16:00;Belgian Pro League;Sint-Truidense;OH Leuven;;26.1;3.83;25.8;2;2;oui
 01/11/2026 16:00;Greek Super League;Levadiakos;Aris;;29.8;3.35;29.8;1;0;oui
-01/11/2026 16:15;Spanish LALIGA;Racing Santander;Real Madrid;José Munuera Montero;29.9;3.35;28.1;0;1;oui
+01/11/2026 16:15;Spanish LALIGA;Racing Santander;Real Madrid;José Munuera Montero;29.1;3.43;28.3;0;1;oui
 01/11/2026 16:15;Spanish LALIGA 2;Ceuta;Sporting Gijón;;25.6;3.90;25.2;0;0;non
 01/11/2026 16:30;Swedish Allsvenskan;BK Häcken;IFK Göteborg;;20.8;4.82;20.4;0;0;non
 01/11/2026 16:30;Swedish Allsvenskan;IF Elfsborg;Örgryte IS;;20.6;4.85;20.4;0;0;non
@@ -56,27 +56,27 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 01/11/2026 17:00;Austrian Bundesliga;Austria Vienna;Rapid Vienna;;27.4;3.65;27.6;0;1;oui
 01/11/2026 17:00;Turkish Super Lig;Kasimpasa;Besiktas;;26.4;3.79;27.3;0;0;non
 01/11/2026 17:00;Greek Super League;Panetolikos;OFI Crete;;30.1;3.32;29.8;0;0;non
-01/11/2026 17:15;French Ligue 1;Paris FC;AS Monaco;Jeremy Stinat;27.5;3.64;29.3;0;0;non
-01/11/2026 17:15;French Ligue 1;Lyon;Angers;Marc Bollengier;31.5;3.17;29.3;0;0;non
+01/11/2026 17:15;French Ligue 1;Paris FC;AS Monaco;Jeremy Stinat;27.9;3.59;29.4;0;0;non
+01/11/2026 17:15;French Ligue 1;Lyon;Angers;Marc Bollengier;31.3;3.20;29.4;0;0;non
 01/11/2026 17:15;Italian Serie B;Hellas Verona;Carrarese;;21.7;4.60;21.8;0;0;non
-01/11/2026 17:30;English Premier League;Liverpool;Arsenal;Andy Madley;18.8;5.32;20.8;0;0;non
+01/11/2026 17:30;English Premier League;Liverpool;Arsenal;Andy Madley;18.8;5.31;20.8;0;0;non
 01/11/2026 17:30;German Bundesliga;Eintracht Frankfurt;Hamburg SV;Florian Exner;29.2;3.43;26.0;0;0;non
 01/11/2026 18:00;Danish Superliga;Brøndby IF;AGF;;24.8;4.03;24.9;0;0;non
 01/11/2026 18:00;Italian Serie A;Lecce;Genoa;Matteo Marchetti;22.4;4.46;23.4;0;0;non
 01/11/2026 18:00;Greek Super League;PAOK;Asteras Tripoli;;30.5;3.28;29.8;0;0;non
 01/11/2026 18:30;Belgian Pro League;Lommel SK;KAA Gent;;25.0;4.00;25.8;0;0;non
-01/11/2026 18:30;Spanish LALIGA;Elche;Valencia;Luis Bestard Servera;26.6;3.75;28.1;0;0;non
+01/11/2026 18:30;Spanish LALIGA;Elche;Valencia;Luis Bestard Servera;26.9;3.72;28.3;0;0;non
 01/11/2026 18:30;Spanish LALIGA 2;Burgos;Castellón;;25.9;3.86;25.2;0;0;non
 01/11/2026 18:30;Greek Super League;Panathinaikos;AEK Athens;;31.5;3.17;29.8;0;0;non
 01/11/2026 19:00;Argentine Liga Profesional de Fútbol;Boca Juniors;River Plate;;21.4;4.68;21.6;0;0;non
 01/11/2026 19:00;Portuguese Primeira Liga;Maritimo;Santa Clara;Carlos Macedo;30.8;3.25;30.5;0;0;non
-01/11/2026 19:00;Portuguese Primeira Liga;Académico de Viseu;Rio Ave;João Gonçalves;30.5;3.28;30.5;0;0;non
+01/11/2026 19:00;Portuguese Primeira Liga;Académico de Viseu;Rio Ave;João Gonçalves;28.9;3.46;30.5;0;0;non
 01/11/2026 19:15;Norwegian Eliteserien;Vålerenga;Tromso;;26.4;3.78;27.4;1;0;oui
 01/11/2026 19:15;Belgian Pro League;Royal Charleroi SC;RAAL La Louvière;;26.4;3.79;25.8;1;0;oui
 01/11/2026 19:30;Italian Serie B;Palermo;Vicenza;;21.5;4.65;21.8;0;0;non
 01/11/2026 20:45;Italian Serie A;Juventus;Napoli;Simone Sozza;27.8;3.60;23.4;0;0;non
-01/11/2026 20:45;French Ligue 1;Marseille;Toulouse;Hakim Ben El Hadj Salem;30.1;3.32;29.3;0;0;non
-01/11/2026 21:00;Spanish LALIGA;Athletic Club;Real Sociedad;Alejandro Hernández Hernández;28.5;3.51;28.1;1;0;oui
+01/11/2026 20:45;French Ligue 1;Marseille;Toulouse;Hakim Ben El Hadj Salem;27.8;3.60;29.4;0;0;non
+01/11/2026 21:00;Spanish LALIGA;Athletic Club;Real Sociedad;Alejandro Hernández Hernández;25.6;3.91;28.3;1;0;oui
 01/11/2026 21:30;MLS;Vancouver Whitecaps;Seattle Sounders FC;;26.5;3.77;25.9;0;0;non
 01/11/2026 21:30;Portuguese Primeira Liga;Braga;FC Famalicao;David Silva;28.4;3.52;30.5;0;0;non
 01/11/2026 22:30;MLS;Nashville SC;Red Bull New York;;26.1;3.83;25.9;0;1;oui
@@ -103,102 +103,102 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 02/11/2026 20:00;Dutch Keuken Kampioen Divisie;Jong FC Utrecht;FC Dordrecht;;24.4;4.10;23.8;0;0;non
 02/11/2026 20:00;Dutch Keuken Kampioen Divisie;Jong Ajax;Vitesse;;24.6;4.06;23.8;0;0;non
 02/11/2026 20:00;Dutch Keuken Kampioen Divisie;Heracles Almelo;TOP Oss;;24.0;4.17;23.8;0;0;non
-02/11/2026 20:45;Italian Serie A;Atalanta;Parma;Valerio Crezzini;23.0;4.36;23.4;0;0;non
-02/11/2026 20:45;French Ligue 1;Lorient;Brest;Jérémie Pignard;31.6;3.16;29.3;1;0;oui
-02/11/2026 20:45;French Ligue 2;Stade de Reims;Sochaux;;24.5;4.09;24.6;0;0;non
+02/11/2026 20:45;Italian Serie A;Atalanta;Parma;Valerio Crezzini;22.9;4.36;23.4;0;0;non
+02/11/2026 20:45;French Ligue 1;Lorient;Brest;Jérémie Pignard;31.7;3.16;29.4;1;0;oui
+02/11/2026 20:45;French Ligue 2;Stade de Reims;Sochaux;;24.4;4.09;24.6;0;0;non
 02/11/2026 20:45;French Ligue 2;Red Star FC 93;AS Nancy Lorraine;;24.9;4.02;24.6;1;1;oui
-02/11/2026 21:00;English Premier League;Newcastle United;Everton;John Brooks;23.6;4.25;20.8;0;0;non
-02/11/2026 21:00;Spanish LALIGA;Deportivo;Osasuna;Jon González Esteban;28.3;3.53;28.1;0;0;non
+02/11/2026 21:00;English Premier League;Newcastle United;Everton;John Brooks;23.6;4.24;20.8;0;0;non
+02/11/2026 21:00;Spanish LALIGA;Deportivo;Osasuna;Jon González Esteban;28.6;3.50;28.3;0;0;non
 02/11/2026 21:00;Spanish LALIGA 2;Mallorca;Cádiz;;25.1;3.98;25.2;0;0;non
-02/11/2026 21:15;Portuguese Primeira Liga;Benfica;Alverca;Bruno Costa;29.9;3.35;30.5;1;0;oui
-02/11/2026 21:15;Portuguese Primeira Liga;Gil Vicente;Vitória de Guimaraes;Hélder Carvalho;33.5;2.98;30.5;0;0;non
+02/11/2026 21:15;Portuguese Primeira Liga;Benfica;Alverca;Bruno Costa;28.9;3.46;30.5;1;0;oui
+02/11/2026 21:15;Portuguese Primeira Liga;Gil Vicente;Vitória de Guimaraes;Hélder Carvalho;33.6;2.98;30.5;0;0;non
 02/11/2026 23:00;Argentine Liga Profesional de Fútbol;Platense;Central Córdoba (Santiago del Estero);;21.0;4.77;21.6;0;0;non
 02/11/2026 23:00;Argentine Liga Profesional de Fútbol;Defensa y Justicia;Independiente;;22.4;4.47;21.6;0;1;oui
-03/11/2026 00:00;Brazilian Serie A;Red Bull Bragantino;Santos;Edina Alves Batista;27.2;3.68;23.5;0;0;non
+03/11/2026 00:00;Brazilian Serie A;Red Bull Bragantino;Santos;Edina Alves Batista;27.2;3.68;23.4;0;0;non
 03/11/2026 01:15;Argentine Liga Profesional de Fútbol;Atlético Tucumán;Argentinos Juniors;;21.7;4.60;21.6;1;0;oui
 03/11/2026 01:15;Argentine Liga Profesional de Fútbol;Independiente Rivadavia;Banfield;;22.2;4.50;21.6;0;0;non
-03/11/2026 18:45;UEFA Champions League;Shakhtar Donetsk;Sporting CP;Ivan Kružliak;29.6;3.38;28.5;0;0;non
-03/11/2026 18:45;UEFA Champions League;Galatasaray;VfB Stuttgart;Chris Kavanagh;26.6;3.77;28.5;0;0;non
+03/11/2026 18:45;UEFA Champions League;Shakhtar Donetsk;Sporting CP;Ivan Kružliak;29.6;3.38;28.4;0;0;non
+03/11/2026 18:45;UEFA Champions League;Galatasaray;VfB Stuttgart;Chris Kavanagh;26.5;3.77;28.4;0;0;non
 03/11/2026 19:00;Swedish Allsvenskan;IK Sirius;Halmstads BK;;21.4;4.66;20.4;1;0;oui
-03/11/2026 20:45;English League Championship;Charlton Athletic;Bolton Wanderers;Steve Martin;16.1;6.23;16.8;0;0;non
-03/11/2026 20:45;English League Championship;Watford;Lincoln City;James Bell;16.1;6.21;16.8;0;0;non
-03/11/2026 20:45;English League Championship;Queens Park Rangers;Burnley;Tom Reeves;17.4;5.75;16.8;0;0;non
-03/11/2026 20:45;English League Championship;Preston North End;Sheffield United;John Busby;17.6;5.70;16.8;0;0;non
-03/11/2026 20:45;English League Championship;Portsmouth;Swansea City;Matthew Corlett;17.4;5.76;16.8;0;1;oui
+03/11/2026 20:45;English League Championship;Charlton Athletic;Bolton Wanderers;Steve Martin;16.1;6.22;16.8;0;0;non
+03/11/2026 20:45;English League Championship;Watford;Lincoln City;James Bell;16.1;6.20;16.8;0;0;non
+03/11/2026 20:45;English League Championship;Queens Park Rangers;Burnley;Tom Reeves;17.4;5.74;16.8;0;0;non
+03/11/2026 20:45;English League Championship;Preston North End;Sheffield United;John Busby;17.6;5.69;16.8;0;0;non
+03/11/2026 20:45;English League Championship;Portsmouth;Swansea City;Matthew Corlett;17.4;5.75;16.8;0;1;oui
 03/11/2026 20:45;English League Championship;Derby County;Norwich City;Samuel Allison;16.1;6.22;16.8;0;0;non
 03/11/2026 20:45;English League Championship;Blackburn Rovers;Stoke City;Andrew Kitchen;15.6;6.41;16.8;0;0;non
 03/11/2026 20:45;English League One;Wigan Athletic;Mansfield Town;;17.8;5.63;17.8;0;0;non
 03/11/2026 20:45;English League One;Huddersfield Town;Luton Town;;18.2;5.48;17.8;0;0;non
 03/11/2026 20:45;English League Two;Northampton Town;Oldham Athletic;;23.5;4.25;23.3;0;0;non
-03/11/2026 21:00;English League Championship;West Bromwich Albion;Southampton;Joshua Smith;17.9;5.59;16.8;1;0;oui
-03/11/2026 21:00;English League Championship;Birmingham City;Millwall;David Webb;15.0;6.67;16.8;0;0;non
-03/11/2026 21:00;UEFA Champions League;Feyenoord Rotterdam;Internazionale;Glenn Nyberg;27.9;3.59;28.5;0;0;non
-03/11/2026 21:00;UEFA Champions League;Manchester United;AS Roma;Jesús Gil Manzano;29.4;3.40;28.5;1;1;oui
-03/11/2026 21:00;UEFA Champions League;Villarreal;Paris Saint-Germain;Felix Zwayer;31.4;3.18;28.5;0;0;non
-03/11/2026 21:00;UEFA Champions League;Bodo/Glimt;Lille;João Pinheiro;26.4;3.79;28.5;0;0;non
-03/11/2026 21:00;UEFA Champions League;LASK Linz;Slovan Bratislava;Donatas Rumšas;27.3;3.67;28.5;0;0;non
-03/11/2026 21:00;UEFA Champions League;Atlético Madrid;Bayern Munich;François Letexier;27.1;3.69;28.5;0;0;non
-03/11/2026 21:00;UEFA Champions League;Barcelona;Aston Villa;Davide Massa;30.5;3.28;28.5;0;0;non
-03/11/2026 23:30;Brazilian Serie A;Chapecoense;Mirassol;Lucas Paulo Torezin;23.3;4.28;23.5;0;2;oui
-04/11/2026 01:30;Brazilian Serie A;Internacional;Coritiba;Fernando de Salles Nascimento;21.4;4.66;23.5;1;0;oui
-04/11/2026 16:30;UEFA Europa League;Stade Rennais;Olympiacos;;26.8;3.73;26.0;0;0;non
-04/11/2026 18:45;UEFA Champions League;Fenerbahce;Liverpool;Clément Turpin;30.9;3.23;28.5;0;0;non
-04/11/2026 18:45;UEFA Champions League;AEK Athens;Real Madrid;Maurizio Mariani;29.6;3.38;28.5;0;0;non
+03/11/2026 21:00;English League Championship;West Bromwich Albion;Southampton;Joshua Smith;17.3;5.78;16.8;1;0;oui
+03/11/2026 21:00;English League Championship;Birmingham City;Millwall;David Webb;15.9;6.30;16.8;0;0;non
+03/11/2026 21:00;UEFA Champions League;Feyenoord Rotterdam;Internazionale;Glenn Nyberg;27.9;3.59;28.4;0;0;non
+03/11/2026 21:00;UEFA Champions League;Manchester United;AS Roma;Jesús Gil Manzano;29.4;3.40;28.4;1;1;oui
+03/11/2026 21:00;UEFA Champions League;Villarreal;Paris Saint-Germain;Felix Zwayer;31.4;3.18;28.4;0;0;non
+03/11/2026 21:00;UEFA Champions League;Bodo/Glimt;Lille;João Pinheiro;26.4;3.79;28.4;0;0;non
+03/11/2026 21:00;UEFA Champions League;LASK Linz;Slovan Bratislava;Donatas Rumšas;27.3;3.67;28.4;0;0;non
+03/11/2026 21:00;UEFA Champions League;Atlético Madrid;Bayern Munich;François Letexier;27.1;3.69;28.4;0;0;non
+03/11/2026 21:00;UEFA Champions League;Barcelona;Aston Villa;Davide Massa;30.5;3.28;28.4;0;0;non
+03/11/2026 23:30;Brazilian Serie A;Chapecoense;Mirassol;Lucas Paulo Torezin;23.3;4.29;23.4;0;2;oui
+04/11/2026 01:30;Brazilian Serie A;Internacional;Coritiba;Fernando de Salles Nascimento;21.4;4.67;23.4;1;0;oui
+04/11/2026 16:30;UEFA Europa League;Stade Rennais;Olympiacos;;26.7;3.74;25.9;0;0;non
+04/11/2026 18:45;UEFA Champions League;Fenerbahce;Liverpool;Clément Turpin;30.9;3.23;28.4;0;0;non
+04/11/2026 18:45;UEFA Champions League;AEK Athens;Real Madrid;Maurizio Mariani;29.6;3.38;28.4;0;0;non
 04/11/2026 20:30;Belgian Pro League;KV Kortrijk;KV Mechelen;;25.7;3.90;25.8;0;0;non
 04/11/2026 20:45;English League Championship;Wrexham;Middlesbrough;Oliver Langford;15.3;6.54;16.8;0;0;non
 04/11/2026 20:45;English League Championship;Cardiff City;West Ham United;Edward Duckworth;14.8;6.77;16.8;1;0;oui
 04/11/2026 20:45;English League One;Oxford United;Reading;;17.0;5.88;17.8;0;0;non
 04/11/2026 21:00;English League Championship;Bristol City;Wolverhampton Wanderers;Tom Nield;16.7;5.98;16.8;0;0;non
-04/11/2026 21:00;UEFA Champions League;FC Porto;Napoli;Michael Oliver;23.5;4.25;28.5;1;0;oui
-04/11/2026 21:00;UEFA Champions League;Viking FK;Sabah FK;Sander Van der Eijk;26.2;3.82;28.5;1;0;oui
-04/11/2026 21:00;UEFA Champions League;PSV Eindhoven;Club Brugge;Irfan Peljto;28.0;3.57;28.5;0;0;non
-04/11/2026 21:00;UEFA Champions League;Borussia Dortmund;Real Betis;Serdar Gözübüyük;27.0;3.71;28.5;0;0;non
-04/11/2026 21:00;UEFA Champions League;Lens;Como;Rohit Saggi;25.3;3.95;28.5;0;0;non
-04/11/2026 21:00;UEFA Champions League;RB Leipzig;Manchester City;Marco Guida;27.1;3.69;28.5;0;0;non
-04/11/2026 21:00;UEFA Champions League;Slavia Prague;Arsenal;Tobias Stieler;28.4;3.53;28.5;0;0;non
-04/11/2026 23:30;Brazilian Serie A;Athletico-PR;Vasco da Gama;Ramon Abatti Abel;22.9;4.38;23.5;0;0;non
-04/11/2026 23:30;Brazilian Serie A;Flamengo;Grêmio;Paulo Zanovelli da Silva;24.5;4.08;23.5;0;0;non
-05/11/2026 01:30;Brazilian Serie A;São Paulo;Corinthians;Raphael Claus;22.8;4.38;23.5;0;0;non
-05/11/2026 01:30;Brazilian Serie A;Botafogo;Atlético-MG;Lucas Casagrande;20.6;4.85;23.5;0;0;non
-05/11/2026 18:45;UEFA Europa League;Crystal Palace;TSG Hoffenheim;;26.2;3.82;26.0;0;0;non
-05/11/2026 18:45;UEFA Europa League;Lillestrom;Viktoria Plzen;;26.2;3.82;26.0;0;0;non
-05/11/2026 18:45;UEFA Europa League;Sparta Prague;AFC Bournemouth;;25.8;3.87;26.0;0;1;oui
-05/11/2026 18:45;UEFA Europa League;AC Milan;Ferencvaros;;26.7;3.75;26.0;0;0;non
-05/11/2026 18:45;UEFA Europa League;NEC Nijmegen;Omonia Nicosia;;27.1;3.69;26.0;0;0;non
-05/11/2026 18:45;UEFA Europa League;Levski Sofia;Jagiellonia Bialystok;;25.5;3.93;26.0;0;0;non
-05/11/2026 18:45;UEFA Europa League;Real Sociedad;Lyon;;24.8;4.04;26.0;0;0;non
-05/11/2026 18:45;UEFA Europa League;Anderlecht;RB Salzburg;;24.6;4.07;26.0;0;0;non
+04/11/2026 21:00;UEFA Champions League;FC Porto;Napoli;Michael Oliver;23.5;4.25;28.4;1;0;oui
+04/11/2026 21:00;UEFA Champions League;Viking FK;Sabah FK;Sander Van der Eijk;26.2;3.82;28.4;1;0;oui
+04/11/2026 21:00;UEFA Champions League;PSV Eindhoven;Club Brugge;Irfan Peljto;28.0;3.58;28.4;0;0;non
+04/11/2026 21:00;UEFA Champions League;Borussia Dortmund;Real Betis;Serdar Gözübüyük;27.0;3.71;28.4;0;0;non
+04/11/2026 21:00;UEFA Champions League;Lens;Como;Rohit Saggi;25.3;3.95;28.4;0;0;non
+04/11/2026 21:00;UEFA Champions League;RB Leipzig;Manchester City;Marco Guida;27.1;3.69;28.4;0;0;non
+04/11/2026 21:00;UEFA Champions League;Slavia Prague;Arsenal;Tobias Stieler;28.4;3.53;28.4;0;0;non
+04/11/2026 23:30;Brazilian Serie A;Athletico-PR;Vasco da Gama;Ramon Abatti Abel;22.8;4.38;23.4;0;0;non
+04/11/2026 23:30;Brazilian Serie A;Flamengo;Grêmio;Paulo Zanovelli da Silva;23.8;4.20;23.4;0;0;non
+05/11/2026 01:30;Brazilian Serie A;São Paulo;Corinthians;Raphael Claus;22.8;4.39;23.4;0;0;non
+05/11/2026 01:30;Brazilian Serie A;Botafogo;Atlético-MG;Lucas Casagrande;20.6;4.85;23.4;0;0;non
+05/11/2026 18:45;UEFA Europa League;Crystal Palace;TSG Hoffenheim;;26.2;3.82;25.9;0;0;non
+05/11/2026 18:45;UEFA Europa League;Lillestrom;Viktoria Plzen;;26.1;3.83;25.9;0;0;non
+05/11/2026 18:45;UEFA Europa League;Sparta Prague;AFC Bournemouth;;25.8;3.88;25.9;0;1;oui
+05/11/2026 18:45;UEFA Europa League;AC Milan;Ferencvaros;;26.6;3.76;25.9;0;0;non
+05/11/2026 18:45;UEFA Europa League;NEC Nijmegen;Omonia Nicosia;;27.0;3.70;25.9;0;0;non
+05/11/2026 18:45;UEFA Europa League;Levski Sofia;Jagiellonia Bialystok;;25.4;3.93;25.9;0;0;non
+05/11/2026 18:45;UEFA Europa League;Real Sociedad;Lyon;;24.7;4.05;25.9;0;0;non
+05/11/2026 18:45;UEFA Europa League;Anderlecht;RB Salzburg;;24.5;4.08;25.9;0;0;non
 05/11/2026 18:45;UEFA Conference League;Mjällby AIF;Borac Banja Luka;;23.5;4.26;23.9;0;0;non
 05/11/2026 18:45;UEFA Conference League;Lincoln Red Imps;Hajduk Split;;23.9;4.19;23.9;0;0;non
 05/11/2026 18:45;UEFA Conference League;Trabzonspor;SC Freiburg;;23.8;4.20;23.9;0;0;non
 05/11/2026 18:45;UEFA Conference League;KuPS Kuopio;KAA Gent;;23.4;4.28;23.9;0;0;non
-05/11/2026 18:45;UEFA Conference League;Red Star Belgrade;Inter D'Escaldes;;23.8;4.21;23.9;0;0;non
-05/11/2026 18:45;UEFA Conference League;FC Thun;Heart of Midlothian;;23.7;4.21;23.9;0;0;non
-05/11/2026 18:45;UEFA Conference League;FC Midtjylland;Ajax Amsterdam;;23.8;4.21;23.9;0;0;non
-05/11/2026 18:45;UEFA Conference League;Atalanta;Kairat Almaty;;24.9;4.02;23.9;0;0;non
+05/11/2026 18:45;UEFA Conference League;Red Star Belgrade;Inter D'Escaldes;;23.7;4.21;23.9;0;0;non
+05/11/2026 18:45;UEFA Conference League;FC Thun;Heart of Midlothian;;23.7;4.22;23.9;0;0;non
+05/11/2026 18:45;UEFA Conference League;FC Midtjylland;Ajax Amsterdam;;23.7;4.21;23.9;0;0;non
+05/11/2026 18:45;UEFA Conference League;Atalanta;Kairat Almaty;;24.8;4.03;23.9;0;0;non
 05/11/2026 18:45;UEFA Conference League;AGF;Braga;;24.5;4.08;23.9;0;0;non
 05/11/2026 19:00;Argentine Liga Profesional de Fútbol;Aldosivi;River Plate;;21.7;4.61;21.6;0;1;oui
-05/11/2026 21:00;UEFA Europa League;Celtic;Besiktas;;25.1;3.98;26.0;0;1;oui
-05/11/2026 21:00;UEFA Europa League;Sunderland;Dinamo Zagreb;;26.3;3.81;26.0;0;0;non
-05/11/2026 21:00;UEFA Europa League;SK Sturm Graz;NK Celje;;26.0;3.85;26.0;0;0;non
-05/11/2026 21:00;UEFA Europa League;Benfica;Lech Poznan;;27.7;3.61;26.0;0;0;non
-05/11/2026 21:00;UEFA Europa League;AZ Alkmaar;Juventus;;26.0;3.84;26.0;0;0;non
-05/11/2026 21:00;UEFA Europa League;Torreense;Ararat-Armenia;;25.6;3.91;26.0;0;0;non
-05/11/2026 21:00;UEFA Europa League;Celta Vigo;Union St.-Gilloise;;25.6;3.91;26.0;0;1;oui
-05/11/2026 21:00;UEFA Europa League;Hapoel Be'er;OFI Crete;;26.2;3.81;26.0;0;0;non
-05/11/2026 21:00;UEFA Europa League;Bayer Leverkusen;Marseille;;27.1;3.69;26.0;0;0;non
+05/11/2026 21:00;UEFA Europa League;Celtic;Besiktas;;25.1;3.98;25.9;0;1;oui
+05/11/2026 21:00;UEFA Europa League;Sunderland;Dinamo Zagreb;;26.2;3.82;25.9;0;0;non
+05/11/2026 21:00;UEFA Europa League;SK Sturm Graz;NK Celje;;25.9;3.85;25.9;0;0;non
+05/11/2026 21:00;UEFA Europa League;Benfica;Lech Poznan;;27.7;3.61;25.9;0;0;non
+05/11/2026 21:00;UEFA Europa League;AZ Alkmaar;Juventus;;26.0;3.85;25.9;0;0;non
+05/11/2026 21:00;UEFA Europa League;Torreense;Ararat-Armenia;;25.5;3.92;25.9;0;0;non
+05/11/2026 21:00;UEFA Europa League;Celta Vigo;Union St.-Gilloise;;25.6;3.91;25.9;0;1;oui
+05/11/2026 21:00;UEFA Europa League;Hapoel Be'er;OFI Crete;;26.2;3.82;25.9;0;0;non
+05/11/2026 21:00;UEFA Europa League;Bayer Leverkusen;Marseille;;27.0;3.70;25.9;0;0;non
 05/11/2026 21:00;UEFA Conference League;F.C. København;Iberia 1999;;24.6;4.07;23.9;1;0;oui
 05/11/2026 21:00;UEFA Conference League;Universitatea Craiova;Egnatia;;23.8;4.20;23.9;0;0;non
-05/11/2026 21:00;UEFA Conference League;Riga FC;Jablonec;;24.1;4.14;23.9;1;0;oui
+05/11/2026 21:00;UEFA Conference League;Riga FC;Jablonec;;24.1;4.15;23.9;1;0;oui
 05/11/2026 21:00;UEFA Conference League;Panathinaikos;CSKA Sofia;;25.2;3.97;23.9;0;0;non
 05/11/2026 21:00;UEFA Conference League;Sint-Truidense;SK Brann;;24.0;4.17;23.9;0;0;non
-05/11/2026 21:00;UEFA Conference League;Getafe;Brighton & Hove Albion;;22.8;4.39;23.9;0;0;non
+05/11/2026 21:00;UEFA Conference League;Getafe;Brighton & Hove Albion;;22.8;4.38;23.9;0;0;non
 05/11/2026 21:00;UEFA Conference League;FC Twente;Pafos;;24.2;4.13;23.9;0;0;non
 05/11/2026 21:00;UEFA Conference League;FC Lugano;Kauno Zalgiris;;24.6;4.06;23.9;0;0;non
-05/11/2026 21:00;UEFA Conference League;AS Monaco;FC Nordsjælland;;23.7;4.21;23.9;0;0;non
+05/11/2026 21:00;UEFA Conference League;AS Monaco;FC Nordsjælland;;23.7;4.22;23.9;0;0;non
 05/11/2026 23:15;Argentine Liga Profesional de Fútbol;Gimnasia La Plata;Belgrano (Córdoba);;22.6;4.42;21.6;0;0;non
-05/11/2026 23:30;Brazilian Serie A;Palmeiras;Remo;Wilton Sampaio;23.6;4.23;23.5;0;0;non
-06/11/2026 01:30;Brazilian Serie A;Cruzeiro;Bahia;Rafael Klein;24.1;4.14;23.5;1;0;oui
+05/11/2026 23:30;Brazilian Serie A;Palmeiras;Remo;Wilton Sampaio;23.6;4.23;23.4;0;0;non
+06/11/2026 01:30;Brazilian Serie A;Cruzeiro;Bahia;Rafael Klein;24.1;4.15;23.4;1;0;oui
 06/11/2026 09:40;Australian A-League Men;Sydney FC;Central Coast Mariners FC;;20.0;5.00;20.4;1;1;oui
 06/11/2026 18:00;Turkish Super Lig;Gaziantep FK;Kasimpasa;;26.8;3.73;27.3;0;1;oui
 06/11/2026 18:30;German 2. Bundesliga;TSV Eintracht Braunschweig;Energie Cottbus;;27.6;3.63;27.4;0;0;non
@@ -215,7 +215,7 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 06/11/2026 20:00;Dutch Keuken Kampioen Divisie;Helmond Sport;FC Volendam;;23.5;4.25;23.8;0;0;non
 06/11/2026 20:00;Dutch Keuken Kampioen Divisie;FC Eindhoven;Jong Ajax;;24.2;4.13;23.8;0;1;oui
 06/11/2026 20:00;Dutch Keuken Kampioen Divisie;FC Dordrecht;NAC Breda;;23.9;4.19;23.8;0;0;non
-06/11/2026 20:00;French Ligue 2;AS Nancy Lorraine;Sochaux;;24.3;4.11;24.6;0;0;non
+06/11/2026 20:00;French Ligue 2;AS Nancy Lorraine;Sochaux;;24.3;4.12;24.6;0;0;non
 06/11/2026 20:00;French Ligue 2;Montpellier;Metz;;25.7;3.89;24.6;0;0;non
 06/11/2026 20:00;French Ligue 2;Grenoble;Stade de Reims;;23.7;4.21;24.6;0;0;non
 06/11/2026 20:00;French Ligue 2;Dunkerque;Guingamp;;25.4;3.93;24.6;0;0;non
@@ -224,16 +224,16 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 06/11/2026 20:30;German Bundesliga;Hamburg SV;Borussia Mönchengladbach;Sven Jablonski;22.9;4.36;26.0;0;0;non
 06/11/2026 20:30;Italian Serie B;Ascoli;Palermo;;21.4;4.66;21.8;0;0;non
 06/11/2026 20:45;Italian Serie A;Venezia;Udinese;Juan Luca Sacchi;24.2;4.13;23.4;0;0;non
-06/11/2026 20:45;French Ligue 1;Toulouse;Strasbourg;Mathieu Vernice;33.3;3.00;29.3;0;0;non
+06/11/2026 20:45;French Ligue 1;Toulouse;Strasbourg;Mathieu Vernice;33.3;3.00;29.4;0;0;non
 06/11/2026 20:45;Belgian Pro League;Standard Liege;Waasland-Beveren;;26.2;3.81;25.8;1;0;oui
 06/11/2026 21:00;English Premier League;Everton;Coventry City;Stuart Attwell;21.1;4.73;20.8;0;0;non
 06/11/2026 21:00;English League Championship;Derby County;Bolton Wanderers;James Bell;16.1;6.21;16.8;0;0;non
-06/11/2026 21:00;Spanish LALIGA;Sevilla;Alavés;Luis Bestard Servera;26.5;3.77;28.1;1;0;oui
-06/11/2026 21:45;Portuguese Primeira Liga;FC Famalicao;Arouca;Gustavo Correia;30.2;3.31;30.5;0;0;non
+06/11/2026 21:00;Spanish LALIGA;Sevilla;Alavés;Luis Bestard Servera;26.8;3.74;28.3;1;0;oui
+06/11/2026 21:45;Portuguese Primeira Liga;FC Famalicao;Arouca;Gustavo Correia;30.3;3.30;30.5;0;0;non
 06/11/2026 23:15;Argentine Liga Profesional de Fútbol;Unión (Santa Fe);Vélez Sarsfield;;21.0;4.77;21.6;1;0;oui
 06/11/2026 23:15;Argentine Liga Profesional de Fútbol;San Lorenzo;Platense;;20.3;4.93;21.6;0;0;non
 06/11/2026 23:15;Argentine Liga Profesional de Fútbol;Independiente;Deportivo Riestra;;21.7;4.61;21.6;0;0;non
-07/11/2026 00:00;Brazilian Serie A;Vitória;Fluminense;Rodrigo Pereira de Lima;25.1;3.99;23.5;0;0;non
+07/11/2026 00:00;Brazilian Serie A;Vitória;Fluminense;Rodrigo Pereira de Lima;25.1;3.99;23.4;0;0;non
 07/11/2026 02:00;Argentine Liga Profesional de Fútbol;Banfield;Atlético Tucumán;;22.5;4.44;21.6;0;0;non
 07/11/2026 02:00;Argentine Liga Profesional de Fútbol;Tigre;Sarmiento (Junín);;22.4;4.46;21.6;0;1;oui
 07/11/2026 02:00;Mexican Liga BBVA MX;Necaxa;Tijuana;;36.5;2.74;35.4;0;0;non
@@ -255,9 +255,9 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 07/11/2026 13:30;English Premier League;Leeds United;Tottenham Hotspur;John Brooks;22.7;4.40;20.8;0;0;non
 07/11/2026 13:30;English League Championship;Wrexham;Wolverhampton Wanderers;Andrew Kitchen;15.8;6.34;16.8;0;0;non
 07/11/2026 13:30;English League Championship;Portsmouth;Stoke City;Ben Speedie;14.6;6.83;16.8;0;0;non
-07/11/2026 13:30;English League Championship;Bristol City;Norwich City;Joshua Smith;18.1;5.53;16.8;0;1;oui
+07/11/2026 13:30;English League Championship;Bristol City;Norwich City;Joshua Smith;17.5;5.72;16.8;0;1;oui
 07/11/2026 14:00;French Ligue 2;Clermont Foot;Rodez Aveyron;;23.9;4.19;24.6;0;0;non
-07/11/2026 14:00;Spanish LALIGA;Málaga;Racing Santander;Isidro Díaz de Mera;27.1;3.70;28.1;0;0;non
+07/11/2026 14:00;Spanish LALIGA;Málaga;Racing Santander;Isidro Díaz de Mera;25.4;3.93;28.3;0;0;non
 07/11/2026 14:00;Spanish LALIGA 2;Burgos;RC Celta Fortuna;;25.4;3.94;25.2;0;0;non
 07/11/2026 14:00;Turkish Super Lig;Samsunspor;Konyaspor;;27.8;3.59;27.3;0;0;non
 07/11/2026 15:00;Italian Serie A;Cagliari;Frosinone;Giovanni Ayroldi;22.8;4.38;23.4;0;0;non
@@ -272,19 +272,19 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 07/11/2026 15:30;German Bundesliga;Borussia Dortmund;SV Elversberg;Harm Osmers;24.9;4.02;26.0;0;0;non
 07/11/2026 16:00;Scottish Premiership;St Johnstone;Dundee;;27.2;3.67;26.6;0;0;non
 07/11/2026 16:00;Scottish Premiership;Dundee United;Motherwell;;27.3;3.66;26.6;0;1;oui
-07/11/2026 16:00;English Premier League;Arsenal;Hull City;Farai Hallam;19.4;5.14;20.8;0;0;non
+07/11/2026 16:00;English Premier League;Arsenal;Hull City;Farai Hallam;19.8;5.06;20.8;0;0;non
 07/11/2026 16:00;Belgian Pro League;KVC Westerlo;Royal Charleroi SC;;26.9;3.71;25.8;0;1;oui
 07/11/2026 16:00;English Premier League;Fulham;Newcastle United;Robert Jones;21.9;4.57;20.8;0;0;non
 07/11/2026 16:00;English League Championship;West Bromwich Albion;Millwall;Thomas Bramall;16.4;6.11;16.8;0;0;non
 07/11/2026 16:00;English League Championship;Watford;Middlesbrough;Gavin Ward;16.6;6.03;16.8;0;0;non
-07/11/2026 16:00;English League Championship;Queens Park Rangers;Lincoln City;Robert Madley;15.9;6.29;16.8;0;0;non
+07/11/2026 16:00;English League Championship;Queens Park Rangers;Lincoln City;Robert Madley;16.5;6.05;16.8;0;0;non
 07/11/2026 16:00;English League Championship;Preston North End;Southampton;Tom Nield;16.0;6.27;16.8;0;0;non
 07/11/2026 16:00;English League Championship;Charlton Athletic;Sheffield United;Matthew Corlett;17.1;5.85;16.8;0;0;non
-07/11/2026 16:00;English League Championship;Cardiff City;Burnley;Oliver Langford;16.0;6.25;16.8;1;0;oui
-07/11/2026 16:00;English League Championship;Blackburn Rovers;West Ham United;Thomas Kirk;16.6;6.01;16.8;0;0;non
+07/11/2026 16:00;English League Championship;Cardiff City;Burnley;Oliver Langford;16.0;6.24;16.8;1;0;oui
+07/11/2026 16:00;English League Championship;Blackburn Rovers;West Ham United;Thomas Kirk;16.4;6.11;16.8;0;0;non
 07/11/2026 16:00;English League Championship;Birmingham City;Swansea City;Anthony Backhouse;17.3;5.79;16.8;0;1;oui
 07/11/2026 16:00;Greek Super League;Volos NFC;Kifisia;;31.0;3.23;29.8;0;0;non
-07/11/2026 16:15;Spanish LALIGA;Espanyol;Deportivo;Alejandro Quintero González;30.2;3.32;28.1;0;0;non
+07/11/2026 16:15;Spanish LALIGA;Espanyol;Deportivo;Alejandro Quintero González;30.5;3.28;28.3;0;0;non
 07/11/2026 16:15;Spanish LALIGA 2;Cádiz;Real Oviedo;;24.3;4.11;25.2;0;0;non
 07/11/2026 16:30;Dutch Eredivisie;Fortuna Sittard;Telstar;Dennis Higler;21.4;4.68;21.7;1;0;oui
 07/11/2026 16:30;Dutch Keuken Kampioen Divisie;FC Den Bosch;Jong FC Utrecht;;24.4;4.11;23.8;0;0;non
@@ -298,17 +298,17 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 07/11/2026 18:00;Danish Superliga;Odense Boldklub;Viborg FF;;24.3;4.12;24.9;0;0;non
 07/11/2026 18:00;Italian Serie A;Parma;Bologna;Luca Zufferli;26.7;3.74;23.4;1;1;oui
 07/11/2026 18:15;Belgian Pro League;OH Leuven;KV Mechelen;;25.9;3.87;25.8;0;0;non
-07/11/2026 18:30;English Premier League;Nottingham Forest;Manchester City;Sam Barrott;21.9;4.58;20.8;0;0;non
-07/11/2026 18:30;Spanish LALIGA;Osasuna;Athletic Club;Miguel Sesma Espinosa;32.8;3.05;28.1;0;0;non
+07/11/2026 18:30;English Premier League;Nottingham Forest;Manchester City;Sam Barrott;21.9;4.57;20.8;0;0;non
+07/11/2026 18:30;Spanish LALIGA;Osasuna;Athletic Club;Miguel Sesma Espinosa;33.0;3.03;28.3;0;0;non
 07/11/2026 18:30;Spanish LALIGA 2;Leganés;Albacete;;24.5;4.07;25.2;1;2;oui
-07/11/2026 18:30;Spanish LALIGA 2;Córdoba;Ceuta;;25.7;3.90;25.2;0;0;non
+07/11/2026 18:30;Spanish LALIGA 2;Córdoba;Ceuta;;25.6;3.90;25.2;0;0;non
 07/11/2026 18:30;German Bundesliga;VfB Stuttgart;Werder Bremen;Sören Storks;24.7;4.04;26.0;0;0;non
 07/11/2026 18:30;Greek Super League;Aris;Panetolikos;;30.2;3.31;29.8;0;0;non
 07/11/2026 18:45;Dutch Eredivisie;ADO Den Haag;Sparta Rotterdam;Alex Bos;19.1;5.23;21.7;0;0;non
 07/11/2026 18:45;Scottish Premiership;Aberdeen;Hibernian;;26.6;3.76;26.6;0;0;non
 07/11/2026 19:00;Argentine Liga Profesional de Fútbol;Talleres (Córdoba);Estudiantes de La Plata;;20.9;4.79;21.6;0;0;non
 07/11/2026 19:00;Argentine Liga Profesional de Fútbol;Gimnasia (Mendoza);Independiente Rivadavia;;21.8;4.59;21.6;0;0;non
-07/11/2026 19:00;French Ligue 1;AJ Auxerre;Paris FC;Marc Bollengier;34.1;2.93;29.3;0;0;non
+07/11/2026 19:00;French Ligue 1;AJ Auxerre;Paris FC;Marc Bollengier;33.9;2.95;29.4;0;0;non
 07/11/2026 19:00;Portuguese Primeira Liga;Alverca;Casa Pia;Sérgio Guelho;29.3;3.41;30.5;0;0;non
 07/11/2026 19:30;Austrian Bundesliga;SV Josko Ried;LASK Linz;;29.8;3.35;27.6;0;0;non
 07/11/2026 19:30;Italian Serie B;Benevento;US Avellino;;22.0;4.55;21.8;0;0;non
@@ -320,12 +320,12 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 07/11/2026 20:45;Belgian Pro League;Antwerp;Lommel SK;;26.0;3.84;25.8;1;1;oui
 07/11/2026 21:00;Dutch Eredivisie;Excelsior;Go Ahead Eagles;Jeroen Manschot;22.2;4.51;21.7;0;0;non
 07/11/2026 21:00;Scottish Premiership;St Mirren;Rangers;;27.3;3.67;26.6;0;1;oui
-07/11/2026 21:00;Spanish LALIGA;Valencia;Real Madrid;Francisco Hernández Maeso;27.9;3.58;28.1;0;0;non
-07/11/2026 21:05;French Ligue 1;Paris Saint-Germain;Troyes;Ruddy Buquet;27.6;3.62;29.3;0;0;non
+07/11/2026 21:00;Spanish LALIGA;Valencia;Real Madrid;Francisco Hernández Maeso;24.8;4.04;28.3;0;0;non
+07/11/2026 21:05;French Ligue 1;Paris Saint-Germain;Troyes;Ruddy Buquet;27.7;3.62;29.4;0;0;non
 07/11/2026 21:30;Argentine Liga Profesional de Fútbol;Rosario Central;Estudiantes de Río Cuarto;;22.5;4.44;21.6;0;0;non
 07/11/2026 21:30;Argentine Liga Profesional de Fútbol;Boca Juniors;Defensa y Justicia;;21.4;4.67;21.6;0;0;non
 07/11/2026 21:30;Argentine Liga Profesional de Fútbol;Argentinos Juniors;Huracán;;21.6;4.62;21.6;0;0;non
-07/11/2026 21:30;Portuguese Primeira Liga;Sporting CP;Moreirense;João Gonçalves;32.5;3.08;30.5;0;0;non
+07/11/2026 21:30;Portuguese Primeira Liga;Sporting CP;Moreirense;João Gonçalves;30.9;3.24;30.5;0;0;non
 07/11/2026 22:00;MLS;CF Montréal;Vancouver Whitecaps;;26.5;3.78;25.9;0;0;non
 07/11/2026 22:00;MLS;Chicago Fire FC;Columbus Crew;;26.8;3.73;25.9;2;0;oui
 07/11/2026 22:00;MLS;D.C. United;New York City FC;;26.9;3.72;25.9;0;0;non
@@ -371,7 +371,7 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 08/11/2026 14:00;Swedish Allsvenskan;IFK Göteborg;Malmö FF;;21.8;4.58;20.8;0;0;non
 08/11/2026 14:00;Swedish Allsvenskan;Halmstads BK;Djurgården;;19.8;5.05;20.8;0;0;non
 08/11/2026 14:00;Danish Superliga;AGF;AC Horsens;;25.0;4.00;24.3;0;0;non
-08/11/2026 14:00;Spanish LALIGA;Elche;Real Betis;César Soto Grado;27.1;3.68;28.0;0;0;non
+08/11/2026 14:00;Spanish LALIGA;Elche;Real Betis;César Soto Grado;27.4;3.64;28.2;0;0;non
 08/11/2026 14:00;Turkish Super Lig;Çorum FK;Fenerbahce;;27.0;3.70;27.1;0;0;non
 08/11/2026 14:30;Norwegian Eliteserien;Tromso;Bodo/Glimt;;26.2;3.81;28.0;0;0;non
 08/11/2026 14:30;Dutch Eredivisie;FC Twente;Ajax Amsterdam;Joey Kooij;23.1;4.33;21.9;1;0;oui
@@ -379,25 +379,25 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 08/11/2026 14:30;Austrian Bundesliga;TSV Hartberg;SC Rheindorf Altach;;25.9;3.86;27.6;0;0;non
 08/11/2026 15:00;Italian Serie A;Monza;Atalanta;Claudio Allegretta;23.2;4.31;23.3;0;0;non
 08/11/2026 15:00;Italian Serie A;Genoa;AC Milan;Davide Massa;25.5;3.92;23.3;0;0;non
-08/11/2026 15:00;French Ligue 1;Stade Rennais;Lille;Clément Turpin;32.1;3.12;29.2;0;0;non
+08/11/2026 15:00;French Ligue 1;Stade Rennais;Lille;Clément Turpin;32.1;3.11;29.2;0;0;non
 08/11/2026 15:00;English Premier League;Ipswich Town;AFC Bournemouth;Simon Hooper;21.0;4.77;20.4;1;0;oui
-08/11/2026 15:00;English Premier League;Sunderland;Chelsea;Jarred Gillett;20.6;4.85;20.4;1;0;oui
-08/11/2026 15:00;English Premier League;Crystal Palace;Liverpool;Tony Harrington;20.5;4.89;20.4;1;0;oui
+08/11/2026 15:00;English Premier League;Sunderland;Chelsea;Jarred Gillett;20.6;4.84;20.4;1;0;oui
+08/11/2026 15:00;English Premier League;Crystal Palace;Liverpool;Tony Harrington;20.8;4.82;20.4;1;0;oui
 08/11/2026 15:00;English Premier League;Brighton & Hove Albion;Brentford;Michael Oliver;17.3;5.79;20.4;1;0;oui
 08/11/2026 15:00;Italian Serie B;Virtus Entella;Modena;;20.4;4.90;21.2;0;0;non
-08/11/2026 15:30;German Bundesliga;FC Cologne;Bayer Leverkusen;Felix Zwayer;28.1;3.55;25.7;0;0;non
+08/11/2026 15:30;German Bundesliga;FC Cologne;Bayer Leverkusen;Felix Zwayer;28.2;3.55;25.7;0;0;non
 08/11/2026 16:00;Danish Superliga;Randers FC;FC Nordsjælland;;24.1;4.14;24.3;0;0;non
 08/11/2026 16:00;Scottish Premiership;Heart of Midlothian;Falkirk;;25.8;3.88;26.7;1;0;oui
 08/11/2026 16:00;Belgian Pro League;KAA Gent;KV Kortrijk;;27.0;3.70;27.9;1;1;oui
 08/11/2026 16:00;Greek Super League;AEK Athens;Levadiakos;;29.5;3.39;29.3;1;0;oui
 08/11/2026 16:00;Greek Super League;Asteras Tripoli;Kalamata;;28.8;3.48;29.3;0;0;non
-08/11/2026 16:15;Spanish LALIGA;Real Sociedad;Rayo Vallecano;Juan Martínez Munuera;30.0;3.34;28.0;0;0;non
-08/11/2026 16:15;Spanish LALIGA 2;Girona;Almería;;26.2;3.82;25.7;0;0;non
+08/11/2026 16:15;Spanish LALIGA;Real Sociedad;Rayo Vallecano;Juan Martínez Munuera;30.2;3.31;28.2;0;0;non
+08/11/2026 16:15;Spanish LALIGA 2;Girona;Almería;;26.2;3.81;25.7;0;0;non
 08/11/2026 16:30;Swedish Allsvenskan;Kalmar FF;IK Sirius;;21.2;4.73;20.8;0;0;non
 08/11/2026 16:30;Swedish Allsvenskan;IF Brommapojkarna;Mjällby AIF;;19.3;5.19;20.8;0;0;non
 08/11/2026 16:30;Swedish Allsvenskan;AIK;BK Häcken;;19.8;5.05;20.8;0;0;non
-08/11/2026 16:30;Portuguese Primeira Liga;Santa Clara;Gil Vicente;Diogo Rosa;31.1;3.21;30.1;0;0;non
-08/11/2026 16:30;Portuguese Primeira Liga;C.D. Nacional;Académico de Viseu;Pedro Ramalho;31.7;3.15;30.1;0;0;non
+08/11/2026 16:30;Portuguese Primeira Liga;Santa Clara;Gil Vicente;Diogo Rosa;29.4;3.40;30.1;0;0;non
+08/11/2026 16:30;Portuguese Primeira Liga;C.D. Nacional;Académico de Viseu;Pedro Ramalho;31.8;3.15;30.1;0;0;non
 08/11/2026 16:30;Turkish Super Lig;Alanyaspor;Trabzonspor;;27.7;3.61;27.1;0;0;non
 08/11/2026 16:30;Greek Super League;Iraklis;Panathinaikos;;29.6;3.38;29.3;0;1;oui
 08/11/2026 16:45;Dutch Eredivisie;AZ Alkmaar;FC Groningen;Jannick van der Laan;19.5;5.14;21.9;2;0;oui
@@ -409,19 +409,19 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 08/11/2026 17:00;Norwegian Eliteserien;Viking FK;KFUM Oslo;;30.7;3.25;28.0;0;0;non
 08/11/2026 17:00;Scottish Premiership;Celtic;Kilmarnock;;26.2;3.82;26.7;1;1;oui
 08/11/2026 17:00;Austrian Bundesliga;SK Sturm Graz;RB Salzburg;;27.2;3.67;27.6;0;0;non
-08/11/2026 17:15;French Ligue 1;Le Mans;AS Monaco;Bastien Dechepy;34.3;2.92;29.2;0;0;non
-08/11/2026 17:15;French Ligue 1;Le Havre AC;Lorient;Aurélien Petit;28.3;3.53;29.2;0;0;non
-08/11/2026 17:15;French Ligue 1;Brest;Lyon;Jeremy Stinat;25.7;3.89;29.2;1;0;oui
-08/11/2026 17:15;French Ligue 1;Angers;Nice;Geoffrey Kubler;32.2;3.11;29.2;0;0;non
+08/11/2026 17:15;French Ligue 1;Le Mans;AS Monaco;Bastien Dechepy;34.3;2.91;29.2;0;0;non
+08/11/2026 17:15;French Ligue 1;Le Havre AC;Lorient;Aurélien Petit;28.4;3.53;29.2;0;0;non
+08/11/2026 17:15;French Ligue 1;Brest;Lyon;Jeremy Stinat;26.0;3.84;29.2;1;0;oui
+08/11/2026 17:15;French Ligue 1;Angers;Nice;Geoffrey Kubler;32.2;3.10;29.2;0;0;non
 08/11/2026 17:15;Italian Serie B;Carrarese;Sampdoria;;21.2;4.73;21.2;0;0;non
-08/11/2026 17:30;English Premier League;Manchester United;Aston Villa;Chris Kavanagh;19.0;5.28;20.4;1;1;oui
+08/11/2026 17:30;English Premier League;Manchester United;Aston Villa;Chris Kavanagh;19.0;5.27;20.4;1;1;oui
 08/11/2026 17:30;German Bundesliga;SC Freiburg;1. FC Union Berlin;Sascha Stegemann;23.8;4.20;25.7;1;0;oui
 08/11/2026 17:30;Greek Super League;OFI Crete;Atromitos;;29.5;3.39;29.3;0;0;non
 08/11/2026 18:00;Danish Superliga;FC Midtjylland;Sønderjyske Fodbold;;23.0;4.35;24.3;0;0;non
 08/11/2026 18:00;Italian Serie A;Internazionale;Como;Daniele Chiffi;24.4;4.10;23.3;0;0;non
 08/11/2026 18:30;Belgian Pro League;Union St.-Gilloise;Racing Genk;;27.1;3.69;27.9;0;0;non
-08/11/2026 18:30;Spanish LALIGA;Villarreal;Getafe;Carlos Muñiz Muñoz;25.8;3.88;28.0;0;0;non
-08/11/2026 18:30;Spanish LALIGA;Celta Vigo;Levante;Miguel Ortiz Arias;26.0;3.84;28.0;0;0;non
+08/11/2026 18:30;Spanish LALIGA;Villarreal;Getafe;Carlos Muñiz Muñoz;26.1;3.84;28.2;0;0;non
+08/11/2026 18:30;Spanish LALIGA;Celta Vigo;Levante;Miguel Ortiz Arias;25.2;3.97;28.2;0;0;non
 08/11/2026 18:30;Spanish LALIGA 2;Sporting Gijón;Real Valladolid;;25.7;3.89;25.7;0;0;non
 08/11/2026 19:00;Portuguese Primeira Liga;Vitória de Guimaraes;FC Porto;David Silva;27.0;3.71;30.1;0;0;non
 08/11/2026 19:00;Turkish Super Lig;Besiktas;Genclerbirligi;;28.5;3.51;27.1;0;0;non
@@ -430,12 +430,12 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 08/11/2026 19:30;German Bundesliga;TSG Hoffenheim;Schalke 04;Martin Petersen;25.1;3.98;25.7;0;0;non
 08/11/2026 19:30;Italian Serie B;Vicenza;Cremonese;;20.8;4.82;21.2;0;1;oui
 08/11/2026 20:00;Dutch Eredivisie;FC Utrecht;NEC Nijmegen;Erwin Blank;21.5;4.66;21.9;0;0;non
-08/11/2026 20:00;Greek Super League;Olympiacos;PAOK;;29.3;3.42;29.3;0;0;non
+08/11/2026 20:00;Greek Super League;Olympiacos;PAOK;;29.2;3.42;29.3;0;0;non
 08/11/2026 20:45;Italian Serie A;Fiorentina;Juventus;Andrea Colombo;21.7;4.60;23.3;0;0;non
 08/11/2026 20:45;French Ligue 1;Lens;Marseille;Willy Delajod;28.9;3.46;29.2;0;0;non
-08/11/2026 21:00;Spanish LALIGA;Atlético Madrid;Barcelona;Javier Alberola Rojas;27.5;3.64;28.0;0;0;non
-08/11/2026 21:30;Portuguese Primeira Liga;Rio Ave;Braga;Claudio Pereira;29.7;3.37;30.1;0;1;oui
-08/11/2026 21:30;Portuguese Primeira Liga;Estrela;Benfica;António Nobre;30.0;3.33;30.1;0;0;non
+08/11/2026 21:00;Spanish LALIGA;Atlético Madrid;Barcelona;Javier Alberola Rojas;27.8;3.60;28.2;0;0;non
+08/11/2026 21:30;Portuguese Primeira Liga;Rio Ave;Braga;Claudio Pereira;29.7;3.36;30.1;0;1;oui
+08/11/2026 21:30;Portuguese Primeira Liga;Estrela;Benfica;António Nobre;30.1;3.33;30.1;0;0;non
 08/11/2026 23:30;Argentine Liga Profesional de Fútbol;Central Córdoba (Santiago del Estero);Lanús;;21.4;4.67;21.6;0;0;non
 09/11/2026 01:00;Mexican Liga BBVA MX;Querétaro;Puebla;;36.3;2.75;36.1;0;0;non
 09/11/2026 03:10;Mexican Liga BBVA MX;León;Guadalajara;;37.0;2.70;36.1;0;0;non
@@ -447,17 +447,17 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 14/11/2026 14:00;Spanish LALIGA 2;Real Valladolid;Castellón;;25.5;3.93;25.7;1;1;oui
 14/11/2026 16:00;English League One;Wigan Athletic;Barnsley;;17.2;5.82;17.6;0;0;non
 14/11/2026 16:00;English League One;Stockport County;Reading;;17.3;5.76;17.6;0;0;non
-14/11/2026 16:00;English League One;Sheffield Wednesday;Plymouth Argyle;;18.2;5.51;17.6;0;0;non
+14/11/2026 16:00;English League One;Sheffield Wednesday;Plymouth Argyle;;18.1;5.51;17.6;0;0;non
 14/11/2026 16:00;English League One;Milton Keynes Dons;Burton Albion;;17.1;5.83;17.6;0;0;non
 14/11/2026 16:00;English League One;AFC Wimbledon;Blackpool;;17.4;5.74;17.6;0;0;non
 14/11/2026 16:00;English League Two;Swindon Town;Grimsby Town;;23.3;4.28;23.2;1;2;oui
-14/11/2026 16:00;English League Two;Shrewsbury Town;Oldham Athletic;;22.9;4.38;23.2;0;0;non
+14/11/2026 16:00;English League Two;Shrewsbury Town;Oldham Athletic;;22.8;4.38;23.2;0;0;non
 14/11/2026 16:00;English League Two;Salford City;Northampton Town;;22.3;4.48;23.2;0;0;non
 14/11/2026 16:00;English League Two;Rochdale;York City;;22.7;4.41;23.2;0;0;non
 14/11/2026 16:00;English League Two;Port Vale;Accrington Stanley;;22.0;4.55;23.2;0;0;non
 14/11/2026 16:00;English League Two;Crewe Alexandra;Newport County;;23.1;4.33;23.2;0;0;non
 14/11/2026 16:00;English League Two;Colchester United;Gillingham;;23.9;4.19;23.2;1;0;oui
-14/11/2026 16:00;English League Two;Bristol Rovers;Chesterfield;;23.7;4.22;23.2;0;0;non
+14/11/2026 16:00;English League Two;Bristol Rovers;Chesterfield;;23.7;4.23;23.2;0;0;non
 14/11/2026 16:15;Spanish LALIGA 2;Real Sociedad II;Sporting Gijón;;26.0;3.84;25.7;0;1;oui
 14/11/2026 16:30;Dutch Keuken Kampioen Divisie;NAC Breda;FC Emmen;;23.2;4.31;23.5;0;1;oui
 14/11/2026 18:30;English League Two;Fleetwood Town;Tranmere Rovers;;23.2;4.31;23.2;0;0;non
@@ -469,8 +469,8 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 14/11/2026 20:00;Dutch Keuken Kampioen Divisie;FC Dordrecht;Heracles Almelo;;24.6;4.07;23.5;0;0;non
 14/11/2026 20:00;Dutch Keuken Kampioen Divisie;De Graafschap;TOP Oss;;22.2;4.51;23.5;0;0;non
 14/11/2026 20:00;Dutch Keuken Kampioen Divisie;Almere City;Helmond Sport;;23.2;4.31;23.5;1;0;oui
-14/11/2026 21:00;Spanish LALIGA 2;Real Oviedo;Girona;;25.1;3.98;25.7;0;0;non
-14/11/2026 22:30;Brazilian Serie A;Mirassol;Atlético-MG;Savio Pereira Sampaio;25.2;3.96;23.6;0;0;non
+14/11/2026 21:00;Spanish LALIGA 2;Real Oviedo;Girona;;25.2;3.98;25.7;0;0;non
+14/11/2026 22:30;Brazilian Serie A;Mirassol;Atlético-MG;Savio Pereira Sampaio;25.2;3.97;23.6;0;0;non
 15/11/2026 00:00;Mexican Liga BBVA MX;Querétaro;Monterrey;;37.2;2.68;36.1;0;0;non
 15/11/2026 00:30;Brazilian Serie A;Chapecoense;Vasco da Gama;Rodrigo Pereira de Lima;25.5;3.92;23.6;0;0;non
 15/11/2026 14:00;Spanish LALIGA 2;Tenerife;Ceuta;;26.3;3.81;26.2;0;0;non
@@ -479,13 +479,13 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 15/11/2026 18:30;Spanish LALIGA 2;Eibar;Cádiz;;25.7;3.88;26.2;0;0;non
 15/11/2026 18:30;Spanish LALIGA 2;Eldense;CD Sabadell;;26.4;3.78;26.2;0;0;non
 16/11/2026 20:30;Spanish LALIGA 2;Albacete;RC Celta Fortuna;;25.6;3.90;26.2;1;0;oui
-18/11/2026 23:30;Brazilian Serie A;Coritiba;Santos;Braulio da Silva Machado;27.5;3.64;23.6;0;0;non
-19/11/2026 00:00;Brazilian Serie A;Remo;Chapecoense;Alex Gomes Stefano;24.5;4.08;23.6;1;0;oui
+18/11/2026 23:30;Brazilian Serie A;Coritiba;Santos;Braulio da Silva Machado;27.4;3.65;23.6;0;0;non
+19/11/2026 00:00;Brazilian Serie A;Remo;Chapecoense;Alex Gomes Stefano;24.5;4.09;23.6;1;0;oui
 19/11/2026 00:30;Brazilian Serie A;Flamengo;Athletico-PR;Rafael Klein;23.9;4.18;23.6;1;0;oui
-19/11/2026 00:30;Brazilian Serie A;Cruzeiro;Palmeiras;Anderson Daronco;23.4;4.27;23.6;0;0;non
+19/11/2026 00:30;Brazilian Serie A;Cruzeiro;Palmeiras;Anderson Daronco;22.7;4.40;23.6;0;0;non
 19/11/2026 01:30;Brazilian Serie A;Grêmio;Bahia;Davi de Oliveira Lacerda;22.0;4.54;23.6;0;0;non
 19/11/2026 01:30;Brazilian Serie A;Corinthians;Botafogo;Wilton Sampaio;22.3;4.48;23.6;0;0;non
-19/11/2026 23:30;Brazilian Serie A;Vasco da Gama;Internacional;Paulo Zanovelli da Silva;22.0;4.54;23.6;0;0;non
+19/11/2026 23:30;Brazilian Serie A;Vasco da Gama;Internacional;Paulo Zanovelli da Silva;21.3;4.69;23.6;0;0;non
 19/11/2026 23:30;Brazilian Serie A;Vitória;Red Bull Bragantino;Ramon Abatti Abel;23.1;4.32;23.6;0;0;non
 20/11/2026 01:30;Brazilian Serie A;São Paulo;Fluminense;Lucas Casagrande;22.4;4.46;23.6;0;0;non
 20/11/2026 01:30;MLS;Orlando City SC;FC Cincinnati;;27.3;3.66;25.9;0;1;oui
@@ -496,7 +496,7 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 20/11/2026 11:00;Japanese J.League;Kashiwa Reysol;JEF United Ichihara-Chiba;;18.2;5.50;18.4;0;0;non
 20/11/2026 18:30;German 2. Bundesliga;Arminia Bielefeld;1. FC Magdeburg;;28.4;3.52;27.2;0;0;non
 20/11/2026 18:30;German 2. Bundesliga;SV Darmstadt 98;1. FC Heidenheim 1846;;26.1;3.83;27.2;0;0;non
-20/11/2026 18:30;Saudi Pro League;Al Ahli;Al Nassr;;34.2;2.93;32.9;1;1;oui
+20/11/2026 18:30;Saudi Pro League;Al Ahli;Al Nassr;;34.1;2.93;32.9;1;1;oui
 20/11/2026 19:00;Norwegian Eliteserien;Molde;Bodo/Glimt;;26.8;3.73;27.6;0;0;non
 20/11/2026 19:00;Danish Superliga;AGF;Lyngby Boldklub;;25.0;4.00;24.0;0;0;non
 20/11/2026 20:00;Dutch Keuken Kampioen Divisie;Vitesse;Jong AZ;;23.9;4.19;23.5;0;0;non
@@ -509,17 +509,17 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 20/11/2026 20:00;Dutch Keuken Kampioen Divisie;De Graafschap;MVV Maastricht;;22.6;4.43;23.5;0;0;non
 20/11/2026 20:00;Dutch Keuken Kampioen Divisie;Almere City;NAC Breda;;23.4;4.28;23.5;0;0;non
 20/11/2026 20:00;French Ligue 2;Red Star FC 93;Pau;;26.0;3.84;24.6;0;0;non
-20/11/2026 20:00;French Ligue 2;AS Nancy Lorraine;Dijon FCO;;24.2;4.12;24.6;0;0;non
+20/11/2026 20:00;French Ligue 2;AS Nancy Lorraine;Dijon FCO;;24.2;4.13;24.6;0;0;non
 20/11/2026 20:00;French Ligue 2;Metz;Boulogne;;26.3;3.80;24.6;0;0;non
 20/11/2026 20:00;French Ligue 2;Guingamp;Rodez Aveyron;;24.7;4.05;24.6;1;1;oui
 20/11/2026 20:00;French Ligue 2;Annecy;Clermont Foot;;23.5;4.26;24.6;1;0;oui
 20/11/2026 20:30;Spanish LALIGA 2;FC Andorra;Leganés;;26.8;3.73;26.2;1;1;oui
 20/11/2026 20:30;German Bundesliga;Bayern Munich;FC Cologne;Robin Braun;27.3;3.66;25.7;0;0;non
 20/11/2026 20:30;Italian Serie B;Hellas Verona;Cesena;;20.6;4.86;21.3;0;1;oui
-20/11/2026 20:45;French Ligue 1;Troyes;Le Havre AC;Jérémie Pignard;31.4;3.19;28.9;1;0;oui
+20/11/2026 20:45;French Ligue 1;Troyes;Le Havre AC;Jérémie Pignard;31.5;3.18;29.0;1;0;oui
 20/11/2026 20:45;Belgian Pro League;Cercle Brugge KSV;KVC Westerlo;;29.9;3.35;28.3;1;1;oui
 20/11/2026 21:00;English League One;Barnsley;Sheffield Wednesday;;17.6;5.68;17.5;0;0;non
-20/11/2026 21:00;Spanish LALIGA;Athletic Club;Espanyol;Mateo Busquets Ferrer;25.5;3.92;27.7;0;0;non
+20/11/2026 21:00;Spanish LALIGA;Athletic Club;Espanyol;Mateo Busquets Ferrer;25.8;3.88;28.0;0;0;non
 21/11/2026 00:00;Argentine Liga Profesional de Fútbol;Vélez Sarsfield;Belgrano (Córdoba);;21.5;4.65;21.5;0;0;non
 21/11/2026 02:00;Mexican Liga BBVA MX;Puebla;Atlético de San Luis;;34.6;2.89;36.1;0;0;non
 21/11/2026 04:00;Mexican Liga BBVA MX;FC Juárez;Atlas;;38.6;2.59;36.1;1;0;oui
@@ -538,8 +538,8 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 21/11/2026 13:00;German 2. Bundesliga;1. FC Nürnberg;TSV Eintracht Braunschweig;;27.1;3.69;27.2;0;0;non
 21/11/2026 13:00;German 2. Bundesliga;Hannover 96;SpVgg Greuther Fürth;;27.6;3.63;27.2;0;0;non
 21/11/2026 13:00;German 2. Bundesliga;VfL Wolfsburg;Holstein Kiel;;28.5;3.50;27.2;0;0;non
-21/11/2026 13:30;English Premier League;Manchester City;Fulham;Thomas Bramall;20.7;4.82;21.4;0;0;non
-21/11/2026 13:30;English League Championship;Southampton;Derby County;Samuel Allison;16.1;6.19;17.1;0;0;non
+21/11/2026 13:30;English Premier League;Manchester City;Fulham;Thomas Bramall;20.8;4.82;21.4;0;0;non
+21/11/2026 13:30;English League Championship;Southampton;Derby County;Samuel Allison;16.2;6.19;17.1;0;0;non
 21/11/2026 13:30;English League Championship;Norwich City;Cardiff City;Matt Donohue;17.7;5.64;17.1;1;0;oui
 21/11/2026 13:30;English League Championship;Millwall;Queens Park Rangers;Arthur Smith;16.5;6.05;17.1;0;0;non
 21/11/2026 13:30;English League One;Reading;Bromley;;16.8;5.96;17.5;0;0;non
@@ -549,7 +549,7 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 21/11/2026 14:00;Norwegian Eliteserien;Tromso;Viking FK;;27.6;3.63;27.6;0;1;oui
 21/11/2026 14:00;French Ligue 2;Stade Laval;Montpellier;;24.1;4.14;24.6;0;0;non
 21/11/2026 14:00;Spanish LALIGA 2;CD Sabadell;Granada;;26.0;3.85;26.2;0;0;non
-21/11/2026 14:00;Spanish LALIGA;Alavés;Deportivo;Víctor García Verdura;26.2;3.81;27.7;1;0;oui
+21/11/2026 14:00;Spanish LALIGA;Alavés;Deportivo;Víctor García Verdura;26.5;3.78;28.0;1;0;oui
 21/11/2026 14:00;Turkish Super Lig;Galatasaray;Samsunspor;;26.2;3.82;26.8;0;0;non
 21/11/2026 14:00;Turkish Super Lig;Amed SFK;Caykur Rizespor;;26.9;3.72;26.8;0;0;non
 21/11/2026 15:00;Swedish Allsvenskan;AIK;Degerfors IF;;21.2;4.72;20.5;0;0;non
@@ -571,16 +571,16 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 21/11/2026 16:00;Scottish Premiership;Hibernian;Dundee United;;27.4;3.65;27.4;1;1;oui
 21/11/2026 16:00;Scottish Premiership;Falkirk;St Johnstone;;26.7;3.74;27.4;0;0;non
 21/11/2026 16:00;Scottish Premiership;Celtic;St Mirren;;28.3;3.54;27.4;0;1;oui
-21/11/2026 16:00;English Premier League;Tottenham Hotspur;Ipswich Town;Robert Jones;21.5;4.64;21.4;0;0;non
+21/11/2026 16:00;English Premier League;Tottenham Hotspur;Ipswich Town;Robert Jones;21.6;4.64;21.4;0;0;non
 21/11/2026 16:00;English Premier League;Aston Villa;Sunderland;Andy Madley;20.1;4.98;21.4;0;0;non
 21/11/2026 16:00;Belgian Pro League;Royal Charleroi SC;Sint-Truidense;;30.1;3.32;28.3;0;0;non
 21/11/2026 16:00;English Premier League;Coventry City;Crystal Palace;Darren England;19.4;5.15;21.4;0;0;non
-21/11/2026 16:00;English Premier League;Chelsea;Leeds United;Michael Oliver;18.3;5.47;21.4;0;1;oui
-21/11/2026 16:00;English Premier League;AFC Bournemouth;Nottingham Forest;Adam Herczeg;21.7;4.60;21.4;0;0;non
-21/11/2026 16:00;English League Championship;Wolverhampton Wanderers;Charlton Athletic;;17.2;5.82;17.1;0;0;non
+21/11/2026 16:00;English Premier League;Chelsea;Leeds United;Michael Oliver;18.3;5.46;21.4;0;1;oui
+21/11/2026 16:00;English Premier League;AFC Bournemouth;Nottingham Forest;Adam Herczeg;21.8;4.60;21.4;0;0;non
+21/11/2026 16:00;English League Championship;Wolverhampton Wanderers;Charlton Athletic;;17.2;5.81;17.1;0;0;non
 21/11/2026 16:00;English League Championship;West Ham United;Preston North End;;16.9;5.93;17.1;0;0;non
-21/11/2026 16:00;English League Championship;Swansea City;West Bromwich Albion;Thomas Kirk;16.7;6.01;17.1;0;1;oui
-21/11/2026 16:00;English League Championship;Stoke City;Birmingham City;Robert Madley;15.4;6.47;17.1;0;0;non
+21/11/2026 16:00;English League Championship;Swansea City;West Bromwich Albion;Thomas Kirk;16.4;6.10;17.1;0;1;oui
+21/11/2026 16:00;English League Championship;Stoke City;Birmingham City;Robert Madley;16.0;6.24;17.1;0;0;non
 21/11/2026 16:00;English League Championship;Sheffield United;Watford;;16.8;5.95;17.1;1;0;oui
 21/11/2026 16:00;English League Championship;Middlesbrough;Bristol City;;16.8;5.95;17.1;0;0;non
 21/11/2026 16:00;English League Championship;Lincoln City;Wrexham;Edward Duckworth;14.6;6.85;17.1;0;0;non
@@ -597,21 +597,21 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 21/11/2026 16:00;English League Two;York City;Walsall;;22.7;4.41;23.4;0;0;non
 21/11/2026 16:00;English League Two;Tranmere Rovers;Colchester United;;23.7;4.23;23.4;0;0;non
 21/11/2026 16:00;English League Two;Oldham Athletic;Exeter City;;23.2;4.32;23.4;0;0;non
-21/11/2026 16:00;English League Two;Northampton Town;Rochdale;;22.5;4.44;23.4;1;0;oui
+21/11/2026 16:00;English League Two;Northampton Town;Rochdale;;22.5;4.45;23.4;1;0;oui
 21/11/2026 16:00;English League Two;Grimsby Town;Rotherham United;;26.5;3.78;23.4;0;0;non
 21/11/2026 16:00;English League Two;Crawley Town;Fleetwood Town;;23.3;4.29;23.4;0;0;non
 21/11/2026 16:00;English League Two;Chesterfield;Shrewsbury Town;;22.6;4.43;23.4;0;0;non
 21/11/2026 16:00;English League Two;Cheltenham Town;Bristol Rovers;;24.1;4.16;23.4;1;0;oui
 21/11/2026 16:00;English League Two;Barnet;Port Vale;;23.3;4.28;23.4;0;0;non
 21/11/2026 16:00;English League Two;Accrington Stanley;Salford City;;22.1;4.53;23.4;0;0;non
-21/11/2026 16:15;Spanish LALIGA;Rayo Vallecano;Valencia;José Munuera Montero;29.5;3.39;27.7;0;0;non
+21/11/2026 16:15;Spanish LALIGA;Rayo Vallecano;Valencia;José Munuera Montero;28.8;3.47;28.0;0;0;non
 21/11/2026 16:15;Spanish LALIGA 2;Real Sociedad II;Cádiz;;25.9;3.86;26.2;0;0;non
-21/11/2026 16:30;Dutch Eredivisie;NEC Nijmegen;PSV Eindhoven;Jeroen Manschot;23.2;4.31;22.5;0;1;oui
+21/11/2026 16:30;Dutch Eredivisie;NEC Nijmegen;PSV Eindhoven;Jeroen Manschot;23.2;4.32;22.5;0;1;oui
 21/11/2026 16:30;Dutch Keuken Kampioen Divisie;FC Eindhoven;RKC Waalwijk;;23.1;4.32;23.5;0;0;non
 21/11/2026 17:00;Austrian Bundesliga;WSG Swarovski Tirol;Austria Lustenau;;28.5;3.51;27.4;0;0;non
 21/11/2026 17:00;Austrian Bundesliga;LASK Linz;TSV Hartberg;;27.2;3.68;27.4;0;0;non
 21/11/2026 17:00;Turkish Super Lig;Kocaelispor;Fenerbahce;;26.3;3.80;26.8;1;0;oui
-21/11/2026 17:15;French Ligue 1;Nice;Paris Saint-Germain;Jérôme Brisard;25.0;4.00;28.9;0;1;oui
+21/11/2026 17:15;French Ligue 1;Nice;Paris Saint-Germain;Jérôme Brisard;25.4;3.93;29.0;0;1;oui
 21/11/2026 17:15;Italian Serie B;Catanzaro;Palermo;;21.2;4.72;21.3;0;0;non
 21/11/2026 17:30;Swedish Allsvenskan;GAIS;Västerås SK;;21.1;4.75;20.5;0;0;non
 21/11/2026 18:00;Norwegian Eliteserien;Vålerenga;IK Start;;28.2;3.55;27.6;1;0;oui
@@ -619,7 +619,7 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 21/11/2026 18:15;Belgian Pro League;Racing Genk;RAAL La Louvière;;28.2;3.55;28.3;0;0;non
 21/11/2026 18:30;English Premier League;Newcastle United;Arsenal;Chris Kavanagh;21.3;4.69;21.4;0;0;non
 21/11/2026 18:30;Spanish LALIGA 2;Castellón;Eldense;;26.7;3.75;26.2;0;0;non
-21/11/2026 18:30;Spanish LALIGA;Sevilla;Real Betis;José Sánchez Martínez;27.4;3.65;27.7;0;0;non
+21/11/2026 18:30;Spanish LALIGA;Sevilla;Real Betis;José Sánchez Martínez;25.4;3.94;28.0;0;0;non
 21/11/2026 18:30;German Bundesliga;Schalke 04;VfB Stuttgart;Daniel Siebert;24.5;4.08;25.7;0;0;non
 21/11/2026 18:30;Greek Super League;Kalamata;AEK Athens;;29.4;3.40;29.4;0;0;non
 21/11/2026 18:45;Dutch Eredivisie;Feyenoord Rotterdam;Excelsior;Robin Hensgens;20.6;4.85;22.5;0;1;oui
@@ -630,22 +630,22 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 21/11/2026 19:30;Italian Serie B;Empoli;Pisa;;21.1;4.73;21.3;0;0;non
 21/11/2026 20:00;French Ligue 2;Stade de Reims;Saint-Étienne;;24.2;4.13;24.6;0;0;non
 21/11/2026 20:00;MLS;New England Revolution;Philadelphia Union;;26.7;3.75;25.9;0;0;non
-21/11/2026 20:30;Brazilian Serie A;Palmeiras;Flamengo;Rodrigo Pereira de Lima;25.7;3.90;23.6;0;0;non
+21/11/2026 20:30;Brazilian Serie A;Palmeiras;Flamengo;Rodrigo Pereira de Lima;25.6;3.90;23.6;0;0;non
 21/11/2026 20:30;German 2. Bundesliga;St. Pauli;VfL Bochum;;26.2;3.82;27.2;0;0;non
 21/11/2026 20:45;Italian Serie A;Napoli;Torino;Antonio Rapuano;24.2;4.13;23.0;0;0;non
-21/11/2026 20:45;French Ligue 1;Strasbourg;Brest;Azzedine Souifi;29.4;3.40;28.9;1;0;oui
-21/11/2026 20:45;French Ligue 1;AS Monaco;AJ Auxerre;Jeremy Stinat;26.3;3.80;28.9;0;0;non
-21/11/2026 20:45;French Ligue 1;Lille;Lyon;François Letexier;25.7;3.90;28.9;0;0;non
-21/11/2026 20:45;French Ligue 1;Lens;Toulouse;Bastien Dechepy;33.3;3.00;28.9;0;0;non
+21/11/2026 20:45;French Ligue 1;Strasbourg;Brest;Azzedine Souifi;29.4;3.40;29.0;1;0;oui
+21/11/2026 20:45;French Ligue 1;AS Monaco;AJ Auxerre;Jeremy Stinat;26.7;3.75;29.0;0;0;non
+21/11/2026 20:45;French Ligue 1;Lille;Lyon;François Letexier;25.7;3.89;29.0;0;0;non
+21/11/2026 20:45;French Ligue 1;Lens;Toulouse;Bastien Dechepy;33.4;2.99;29.0;0;0;non
 21/11/2026 20:45;Belgian Pro League;KV Mechelen;Club Brugge;;27.5;3.63;28.3;0;1;oui
 21/11/2026 20:45;Belgian Pro League;Zulte-Waregem;Antwerp;;28.9;3.46;28.3;1;1;oui
 21/11/2026 21:00;Dutch Eredivisie;Telstar;PEC Zwolle;Joey Kooij;23.3;4.30;22.5;0;0;non
 21/11/2026 21:00;Dutch Eredivisie;FC Groningen;Heerenveen;Alex Bos;21.0;4.76;22.5;0;0;non
 21/11/2026 21:00;Scottish Premiership;Motherwell;Rangers;;28.4;3.52;27.4;0;0;non
-21/11/2026 21:00;Spanish LALIGA;Real Madrid;Celta Vigo;Adrián Cordero Vega;27.8;3.60;27.7;1;0;oui
+21/11/2026 21:00;Spanish LALIGA;Real Madrid;Celta Vigo;Adrián Cordero Vega;28.1;3.56;28.0;1;0;oui
 21/11/2026 21:00;Spanish LALIGA 2;Tenerife;Mallorca;;26.2;3.81;26.2;0;0;non
 21/11/2026 21:00;Argentine Liga Profesional de Fútbol;Argentinos Juniors;Independiente;;21.5;4.65;21.5;0;1;oui
-21/11/2026 21:30;Brazilian Serie A;Bahia;Coritiba;Savio Pereira Sampaio;27.7;3.61;23.6;0;0;non
+21/11/2026 21:30;Brazilian Serie A;Bahia;Coritiba;Savio Pereira Sampaio;27.6;3.62;23.6;0;0;non
 21/11/2026 22:00;MLS;FC Dallas;Portland Timbers;;26.4;3.79;25.9;0;0;non
 21/11/2026 23:50;Mexican Liga BBVA MX;Pachuca;Toluca;;35.4;2.82;36.1;1;0;oui
 22/11/2026 00:00;Mexican Liga BBVA MX;Santos;León;;37.2;2.69;36.1;0;0;non
@@ -657,7 +657,7 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 22/11/2026 11:30;Turkish Super Lig;Erzurum BB;Goztepe;;28.0;3.57;26.7;0;0;non
 22/11/2026 12:15;Dutch Eredivisie;FC Twente;Willem II;Serdar Gözübüyük;20.7;4.82;22.6;0;0;non
 22/11/2026 12:30;Italian Serie A;Juventus;Venezia;Alberto Arena;22.4;4.46;22.8;1;0;oui
-22/11/2026 13:00;English League Championship;Burnley;Blackburn Rovers;Josh Smith;19.9;5.03;17.2;0;1;oui
+22/11/2026 13:00;English League Championship;Burnley;Blackburn Rovers;Josh Smith;19.3;5.18;17.3;0;1;oui
 22/11/2026 13:30;Belgian Pro League;Waasland-Beveren;KAA Gent;;28.9;3.46;29.1;0;0;non
 22/11/2026 13:30;German 2. Bundesliga;Energie Cottbus;Hertha Berlin;;27.3;3.67;26.7;0;0;non
 22/11/2026 13:30;German 2. Bundesliga;Karlsruher SC;VfL Osnabruck;;26.3;3.80;26.7;0;0;non
@@ -666,8 +666,8 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 22/11/2026 14:00;Swedish Allsvenskan;BK Häcken;IF Elfsborg;;20.0;5.01;20.4;0;0;non
 22/11/2026 14:00;Danish Superliga;Viborg FF;Randers FC;;23.1;4.32;23.9;0;0;non
 22/11/2026 14:00;Danish Superliga;AC Horsens;Silkeborg IF;;24.2;4.13;23.9;0;0;non
-22/11/2026 14:00;Spanish LALIGA 2;Córdoba;Real Oviedo;;25.5;3.91;26.1;1;0;oui
-22/11/2026 14:00;Spanish LALIGA;Barcelona;Villarreal;Alejandro Hernández Hernández;30.4;3.29;27.8;1;0;oui
+22/11/2026 14:00;Spanish LALIGA 2;Córdoba;Real Oviedo;;25.6;3.91;26.1;1;0;oui
+22/11/2026 14:00;Spanish LALIGA;Barcelona;Villarreal;Alejandro Hernández Hernández;27.5;3.64;28.1;1;0;oui
 22/11/2026 14:00;Turkish Super Lig;Konyaspor;Besiktas;;27.0;3.70;26.7;0;0;non
 22/11/2026 14:00;Turkish Super Lig;Kasimpasa;Alanyaspor;;26.2;3.82;26.7;1;1;oui
 22/11/2026 14:30;Dutch Eredivisie;Sparta Rotterdam;AZ Alkmaar;Ingmar Oostrom;21.6;4.64;22.6;0;0;non
@@ -676,16 +676,16 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 22/11/2026 14:30;Austrian Bundesliga;Wolfsberger;SV Josko Ried;;27.9;3.58;27.1;0;0;non
 22/11/2026 15:00;Italian Serie A;Sassuolo;Genoa;Maria Caputi;23.5;4.26;22.8;0;0;non
 22/11/2026 15:00;Italian Serie A;Bologna;Udinese;Livio Marinelli;23.8;4.21;22.8;0;0;non
-22/11/2026 15:00;French Ligue 1;Paris FC;Angers;Aurélien Petit;28.6;3.50;29.2;0;0;non
-22/11/2026 15:00;English Premier League;Hull City;Brighton & Hove Albion;Peter Bankes;21.5;4.65;21.3;0;0;non
-22/11/2026 15:00;Greek Super League;Levadiakos;Atromitos;;29.5;3.39;29.3;0;0;non
+22/11/2026 15:00;French Ligue 1;Paris FC;Angers;Aurélien Petit;28.6;3.49;29.2;0;0;non
+22/11/2026 15:00;English Premier League;Hull City;Brighton & Hove Albion;Peter Bankes;21.2;4.71;21.3;0;0;non
+22/11/2026 15:00;Greek Super League;Levadiakos;Atromitos;;29.4;3.40;29.3;0;0;non
 22/11/2026 15:00;Italian Serie B;US Avellino;Mantova;;20.6;4.85;21.3;0;0;non
 22/11/2026 15:30;German Bundesliga;FC Augsburg;Mainz;Martin Petersen;26.4;3.79;26.0;0;0;non
 22/11/2026 16:00;Danish Superliga;Sønderjyske Fodbold;Odense Boldklub;;23.0;4.34;23.9;0;0;non
 22/11/2026 16:00;Belgian Pro League;KV Kortrijk;Union St.-Gilloise;;28.7;3.49;29.1;0;0;non
 22/11/2026 16:00;Greek Super League;Panetolikos;Volos NFC;;30.4;3.29;29.3;0;0;non
 22/11/2026 16:15;Spanish LALIGA 2;Sporting Gijón;Las Palmas;;24.8;4.03;26.1;0;0;non
-22/11/2026 16:15;Spanish LALIGA;Racing Santander;Real Sociedad;Manuel Orellana Cid;27.7;3.61;27.8;1;0;oui
+22/11/2026 16:15;Spanish LALIGA;Racing Santander;Real Sociedad;Manuel Orellana Cid;28.0;3.57;28.1;1;0;oui
 22/11/2026 16:30;Swedish Allsvenskan;IF Brommapojkarna;Halmstads BK;;20.1;4.99;20.4;0;0;non
 22/11/2026 16:30;Greek Super League;Panathinaikos;OFI Crete;;30.7;3.26;29.3;1;1;oui
 22/11/2026 16:45;Dutch Eredivisie;Go Ahead Eagles;Fortuna Sittard;Martijn Vos;20.6;4.85;22.6;0;0;non
@@ -693,7 +693,7 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 22/11/2026 17:00;Norwegian Eliteserien;Aalesund;Rosenborg;;27.4;3.65;27.7;0;0;non
 22/11/2026 17:00;Austrian Bundesliga;Austria Vienna;RB Salzburg;;26.4;3.79;27.1;1;1;oui
 22/11/2026 17:00;Turkish Super Lig;Trabzonspor;Eyupspor;;27.9;3.59;26.7;0;0;non
-22/11/2026 17:15;French Ligue 1;Lorient;Stade Rennais;Marc Bollengier;33.3;3.00;29.2;1;0;oui
+22/11/2026 17:15;French Ligue 1;Lorient;Stade Rennais;Marc Bollengier;33.1;3.03;29.2;1;0;oui
 22/11/2026 17:15;Italian Serie B;Arezzo;Padova;;21.3;4.70;21.3;0;0;non
 22/11/2026 17:30;English Premier League;Liverpool;Manchester United;Sam Barrott;22.0;4.55;21.3;0;0;non
 22/11/2026 17:30;German Bundesliga;Werder Bremen;Hamburg SV;Florian Badstübner;27.0;3.70;26.0;0;0;non
@@ -701,23 +701,23 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 22/11/2026 18:00;Italian Serie A;AC Milan;Frosinone;Luca Pairetto;25.4;3.94;22.8;0;0;non
 22/11/2026 18:00;Greek Super League;Olympiacos;Iraklis;;28.6;3.50;29.3;1;0;oui
 22/11/2026 18:30;Belgian Pro League;Anderlecht;OH Leuven;;28.8;3.47;29.1;1;0;oui
-22/11/2026 18:30;Spanish LALIGA;Osasuna;Málaga;Ricardo de Burgos;31.0;3.22;27.8;0;0;non
+22/11/2026 18:30;Spanish LALIGA;Osasuna;Málaga;Ricardo de Burgos;28.1;3.56;28.1;0;0;non
 22/11/2026 18:30;Spanish LALIGA 2;Girona;Eibar;;26.1;3.83;26.1;0;1;oui
 22/11/2026 18:30;Spanish LALIGA 2;RC Celta Fortuna;Real Valladolid;;26.0;3.84;26.1;0;0;non
-22/11/2026 18:30;Greek Super League;PAOK;Kifisia;;30.1;3.32;29.3;1;0;oui
+22/11/2026 18:30;Greek Super League;PAOK;Kifisia;;30.1;3.33;29.3;1;0;oui
 22/11/2026 19:00;Norwegian Eliteserien;KFUM Oslo;SK Brann;;28.4;3.53;27.7;0;1;oui
 22/11/2026 19:15;Norwegian Eliteserien;Sarpsborg FK;Lillestrom;;28.6;3.50;27.7;0;0;non
 22/11/2026 19:15;Belgian Pro League;Lommel SK;Standard Liege;;28.9;3.46;29.1;1;0;oui
 22/11/2026 20:00;Brazilian Serie A;Athletico-PR;Remo;Wilton Sampaio;23.4;4.28;23.5;0;0;non
 22/11/2026 20:00;Argentine Liga Profesional de Fútbol;Rosario Central;Gimnasia (Mendoza);;21.8;4.59;21.5;0;0;non
 22/11/2026 20:45;Italian Serie A;Atalanta;Internazionale;Fabio Maresca;22.3;4.49;22.8;1;1;oui
-22/11/2026 20:45;French Ligue 1;Marseille;Le Mans;Eric Wattellier;34.3;2.92;29.2;0;1;oui
-22/11/2026 21:00;Spanish LALIGA;Getafe;Atlético Madrid;Jesús Gil Manzano;29.3;3.41;27.8;0;1;oui
+22/11/2026 20:45;French Ligue 1;Marseille;Le Mans;Eric Wattellier;34.3;2.91;29.2;0;1;oui
+22/11/2026 21:00;Spanish LALIGA;Getafe;Atlético Madrid;Jesús Gil Manzano;29.7;3.37;28.1;0;1;oui
 22/11/2026 21:00;Spanish LALIGA 2;Burgos;Albacete;;26.5;3.77;26.1;0;0;non
 22/11/2026 22:00;MLS;Nashville SC;FC Cincinnati;;28.2;3.55;26.0;0;0;non
-22/11/2026 22:30;Brazilian Serie A;Fluminense;Mirassol;Fernando de Salles Nascimento;22.1;4.53;23.5;0;0;non
+22/11/2026 22:30;Brazilian Serie A;Fluminense;Mirassol;Fernando de Salles Nascimento;22.0;4.54;23.5;0;0;non
 22/11/2026 23:00;Argentine Liga Profesional de Fútbol;River Plate;Lanús;;22.0;4.56;21.5;1;0;oui
-22/11/2026 23:30;Brazilian Serie A;Red Bull Bragantino;Vasco da Gama;Braulio da Silva Machado;25.8;3.88;23.5;0;0;non
+22/11/2026 23:30;Brazilian Serie A;Red Bull Bragantino;Vasco da Gama;Braulio da Silva Machado;25.7;3.88;23.5;0;0;non
 23/11/2026 00:07;Mexican Liga BBVA MX;Guadalajara;Cruz Azul;;36.1;2.77;36.3;0;0;non
 23/11/2026 00:30;MLS;Chicago Fire FC;Charlotte FC;;27.9;3.58;26.0;0;1;oui
 23/11/2026 02:00;Argentine Liga Profesional de Fútbol;Instituto (Córdoba);Huracán;;22.0;4.55;21.5;0;0;non
@@ -731,16 +731,16 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 23/11/2026 20:00;Dutch Keuken Kampioen Divisie;Jong PSV;Jong FC Utrecht;;23.8;4.20;23.1;0;0;non
 23/11/2026 20:00;Dutch Keuken Kampioen Divisie;Jong Ajax;Jong AZ;;23.6;4.23;23.1;0;0;non
 23/11/2026 20:00;Dutch Keuken Kampioen Divisie;Vitesse;De Graafschap;;22.9;4.36;23.1;0;0;non
-23/11/2026 20:30;Spanish LALIGA 2;Ceuta;Almería;;27.0;3.70;26.1;1;0;oui
+23/11/2026 20:30;Spanish LALIGA 2;Ceuta;Almería;;27.0;3.71;26.1;1;0;oui
 23/11/2026 20:45;Italian Serie A;Monza;Fiorentina;Daniele Doveri;21.1;4.74;22.8;1;0;oui
 23/11/2026 20:45;French Ligue 2;Sochaux;Dunkerque;;24.4;4.10;24.8;1;0;oui
 23/11/2026 20:45;French Ligue 2;Nantes;Grenoble;;23.6;4.24;24.8;1;1;oui
 23/11/2026 21:00;Argentine Liga Profesional de Fútbol;Gimnasia La Plata;Newell's Old Boys;;21.8;4.59;21.5;0;2;oui
 23/11/2026 21:00;English Premier League;Brentford;Everton;Craig Pawson;21.7;4.62;21.3;0;0;non
-23/11/2026 21:00;Spanish LALIGA;Levante;Elche;Francisco Hernández Maeso;26.4;3.78;27.8;0;0;non
+23/11/2026 21:00;Spanish LALIGA;Levante;Elche;Francisco Hernández Maeso;23.4;4.27;28.1;0;0;non
 23/11/2026 23:30;Brazilian Serie A;Internacional;Vitória;Davi de Oliveira Lacerda;20.1;4.97;23.5;0;0;non
-24/11/2026 00:00;Brazilian Serie A;Botafogo;São Paulo;André Skettino Policarpo Bento;22.0;4.54;23.5;0;0;non
-24/11/2026 01:00;Brazilian Serie A;Santos;Grêmio;Ramon Abatti Abel;25.1;3.99;23.5;0;1;oui
+24/11/2026 00:00;Brazilian Serie A;Botafogo;São Paulo;André Skettino Policarpo Bento;22.0;4.55;23.5;0;0;non
+24/11/2026 01:00;Brazilian Serie A;Santos;Grêmio;Ramon Abatti Abel;25.0;3.99;23.5;0;1;oui
 24/11/2026 02:15;MLS;St. Louis CITY SC;LAFC;;24.4;4.09;26.0;0;1;oui
 24/11/2026 18:45;UEFA Champions League;Galatasaray;Aston Villa;Daniel Siebert;26.4;3.79;28.0;0;0;non
 24/11/2026 18:45;UEFA Champions League;Bodo/Glimt;LASK Linz;Halil Meler;28.3;3.53;28.0;0;0;non
@@ -751,28 +751,28 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 24/11/2026 20:00;Italian Serie B;Cesena;Ascoli;;21.1;4.74;21.3;0;0;non
 24/11/2026 20:00;Italian Serie B;Benevento;Empoli;;21.1;4.74;21.3;0;0;non
 24/11/2026 20:45;Scottish Premiership;Hibernian;Dundee;;28.2;3.54;27.7;1;0;oui
-24/11/2026 20:45;English League Championship;Sheffield United;Southampton;Farai Hallam;15.9;6.29;17.2;0;0;non
-24/11/2026 20:45;English League Championship;Portsmouth;West Ham United;Andrew Kitchen;16.6;6.02;17.2;0;0;non
-24/11/2026 20:45;English League Championship;Norwich City;Queens Park Rangers;Gavin Ward;17.1;5.85;17.2;0;0;non
-24/11/2026 20:45;English League Championship;Middlesbrough;Swansea City;Tom Nield;17.2;5.82;17.2;0;0;non
-24/11/2026 20:45;English League Championship;Charlton Athletic;Lincoln City;Oliver Langford;16.3;6.13;17.2;0;0;non
-24/11/2026 20:45;English League Championship;Cardiff City;Preston North End;David Webb;15.5;6.46;17.2;0;0;non
-24/11/2026 20:45;English League Championship;Bristol City;Wrexham;Michael Smith;16.4;6.10;17.2;0;0;non
+24/11/2026 20:45;English League Championship;Sheffield United;Southampton;Farai Hallam;16.2;6.18;17.3;0;0;non
+24/11/2026 20:45;English League Championship;Portsmouth;West Ham United;Andrew Kitchen;16.6;6.02;17.3;0;0;non
+24/11/2026 20:45;English League Championship;Norwich City;Queens Park Rangers;Gavin Ward;17.1;5.85;17.3;0;0;non
+24/11/2026 20:45;English League Championship;Middlesbrough;Swansea City;Tom Nield;17.2;5.82;17.3;0;0;non
+24/11/2026 20:45;English League Championship;Charlton Athletic;Lincoln City;Oliver Langford;16.3;6.13;17.3;0;0;non
+24/11/2026 20:45;English League Championship;Cardiff City;Preston North End;David Webb;16.4;6.11;17.3;0;0;non
+24/11/2026 20:45;English League Championship;Bristol City;Wrexham;Michael Smith;16.4;6.10;17.3;0;0;non
 24/11/2026 20:45;English League One;Bromley;Wycombe Wanderers;;17.1;5.86;18.0;0;0;non
 24/11/2026 20:45;English League One;Blackpool;Leicester City;;17.5;5.70;18.0;0;0;non
 24/11/2026 20:45;English League One;Stevenage;Sheffield Wednesday;;18.2;5.50;18.0;0;0;non
-24/11/2026 20:45;English League One;Bradford City;Barnsley;;17.3;5.77;18.0;1;0;oui
+24/11/2026 20:45;English League One;Bradford City;Barnsley;;17.3;5.78;18.0;1;0;oui
 24/11/2026 20:45;English League Two;Port Vale;Northampton Town;;22.6;4.42;23.7;0;0;non
 24/11/2026 20:45;English League Two;Crawley Town;Barnet;;24.1;4.14;23.7;0;0;non
 24/11/2026 21:00;Scottish Premiership;Rangers;Aberdeen;;27.7;3.61;27.7;0;0;non
-24/11/2026 21:00;English League Championship;Wolverhampton Wanderers;Derby County;John Busby;18.6;5.38;17.2;0;0;non
+24/11/2026 21:00;English League Championship;Wolverhampton Wanderers;Derby County;John Busby;18.6;5.38;17.3;0;0;non
 24/11/2026 21:00;UEFA Champions League;Feyenoord Rotterdam;FC Porto;Irfan Peljto;27.6;3.62;28.0;0;0;non
 24/11/2026 21:00;UEFA Champions League;Arsenal;Borussia Dortmund;Maurizio Mariani;27.3;3.67;28.0;0;0;non
 24/11/2026 21:00;UEFA Champions League;Como;AEK Athens;Javier Alberola Rojas;27.6;3.62;28.0;1;0;oui
-24/11/2026 21:00;UEFA Champions League;Slovan Bratislava;Real Betis;Jérôme Brisard;23.7;4.22;28.0;0;0;non
+24/11/2026 21:00;UEFA Champions League;Slovan Bratislava;Real Betis;Jérôme Brisard;24.1;4.15;28.0;0;0;non
 24/11/2026 21:00;UEFA Champions League;Real Madrid;PSV Eindhoven;Espen Eskås;31.2;3.21;28.0;0;1;oui
 24/11/2026 21:00;UEFA Champions League;RB Leipzig;Lens;Ivan Kružliak;27.7;3.61;28.0;0;0;non
-24/11/2026 21:00;UEFA Champions League;Manchester City;Napoli;István Kovács;28.9;3.47;28.0;0;0;non
+24/11/2026 21:00;UEFA Champions League;Manchester City;Napoli;István Kovács;28.8;3.47;28.0;0;0;non
 24/11/2026 22:00;Brazilian Serie A;Chapecoense;Palmeiras;Lucas Casagrande;22.4;4.47;23.5;0;0;non
 25/11/2026 04:00;MLS;San Jose Earthquakes;Houston Dynamo FC;;25.4;3.94;26.0;0;0;non
 25/11/2026 11:00;Japanese J.League;Avispa Fukuoka;Yokohama F. Marinos;;17.5;5.72;18.1;0;0;non
@@ -788,56 +788,56 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 25/11/2026 20:00;Italian Serie B;Pisa;Modena;;21.2;4.72;21.3;0;0;non
 25/11/2026 20:00;Italian Serie B;Padova;Sampdoria;;20.8;4.81;21.3;0;0;non
 25/11/2026 20:00;Italian Serie B;Mantova;Arezzo;;20.9;4.79;21.3;1;0;oui
-25/11/2026 20:45;English League Championship;Watford;Blackburn Rovers;John Martin;16.9;5.90;17.2;1;1;oui
-25/11/2026 20:45;English League Championship;Burnley;Birmingham City;Matthew Corlett;18.2;5.51;17.2;0;1;oui
-25/11/2026 20:45;English League Championship;Bolton Wanderers;West Bromwich Albion;Elliot Bell;15.5;6.43;17.2;1;1;oui
-25/11/2026 21:00;English League Championship;Stoke City;Millwall;James Bell;15.4;6.50;17.2;0;0;non
+25/11/2026 20:45;English League Championship;Watford;Blackburn Rovers;John Martin;16.9;5.90;17.3;1;1;oui
+25/11/2026 20:45;English League Championship;Burnley;Birmingham City;Matthew Corlett;18.2;5.50;17.3;0;1;oui
+25/11/2026 20:45;English League Championship;Bolton Wanderers;West Bromwich Albion;Elliot Bell;15.6;6.43;17.3;1;1;oui
+25/11/2026 21:00;English League Championship;Stoke City;Millwall;James Bell;15.4;6.50;17.3;0;0;non
 25/11/2026 21:00;UEFA Champions League;Atlético Madrid;Viking FK;Erik Lambrechts;27.1;3.69;28.0;0;0;non
-25/11/2026 21:00;UEFA Champions League;Club Brugge;Liverpool;Alejandro Hernández Hernández;28.9;3.47;28.0;0;0;non
+25/11/2026 21:00;UEFA Champions League;Club Brugge;Liverpool;Alejandro Hernández Hernández;25.8;3.88;28.0;0;0;non
 25/11/2026 21:00;UEFA Champions League;Sporting CP;Manchester United;Szymon Marciniak;28.7;3.48;28.0;2;1;oui
 25/11/2026 21:00;UEFA Champions League;Paris Saint-Germain;AS Roma;Glenn Nyberg;28.0;3.57;28.0;1;1;oui
 25/11/2026 21:00;UEFA Champions League;Shakhtar Donetsk;Fenerbahce;Michael Oliver;24.4;4.09;28.0;0;0;non
-25/11/2026 21:00;UEFA Champions League;Internazionale;VfB Stuttgart;François Letexier;25.8;3.87;28.0;1;0;oui
+25/11/2026 21:00;UEFA Champions League;Internazionale;VfB Stuttgart;François Letexier;25.8;3.88;28.0;1;0;oui
 25/11/2026 21:00;UEFA Champions League;Lille;Bayern Munich;Marco Guida;26.8;3.73;28.0;0;0;non
-26/11/2026 00:00;Brazilian Serie A;Atlético-MG;Corinthians;Braulio da Silva Machado;25.0;3.99;23.5;0;0;non
+26/11/2026 00:00;Brazilian Serie A;Atlético-MG;Corinthians;Braulio da Silva Machado;25.0;4.00;23.5;0;0;non
 26/11/2026 01:00;Argentine Liga Profesional de Fútbol;Boca Juniors;Independiente Rivadavia;;21.2;4.72;21.5;1;0;oui
 26/11/2026 02:00;Mexican Liga BBVA MX;Toluca;Atlas;;38.4;2.61;36.3;1;0;oui
 26/11/2026 04:10;Mexican Liga BBVA MX;Monterrey;América;;36.6;2.73;36.3;0;0;non
-26/11/2026 15:25;Saudi Pro League;Al Fateh;Al Riyadh;;33.3;3.00;33.3;0;0;non
-26/11/2026 16:05;Saudi Pro League;Abha;Al Shabab;;34.5;2.90;33.3;0;0;non
+26/11/2026 15:25;Saudi Pro League;Al Fateh;Al Riyadh;;33.3;3.00;33.2;0;0;non
+26/11/2026 16:05;Saudi Pro League;Abha;Al Shabab;;34.5;2.90;33.2;0;0;non
 26/11/2026 16:30;UEFA Conference League;Kairat Almaty;Mjällby AIF;;22.2;4.51;22.9;0;0;non
-26/11/2026 18:30;Saudi Pro League;Al Faisaly;Al Diriyah;;33.4;3.00;33.3;0;0;non
-26/11/2026 18:45;UEFA Europa League;Besiktas;Hapoel Be'er;;25.8;3.88;25.3;1;0;oui
-26/11/2026 18:45;UEFA Europa League;Marseille;Levski Sofia;;25.4;3.94;25.3;2;0;oui
-26/11/2026 18:45;UEFA Europa League;Union St.-Gilloise;Lech Poznan;;25.5;3.92;25.3;1;0;oui
-26/11/2026 18:45;UEFA Europa League;Dinamo Zagreb;Bayer Leverkusen;;25.3;3.95;25.3;0;0;non
-26/11/2026 18:45;UEFA Europa League;Viktoria Plzen;Benfica;;25.1;3.98;25.3;0;0;non
-26/11/2026 18:45;UEFA Europa League;Celta Vigo;AFC Bournemouth;;25.8;3.88;25.3;0;0;non
-26/11/2026 18:45;UEFA Europa League;RB Salzburg;Ararat-Armenia;;24.0;4.17;25.3;1;0;oui
-26/11/2026 18:45;UEFA Europa League;Olympiacos;AC Milan;;25.6;3.90;25.3;0;0;non
-26/11/2026 18:45;UEFA Conference League;Kauno Zalgiris;Riga FC;;23.3;4.29;22.9;1;0;oui
-26/11/2026 18:45;UEFA Conference League;SK Brann;AGF;;23.6;4.25;22.9;1;0;oui
+26/11/2026 18:30;Saudi Pro League;Al Faisaly;Al Diriyah;;33.3;3.00;33.2;0;0;non
+26/11/2026 18:45;UEFA Europa League;Besiktas;Hapoel Be'er;;25.8;3.88;25.2;1;0;oui
+26/11/2026 18:45;UEFA Europa League;Marseille;Levski Sofia;;25.3;3.95;25.2;2;0;oui
+26/11/2026 18:45;UEFA Europa League;Union St.-Gilloise;Lech Poznan;;25.4;3.93;25.2;1;0;oui
+26/11/2026 18:45;UEFA Europa League;Dinamo Zagreb;Bayer Leverkusen;;25.2;3.96;25.2;0;0;non
+26/11/2026 18:45;UEFA Europa League;Viktoria Plzen;Benfica;;25.1;3.99;25.2;0;0;non
+26/11/2026 18:45;UEFA Europa League;Celta Vigo;AFC Bournemouth;;25.8;3.88;25.2;0;0;non
+26/11/2026 18:45;UEFA Europa League;RB Salzburg;Ararat-Armenia;;23.9;4.18;25.2;1;0;oui
+26/11/2026 18:45;UEFA Europa League;Olympiacos;AC Milan;;25.6;3.91;25.2;0;0;non
+26/11/2026 18:45;UEFA Conference League;Kauno Zalgiris;Riga FC;;23.3;4.30;22.9;1;0;oui
+26/11/2026 18:45;UEFA Conference League;SK Brann;AGF;;23.5;4.25;22.9;1;0;oui
 26/11/2026 18:45;UEFA Conference League;Pafos;FC Midtjylland;;22.5;4.44;22.9;0;0;non
 26/11/2026 18:45;UEFA Conference League;Egnatia;Lincoln Red Imps;;22.6;4.42;22.9;0;0;non
-26/11/2026 18:45;UEFA Conference League;Heart of Midlothian;AS Monaco;;22.5;4.44;22.9;0;1;oui
+26/11/2026 18:45;UEFA Conference League;Heart of Midlothian;AS Monaco;;22.5;4.45;22.9;0;1;oui
 26/11/2026 18:45;UEFA Conference League;Jablonec;FC Lugano;;23.2;4.31;22.9;0;0;non
-26/11/2026 18:45;UEFA Conference League;Iberia 1999;Getafe;;22.3;4.48;22.9;0;0;non
+26/11/2026 18:45;UEFA Conference League;Iberia 1999;Getafe;;22.4;4.47;22.9;0;0;non
 26/11/2026 18:45;UEFA Conference League;Brighton & Hove Albion;Universitatea Craiova;;22.5;4.44;22.9;0;0;non
-26/11/2026 18:45;UEFA Conference League;Ajax Amsterdam;FC Thun;;22.9;4.38;22.9;0;0;non
+26/11/2026 18:45;UEFA Conference League;Ajax Amsterdam;FC Thun;;22.8;4.38;22.9;0;0;non
 26/11/2026 21:00;English League One;Doncaster Rovers;Huddersfield Town;;18.3;5.48;18.0;1;0;oui
-26/11/2026 21:00;UEFA Europa League;Lyon;Lillestrom;;24.0;4.17;25.3;0;0;non
-26/11/2026 21:00;UEFA Europa League;Juventus;Omonia Nicosia;;24.8;4.03;25.3;0;0;non
-26/11/2026 21:00;UEFA Europa League;OFI Crete;Anderlecht;;24.4;4.10;25.3;1;0;oui
-26/11/2026 21:00;UEFA Europa League;Crystal Palace;Real Sociedad;;25.7;3.89;25.3;2;0;oui
-26/11/2026 21:00;UEFA Europa League;NEC Nijmegen;Stade Rennais;;27.5;3.63;25.3;1;0;oui
-26/11/2026 21:00;UEFA Europa League;Torreense;Celtic;;25.1;3.99;25.3;0;0;non
-26/11/2026 21:00;UEFA Europa League;Sunderland;Jagiellonia Bialystok;;25.5;3.92;25.3;0;0;non
-26/11/2026 21:00;UEFA Europa League;Sparta Prague;AZ Alkmaar;;25.2;3.96;25.3;0;0;non
-26/11/2026 21:00;UEFA Europa League;TSG Hoffenheim;SK Sturm Graz;;25.8;3.88;25.3;0;0;non
-26/11/2026 21:00;UEFA Europa League;Ferencvaros;NK Celje;;24.9;4.01;25.3;0;0;non
+26/11/2026 21:00;UEFA Europa League;Lyon;Lillestrom;;23.9;4.18;25.2;0;0;non
+26/11/2026 21:00;UEFA Europa League;Juventus;Omonia Nicosia;;24.7;4.04;25.2;0;0;non
+26/11/2026 21:00;UEFA Europa League;OFI Crete;Anderlecht;;24.3;4.11;25.2;1;0;oui
+26/11/2026 21:00;UEFA Europa League;Crystal Palace;Real Sociedad;;25.7;3.90;25.2;2;0;oui
+26/11/2026 21:00;UEFA Europa League;NEC Nijmegen;Stade Rennais;;27.5;3.64;25.2;1;0;oui
+26/11/2026 21:00;UEFA Europa League;Torreense;Celtic;;25.0;3.99;25.2;0;0;non
+26/11/2026 21:00;UEFA Europa League;Sunderland;Jagiellonia Bialystok;;25.4;3.93;25.2;0;0;non
+26/11/2026 21:00;UEFA Europa League;Sparta Prague;AZ Alkmaar;;25.2;3.97;25.2;0;0;non
+26/11/2026 21:00;UEFA Europa League;TSG Hoffenheim;SK Sturm Graz;;25.8;3.88;25.2;0;0;non
+26/11/2026 21:00;UEFA Europa League;Ferencvaros;NK Celje;;24.9;4.02;25.2;0;0;non
 26/11/2026 21:00;UEFA Conference League;Inter D'Escaldes;F.C. København;;23.0;4.34;22.9;1;0;oui
 26/11/2026 21:00;UEFA Conference League;SC Freiburg;FC Twente;;22.4;4.47;22.9;0;0;non
-26/11/2026 21:00;UEFA Conference League;Braga;KuPS Kuopio;;23.6;4.23;22.9;0;0;non
+26/11/2026 21:00;UEFA Conference League;Braga;KuPS Kuopio;;23.6;4.24;22.9;0;0;non
 26/11/2026 21:00;UEFA Conference League;CSKA Sofia;Trabzonspor;;23.3;4.30;22.9;0;0;non
 26/11/2026 21:00;UEFA Conference League;KAA Gent;Red Star Belgrade;;22.8;4.38;22.9;0;0;non
 26/11/2026 21:00;UEFA Conference League;Hajduk Split;Sint-Truidense;;23.3;4.29;22.9;0;0;non
@@ -847,13 +847,13 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 27/11/2026 02:00;Mexican Liga BBVA MX;Pachuca;Guadalajara;;36.0;2.78;36.3;0;0;non
 27/11/2026 04:10;Mexican Liga BBVA MX;León;Cruz Azul;;36.9;2.71;36.3;0;0;non
 27/11/2026 09:40;Australian A-League Men;Macarthur FC;Melbourne City FC;;20.0;5.00;20.6;0;0;non
-27/11/2026 13:15;Saudi Pro League;Al Kholood;Al Khaleej;;34.2;2.92;33.3;0;1;oui
-27/11/2026 15:20;Saudi Pro League;Al Qadsiah;Al Fayha;;32.8;3.05;33.3;0;0;non
+27/11/2026 13:15;Saudi Pro League;Al Kholood;Al Khaleej;;34.2;2.93;33.2;0;1;oui
+27/11/2026 15:20;Saudi Pro League;Al Qadsiah;Al Fayha;;32.8;3.05;33.2;0;0;non
 27/11/2026 18:00;Turkish Super Lig;Caykur Rizespor;Kasimpasa;;25.4;3.94;26.7;0;0;non
 27/11/2026 18:00;Turkish Super Lig;Alanyaspor;Konyaspor;;27.3;3.67;26.7;0;1;oui
 27/11/2026 18:30;German 2. Bundesliga;VfL Bochum;SV Darmstadt 98;;26.0;3.85;26.7;0;0;non
 27/11/2026 18:30;German 2. Bundesliga;1. FC Heidenheim 1846;1. FC Nürnberg;;26.5;3.78;26.7;0;0;non
-27/11/2026 18:30;Saudi Pro League;Al Ittihad;Neom SC;;33.7;2.97;33.3;0;0;non
+27/11/2026 18:30;Saudi Pro League;Al Ittihad;Neom SC;;33.7;2.97;33.2;0;0;non
 27/11/2026 19:00;Danish Superliga;Sønderjyske Fodbold;Brøndby IF;;23.1;4.33;23.9;0;0;non
 27/11/2026 19:30;Austrian Bundesliga;Grazer AK;SC Rheindorf Altach;;25.6;3.91;27.1;0;0;non
 27/11/2026 20:00;Dutch Eredivisie;FC Groningen;Willem II;Richard Martens;26.4;3.79;22.6;0;0;non
@@ -863,12 +863,12 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 27/11/2026 20:30;Spanish LALIGA 2;Leganés;CD Sabadell;;27.0;3.70;26.1;0;0;non
 27/11/2026 20:30;German Bundesliga;Werder Bremen;Borussia Mönchengladbach;Felix Zwayer;27.9;3.58;26.0;0;1;oui
 27/11/2026 20:45;Italian Serie A;Venezia;Bologna;Andrea Colombo;23.1;4.32;22.8;0;0;non
-27/11/2026 20:45;French Ligue 1;Brest;Paris FC;Ruddy Buquet;29.4;3.40;29.2;0;0;non
+27/11/2026 20:45;French Ligue 1;Brest;Paris FC;Ruddy Buquet;29.5;3.40;29.2;0;0;non
 27/11/2026 20:45;Belgian Pro League;OH Leuven;KV Kortrijk;;29.8;3.36;29.1;0;1;oui
 27/11/2026 21:00;English Premier League;Nottingham Forest;Chelsea;Andy Madley;20.3;4.93;21.3;1;0;oui
-27/11/2026 21:00;English League Championship;Southampton;Middlesbrough;;17.0;5.89;17.2;0;0;non
-27/11/2026 21:00;Spanish LALIGA;Levante;Racing Santander;Miguel Sesma Espinosa;31.7;3.15;27.8;0;0;non
-27/11/2026 21:15;Portuguese Primeira Liga;Maritimo;C.D. Nacional;Miguel Fonseca;29.0;3.45;29.9;0;0;non
+27/11/2026 21:00;English League Championship;Southampton;Middlesbrough;;17.0;5.88;17.3;0;0;non
+27/11/2026 21:00;Spanish LALIGA;Levante;Racing Santander;Miguel Sesma Espinosa;32.0;3.12;28.1;0;0;non
+27/11/2026 21:15;Portuguese Primeira Liga;Maritimo;C.D. Nacional;Miguel Fonseca;28.1;3.56;30.0;0;0;non
 28/11/2026 00:00;Brazilian Serie A;Fluminense;Cruzeiro;Matheus Delgado Candançan;21.1;4.75;23.5;0;0;non
 28/11/2026 02:00;MLS;Columbus Crew;Inter Miami CF;;26.2;3.82;26.0;0;0;non
 28/11/2026 04:00;MLS;Real Salt Lake;Vancouver Whitecaps;;24.7;4.05;26.0;0;0;non
@@ -881,22 +881,22 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 28/11/2026 13:00;German 2. Bundesliga;Holstein Kiel;Kaiserslautern;;27.4;3.65;26.7;2;1;oui
 28/11/2026 13:00;German 2. Bundesliga;Dynamo Dresden;St. Pauli;;26.7;3.74;26.7;1;0;oui
 28/11/2026 13:00;German 2. Bundesliga;Hertha Berlin;Karlsruher SC;;26.3;3.80;26.7;0;0;non
-28/11/2026 13:15;Saudi Pro League;Al Hazem;Al Nassr;;33.9;2.95;33.3;0;0;non
-28/11/2026 13:30;English League Championship;Preston North End;Norwich City;Tom Reeves;16.6;6.01;17.2;1;0;oui
-28/11/2026 13:30;English League Championship;Lincoln City;Wolverhampton Wanderers;Farai Hallam;16.1;6.22;17.2;0;0;non
-28/11/2026 13:30;English League Championship;Blackburn Rovers;Charlton Athletic;Anthony Backhouse;17.6;5.67;17.2;0;0;non
+28/11/2026 13:15;Saudi Pro League;Al Hazem;Al Nassr;;33.9;2.95;33.2;0;0;non
+28/11/2026 13:30;English League Championship;Preston North End;Norwich City;Tom Reeves;16.6;6.01;17.3;1;0;oui
+28/11/2026 13:30;English League Championship;Lincoln City;Wolverhampton Wanderers;Farai Hallam;16.3;6.12;17.3;0;0;non
+28/11/2026 13:30;English League Championship;Blackburn Rovers;Charlton Athletic;Anthony Backhouse;17.6;5.67;17.3;0;0;non
 28/11/2026 13:30;English League One;Peterborough United;Cambridge United;;17.5;5.71;18.0;0;0;non
 28/11/2026 13:30;English League One;Milton Keynes Dons;Notts County;;17.7;5.66;18.0;0;0;non
 28/11/2026 13:30;English League Two;Exeter City;Crawley Town;;23.0;4.35;23.7;0;0;non
-28/11/2026 13:30;English League Two;Bristol Rovers;Tranmere Rovers;;23.9;4.19;23.7;0;0;non
-28/11/2026 14:00;Spanish LALIGA;Real Betis;Rayo Vallecano;Luis Bestard Servera;26.6;3.76;27.8;0;0;non
+28/11/2026 13:30;English League Two;Bristol Rovers;Tranmere Rovers;;23.8;4.19;23.7;0;0;non
+28/11/2026 14:00;Spanish LALIGA;Real Betis;Rayo Vallecano;Luis Bestard Servera;26.9;3.72;28.1;0;0;non
 28/11/2026 14:00;Spanish LALIGA 2;Las Palmas;FC Andorra;;25.2;3.97;26.1;0;0;non
 28/11/2026 14:00;Turkish Super Lig;Samsunspor;Genclerbirligi;;27.4;3.65;26.7;0;0;non
 28/11/2026 15:00;Italian Serie A;Frosinone;Parma;Kevin Bonacina;23.7;4.21;22.8;0;0;non
 28/11/2026 15:00;Italian Serie B;Empoli;Hellas Verona;;21.1;4.75;21.3;1;0;oui
 28/11/2026 15:00;Italian Serie B;Carrarese;Juve Stabia;;21.7;4.61;21.3;0;0;non
 28/11/2026 15:00;Italian Serie B;Ascoli;Virtus Entella;;20.5;4.87;21.3;2;1;oui
-28/11/2026 15:20;Saudi Pro League;Al Ettifaq;Al Hilal;;34.0;2.94;33.3;0;0;non
+28/11/2026 15:20;Saudi Pro League;Al Ettifaq;Al Hilal;;33.9;2.95;33.2;0;0;non
 28/11/2026 15:30;German Bundesliga;SC Paderborn 07;Schalke 04;Florian Exner;28.6;3.50;26.0;1;0;oui
 28/11/2026 15:30;German Bundesliga;FC Cologne;SV Elversberg;Sören Storks;23.9;4.19;26.0;0;0;non
 28/11/2026 15:30;German Bundesliga;Hamburg SV;Bayern Munich;Bastian Dankert;26.0;3.84;26.0;0;0;non
@@ -908,15 +908,15 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 28/11/2026 16:00;Scottish Premiership;Aberdeen;Dundee;;27.5;3.64;27.7;1;1;oui
 28/11/2026 16:00;Belgian Pro League;KVC Westerlo;RAAL La Louvière;;29.7;3.37;29.1;0;0;non
 28/11/2026 16:00;English Premier League;Manchester United;Brentford;Robert Jones;22.8;4.38;21.3;0;0;non
-28/11/2026 16:00;English Premier League;Leeds United;Coventry City;Paul Tierney;19.9;5.03;21.3;0;0;non
-28/11/2026 16:00;English League Championship;Wrexham;Portsmouth;;16.6;6.04;17.2;0;0;non
-28/11/2026 16:00;English League Championship;West Ham United;Stoke City;Tom Nield;16.8;5.95;17.2;0;0;non
-28/11/2026 16:00;English League Championship;West Bromwich Albion;Bristol City;;17.1;5.85;17.2;0;0;non
-28/11/2026 16:00;English League Championship;Queens Park Rangers;Sheffield United;;17.3;5.80;17.2;0;0;non
-28/11/2026 16:00;English League Championship;Millwall;Burnley;Matt Donohue;17.9;5.58;17.2;0;0;non
-28/11/2026 16:00;English League Championship;Derby County;Watford;;17.0;5.88;17.2;0;0;non
-28/11/2026 16:00;English League Championship;Birmingham City;Bolton Wanderers;;16.9;5.91;17.2;0;0;non
-28/11/2026 16:00;English League One;Wycombe Wanderers;Bradford City;;16.7;5.98;18.0;1;1;oui
+28/11/2026 16:00;English Premier League;Leeds United;Coventry City;Paul Tierney;19.9;5.02;21.3;0;0;non
+28/11/2026 16:00;English League Championship;Wrexham;Portsmouth;;16.6;6.04;17.3;0;0;non
+28/11/2026 16:00;English League Championship;West Ham United;Stoke City;Tom Nield;16.8;5.95;17.3;0;0;non
+28/11/2026 16:00;English League Championship;West Bromwich Albion;Bristol City;;17.1;5.84;17.3;0;0;non
+28/11/2026 16:00;English League Championship;Queens Park Rangers;Sheffield United;;17.3;5.79;17.3;0;0;non
+28/11/2026 16:00;English League Championship;Millwall;Burnley;Matt Donohue;17.9;5.58;17.3;0;0;non
+28/11/2026 16:00;English League Championship;Derby County;Watford;;17.0;5.88;17.3;0;0;non
+28/11/2026 16:00;English League Championship;Birmingham City;Bolton Wanderers;;16.9;5.91;17.3;0;0;non
+28/11/2026 16:00;English League One;Wycombe Wanderers;Bradford City;;16.7;5.99;18.0;1;1;oui
 28/11/2026 16:00;English League One;Wigan Athletic;Plymouth Argyle;;17.8;5.61;18.0;0;0;non
 28/11/2026 16:00;English League One;Stockport County;Leyton Orient;;18.3;5.46;18.0;0;0;non
 28/11/2026 16:00;English League One;Stevenage;Blackpool;;18.3;5.47;18.0;0;0;non
@@ -924,7 +924,7 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 28/11/2026 16:00;English League One;Luton Town;Oxford United;;18.5;5.42;18.0;2;0;oui
 28/11/2026 16:00;English League One;Leicester City;Mansfield Town;;18.1;5.52;18.0;0;0;non
 28/11/2026 16:00;English League One;Bromley;Burton Albion;;17.2;5.81;18.0;0;0;non
-28/11/2026 16:00;English League One;AFC Wimbledon;Barnsley;;17.6;5.70;18.0;0;0;non
+28/11/2026 16:00;English League One;AFC Wimbledon;Barnsley;;17.5;5.70;18.0;0;0;non
 28/11/2026 16:00;English League Two;Walsall;Northampton Town;;22.6;4.42;23.7;0;0;non
 28/11/2026 16:00;English League Two;Swindon Town;Chesterfield;;23.8;4.21;23.7;0;0;non
 28/11/2026 16:00;English League Two;Shrewsbury Town;Cheltenham Town;;23.2;4.31;23.7;0;0;non
@@ -935,50 +935,50 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 28/11/2026 16:00;English League Two;Fleetwood Town;Accrington Stanley;;22.1;4.52;23.7;1;0;oui
 28/11/2026 16:00;English League Two;Crewe Alexandra;Grimsby Town;;25.1;3.99;23.7;0;0;non
 28/11/2026 16:00;English League Two;Colchester United;York City;;23.7;4.22;23.7;0;0;non
-28/11/2026 16:00;Greek Super League;Volos NFC;Asteras Tripoli;;30.0;3.34;29.3;0;0;non
+28/11/2026 16:00;Greek Super League;Volos NFC;Asteras Tripoli;;29.9;3.34;29.3;0;0;non
 28/11/2026 16:00;Greek Super League;Iraklis;Panetolikos;;28.9;3.46;29.3;0;0;non
 28/11/2026 16:15;Spanish LALIGA 2;Eldense;Girona;;26.1;3.83;26.1;0;0;non
 28/11/2026 16:15;Spanish LALIGA 2;Albacete;Tenerife;;25.9;3.86;26.1;0;0;non
-28/11/2026 16:15;Spanish LALIGA;Málaga;Athletic Club;Miguel Ortiz Arias;25.8;3.88;27.8;0;0;non
+28/11/2026 16:15;Spanish LALIGA;Málaga;Athletic Club;Miguel Ortiz Arias;25.0;4.01;28.1;0;0;non
 28/11/2026 16:30;Dutch Eredivisie;Excelsior;Telstar;Danny Makkelie;27.5;3.64;22.6;0;0;non
-28/11/2026 16:30;Portuguese Primeira Liga;Moreirense;Santa Clara;Luí­s Carlos Mateus Filipe;30.3;3.31;29.9;0;0;non
-28/11/2026 16:30;Portuguese Primeira Liga;Arouca;Rio Ave;Diogo Rosa;28.6;3.49;29.9;0;0;non
+28/11/2026 16:30;Portuguese Primeira Liga;Moreirense;Santa Clara;Luí­s Carlos Mateus Filipe;30.3;3.30;30.0;0;0;non
+28/11/2026 16:30;Portuguese Primeira Liga;Arouca;Rio Ave;Diogo Rosa;27.0;3.71;30.0;0;0;non
 28/11/2026 17:00;Austrian Bundesliga;Austria Vienna;Wolfsberger;;27.6;3.62;27.1;0;0;non
 28/11/2026 17:00;Turkish Super Lig;Gaziantep FK;Amed SFK;;27.5;3.64;26.7;0;0;non
-28/11/2026 17:15;French Ligue 1;Angers;Lens;Romain Lissorgue;28.8;3.47;29.2;0;0;non
+28/11/2026 17:15;French Ligue 1;Angers;Lens;Romain Lissorgue;28.9;3.46;29.2;0;0;non
 28/11/2026 17:15;Italian Serie B;Vicenza;Cesena;;21.0;4.77;21.3;0;0;non
 28/11/2026 18:00;Norwegian Eliteserien;Rosenborg;Molde;;27.9;3.58;27.7;0;0;non
 28/11/2026 18:00;Italian Serie A;Torino;Lazio;Daniele Chiffi;23.9;4.19;22.8;0;0;non
 28/11/2026 18:15;Belgian Pro League;Cercle Brugge KSV;KV Mechelen;;30.9;3.24;29.1;0;0;non
 28/11/2026 18:30;English Premier League;Ipswich Town;Aston Villa;Michael Salisbury;22.6;4.43;21.3;0;0;non
-28/11/2026 18:30;Spanish LALIGA;Elche;Atlético Madrid;Alejandro Quintero González;31.0;3.23;27.8;0;1;oui
-28/11/2026 18:30;Spanish LALIGA 2;Eibar;Burgos;;26.4;3.78;26.1;0;0;non
+28/11/2026 18:30;Spanish LALIGA;Elche;Atlético Madrid;Alejandro Quintero González;31.3;3.20;28.1;0;1;oui
+28/11/2026 18:30;Spanish LALIGA 2;Eibar;Burgos;;26.4;3.79;26.1;0;0;non
 28/11/2026 18:30;German Bundesliga;VfB Stuttgart;Eintracht Frankfurt;Sascha Stegemann;25.3;3.95;26.0;0;0;non
-28/11/2026 18:30;Saudi Pro League;Al Ahli;Al Taawoun;;35.7;2.80;33.3;1;0;oui
+28/11/2026 18:30;Saudi Pro League;Al Ahli;Al Taawoun;;35.7;2.80;33.2;1;0;oui
 28/11/2026 18:30;MLS;Charlotte FC;Chicago Fire FC;;27.9;3.59;26.0;0;0;non
 28/11/2026 18:45;Dutch Eredivisie;PSV Eindhoven;Go Ahead Eagles;Dennis Higler;22.5;4.44;22.6;0;0;non
 28/11/2026 18:45;Scottish Premiership;Motherwell;Hibernian;;28.9;3.46;27.7;0;0;non
-28/11/2026 19:00;Portuguese Primeira Liga;Académico de Viseu;Alverca;Vitor Ferreira;30.2;3.31;29.9;0;0;non
-28/11/2026 19:00;Greek Super League;Kifisia;Kalamata;;28.9;3.45;29.3;1;0;oui
+28/11/2026 19:00;Portuguese Primeira Liga;Académico de Viseu;Alverca;Vitor Ferreira;30.3;3.30;30.0;0;0;non
+28/11/2026 19:00;Greek Super League;Kifisia;Kalamata;;28.9;3.46;29.3;1;0;oui
 28/11/2026 19:30;Austrian Bundesliga;Austria Lustenau;Rapid Vienna;;26.6;3.77;27.1;0;0;non
 28/11/2026 19:30;Italian Serie B;Palermo;Benevento;;21.1;4.74;21.3;0;0;non
 28/11/2026 20:30;German 2. Bundesliga;VfL Osnabruck;Hannover 96;;27.5;3.63;26.7;0;0;non
 28/11/2026 20:30;MLS;Houston Dynamo FC;San Jose Earthquakes;;24.8;4.03;26.0;0;0;non
-28/11/2026 20:45;Italian Serie A;Internazionale;Genoa;Giovanni Ayroldi;22.0;4.56;22.8;1;0;oui
+28/11/2026 20:45;Italian Serie A;Internazionale;Genoa;Giovanni Ayroldi;22.0;4.55;22.8;1;0;oui
 28/11/2026 20:45;French Ligue 1;Paris Saint-Germain;Lorient;Bastien Dechepy;34.6;2.89;29.2;0;1;oui
-28/11/2026 20:45;French Ligue 1;Nice;Troyes;Aurélien Petit;27.9;3.58;29.2;0;0;non
-28/11/2026 20:45;French Ligue 1;Le Mans;Lille;Mathieu Vernice;31.7;3.15;29.2;0;0;non
-28/11/2026 20:45;French Ligue 1;Le Havre AC;Strasbourg;Geoffrey Kubler;31.4;3.19;29.2;0;0;non
+28/11/2026 20:45;French Ligue 1;Nice;Troyes;Aurélien Petit;28.0;3.57;29.2;0;0;non
+28/11/2026 20:45;French Ligue 1;Le Mans;Lille;Mathieu Vernice;31.8;3.15;29.2;0;0;non
+28/11/2026 20:45;French Ligue 1;Le Havre AC;Strasbourg;Geoffrey Kubler;31.5;3.18;29.2;0;0;non
 28/11/2026 20:45;Belgian Pro League;Lommel SK;Zulte-Waregem;;29.2;3.43;29.1;0;0;non
 28/11/2026 20:45;Belgian Pro League;Royal Charleroi SC;Waasland-Beveren;;30.4;3.29;29.1;0;0;non
 28/11/2026 21:00;Dutch Eredivisie;SC Cambuur;Sparta Rotterdam;Martin van den Kerkhof;21.8;4.59;22.6;0;0;non
-28/11/2026 21:00;Spanish LALIGA;Real Madrid;Alavés;César Soto Grado;28.4;3.53;27.8;0;0;non
+28/11/2026 21:00;Spanish LALIGA;Real Madrid;Alavés;César Soto Grado;28.6;3.49;28.1;0;0;non
 28/11/2026 21:00;Spanish LALIGA 2;Real Valladolid;Real Sociedad II;;26.6;3.76;26.1;2;0;oui
-28/11/2026 21:30;Portuguese Primeira Liga;Vitória de Guimaraes;Estrela;Inácio Pereira;30.3;3.30;29.9;0;1;oui
+28/11/2026 21:30;Portuguese Primeira Liga;Vitória de Guimaraes;Estrela;Inácio Pereira;30.3;3.30;30.0;0;1;oui
 28/11/2026 22:30;MLS;Philadelphia Union;New England Revolution;;26.6;3.76;26.0;1;0;oui
 29/11/2026 00:00;Argentine Liga Profesional de Fútbol;Vélez Sarsfield;Independiente;;21.9;4.56;21.5;0;0;non
 29/11/2026 00:30;MLS;FC Cincinnati;Nashville SC;;27.6;3.62;26.0;0;0;non
-29/11/2026 01:00;Brazilian Serie A;Botafogo;Bahia;Ramon Abatti Abel;23.3;4.29;23.3;1;0;oui
+29/11/2026 01:00;Brazilian Serie A;Botafogo;Bahia;Ramon Abatti Abel;23.3;4.29;23.2;1;0;oui
 29/11/2026 02:00;Mexican Liga BBVA MX;Atlas;Toluca;;38.2;2.61;36.0;1;1;oui
 29/11/2026 02:00;Argentine Liga Profesional de Fútbol;Instituto (Córdoba);River Plate;;21.9;4.57;21.8;0;1;oui
 29/11/2026 02:30;MLS;LAFC;St. Louis CITY SC;;24.9;4.01;26.0;1;0;oui
@@ -992,7 +992,7 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 29/11/2026 11:30;Turkish Super Lig;Çorum FK;Kocaelispor;;25.9;3.87;26.8;0;1;oui
 29/11/2026 12:15;Dutch Eredivisie;ADO Den Haag;FC Utrecht;Serdar Gözübüyük;19.2;5.21;22.2;0;0;non
 29/11/2026 12:30;Italian Serie A;Udinese;Fiorentina;Federico La Penna;21.4;4.67;23.3;0;0;non
-29/11/2026 13:00;English Premier League;Everton;Liverpool;Michael Oliver;16.9;5.90;21.2;0;0;non
+29/11/2026 13:00;English Premier League;Everton;Liverpool;Michael Oliver;17.0;5.90;21.2;0;0;non
 29/11/2026 13:00;English League Championship;Swansea City;Cardiff City;Ruebyn Ricardo;19.1;5.24;17.7;0;0;non
 29/11/2026 13:30;Belgian Pro League;Sint-Truidense;Racing Genk;;28.9;3.46;29.1;0;0;non
 29/11/2026 13:30;German 2. Bundesliga;SpVgg Greuther Fürth;Arminia Bielefeld;;27.6;3.63;27.0;0;0;non
@@ -1000,7 +1000,7 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 29/11/2026 13:30;German 2. Bundesliga;1. FC Magdeburg;Energie Cottbus;;27.6;3.62;27.0;0;0;non
 29/11/2026 14:00;Danish Superliga;Lyngby Boldklub;Viborg FF;;23.7;4.23;23.4;0;0;non
 29/11/2026 14:00;Danish Superliga;Randers FC;AC Horsens;;23.7;4.21;23.4;0;0;non
-29/11/2026 14:00;Spanish LALIGA;Valencia;Osasuna;Javier Alberola Rojas;28.5;3.51;27.9;0;0;non
+29/11/2026 14:00;Spanish LALIGA;Valencia;Osasuna;Javier Alberola Rojas;28.8;3.47;28.2;0;0;non
 29/11/2026 14:00;Spanish LALIGA 2;Granada;Ceuta;;26.3;3.81;26.4;2;0;oui
 29/11/2026 14:00;Turkish Super Lig;Eyupspor;Istanbul Basaksehir;;26.2;3.81;26.8;0;0;non
 29/11/2026 14:30;Norwegian Eliteserien;Fredrikstad;Aalesund;;26.3;3.80;27.6;1;1;oui
@@ -1017,20 +1017,20 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 29/11/2026 15:00;Swedish Allsvenskan;Djurgården;BK Häcken;;19.0;5.28;20.6;0;0;non
 29/11/2026 15:00;Swedish Allsvenskan;Västerås SK;Hammarby IF;;21.1;4.74;20.6;0;0;non
 29/11/2026 15:00;Italian Serie A;Sassuolo;Napoli;Marco Guida;22.8;4.38;23.3;0;0;non
-29/11/2026 15:00;French Ligue 1;AJ Auxerre;Marseille;François Letexier;28.5;3.51;29.1;0;1;oui
+29/11/2026 15:00;French Ligue 1;AJ Auxerre;Marseille;François Letexier;28.6;3.50;29.1;0;1;oui
 29/11/2026 15:00;Italian Serie B;Sudtirol;Mantova;;21.1;4.74;21.5;1;1;oui
 29/11/2026 15:00;Italian Serie B;Modena;Padova;;21.4;4.68;21.5;0;0;non
-29/11/2026 15:05;English Premier League;Sunderland;Tottenham Hotspur;Peter Bankes;20.8;4.80;21.2;0;0;non
+29/11/2026 15:05;English Premier League;Sunderland;Tottenham Hotspur;Peter Bankes;20.6;4.87;21.2;0;0;non
 29/11/2026 15:05;English Premier League;Fulham;AFC Bournemouth;Stuart Attwell;21.8;4.59;21.2;1;0;oui
 29/11/2026 15:05;English Premier League;Crystal Palace;Hull City;Jarred Gillett;22.0;4.55;21.2;0;0;non
-29/11/2026 15:05;English Premier League;Brighton & Hove Albion;Newcastle United;Simon Hooper;21.7;4.61;21.2;0;1;oui
+29/11/2026 15:05;English Premier League;Brighton & Hove Albion;Newcastle United;Simon Hooper;21.7;4.60;21.2;0;1;oui
 29/11/2026 15:30;German Bundesliga;SC Freiburg;RB Leipzig;Benjamin Brand;23.3;4.29;25.9;1;1;oui
 29/11/2026 16:00;Danish Superliga;F.C. København;FC Midtjylland;;23.9;4.19;23.4;0;0;non
 29/11/2026 16:00;Scottish Premiership;Heart of Midlothian;Celtic;;28.5;3.50;28.7;0;0;non
 29/11/2026 16:00;Belgian Pro League;Antwerp;Anderlecht;;29.5;3.39;29.1;0;0;non
 29/11/2026 16:00;Greek Super League;Atromitos;Panathinaikos;;30.8;3.25;29.8;0;1;oui
-29/11/2026 16:15;Spanish LALIGA 2;Mallorca;Castellón;;26.7;3.74;26.4;0;0;non
-29/11/2026 16:15;Spanish LALIGA;Deportivo;Barcelona;Isidro Díaz de Mera;25.1;3.99;27.9;0;0;non
+29/11/2026 16:15;Spanish LALIGA 2;Mallorca;Castellón;;26.8;3.74;26.4;0;0;non
+29/11/2026 16:15;Spanish LALIGA;Deportivo;Barcelona;Isidro Díaz de Mera;23.6;4.24;28.2;0;0;non
 29/11/2026 16:30;Greek Super League;OFI Crete;Levadiakos;;30.1;3.32;29.8;0;0;non
 29/11/2026 16:45;Dutch Eredivisie;PEC Zwolle;AZ Alkmaar;Marc Nagtegaal;24.6;4.06;22.2;0;0;non
 29/11/2026 16:45;Dutch Keuken Kampioen Divisie;Roda JC Kerkrade;De Graafschap;;22.6;4.42;23.0;0;0;non
@@ -1039,35 +1039,35 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 29/11/2026 17:00;Norwegian Eliteserien;Sandefjord;Tromso;;26.7;3.74;27.6;0;0;non
 29/11/2026 17:00;Austrian Bundesliga;RB Salzburg;LASK Linz;;27.2;3.68;27.2;0;0;non
 29/11/2026 17:00;Turkish Super Lig;Fenerbahce;Erzurum BB;;26.6;3.76;26.8;0;0;non
-29/11/2026 17:15;French Ligue 1;Toulouse;Stade Rennais;Guillaume Paradis;28.6;3.50;29.1;1;1;oui
+29/11/2026 17:15;French Ligue 1;Toulouse;Stade Rennais;Guillaume Paradis;28.6;3.49;29.1;1;1;oui
 29/11/2026 17:15;Italian Serie B;Sampdoria;Cremonese;;21.3;4.70;21.5;0;0;non
 29/11/2026 17:30;English Premier League;Arsenal;Manchester City;John Brooks;22.0;4.54;21.2;0;0;non
 29/11/2026 17:30;German Bundesliga;TSG Hoffenheim;FC Augsburg;Matthias Jöllenbeck;29.2;3.42;25.9;0;0;non
 29/11/2026 18:00;Danish Superliga;Silkeborg IF;AGF;;23.5;4.26;23.4;0;1;oui
 29/11/2026 18:00;Italian Serie A;AS Roma;Monza;Giuseppe Collu;23.0;4.35;23.3;0;0;non
-29/11/2026 18:00;Greek Super League;Aris;Olympiacos;;29.5;3.39;29.8;0;0;non
+29/11/2026 18:00;Greek Super League;Aris;Olympiacos;;29.4;3.40;29.8;0;0;non
 29/11/2026 18:30;Belgian Pro League;Standard Liege;Club Brugge;;28.9;3.46;29.1;0;0;non
-29/11/2026 18:30;Spanish LALIGA;Celta Vigo;Villarreal;Jon González Esteban;27.7;3.62;27.9;0;1;oui
-29/11/2026 18:30;Spanish LALIGA 2;Cádiz;Córdoba;;25.7;3.90;26.4;0;0;non
-29/11/2026 19:00;Portuguese Primeira Liga;Gil Vicente;Estoril;Anzhony Rodrigues;31.0;3.23;29.8;0;0;non
+29/11/2026 18:30;Spanish LALIGA;Celta Vigo;Villarreal;Jon González Esteban;27.9;3.58;28.2;0;1;oui
+29/11/2026 18:30;Spanish LALIGA 2;Cádiz;Córdoba;;25.6;3.90;26.4;0;0;non
+29/11/2026 19:00;Portuguese Primeira Liga;Gil Vicente;Estoril;Anzhony Rodrigues;31.0;3.22;29.8;0;0;non
 29/11/2026 19:15;Norwegian Eliteserien;Viking FK;Vålerenga;;29.8;3.35;27.6;0;0;non
 29/11/2026 19:15;Belgian Pro League;Union St.-Gilloise;KAA Gent;;28.0;3.57;29.1;0;0;non
 29/11/2026 19:30;German Bundesliga;Borussia Dortmund;Bayer Leverkusen;Daniel Schlager;23.8;4.20;25.9;0;0;non
 29/11/2026 19:30;Italian Serie B;Arezzo;Pisa;;21.5;4.66;21.5;0;0;non
-29/11/2026 20:00;Brazilian Serie A;Vitória;Santos;Wilton Sampaio;24.5;4.09;23.3;0;1;oui
-29/11/2026 20:00;Brazilian Serie A;Coritiba;Flamengo;Fernando de Salles Nascimento;21.3;4.68;23.3;0;1;oui
+29/11/2026 20:00;Brazilian Serie A;Vitória;Santos;Wilton Sampaio;24.4;4.09;23.2;0;1;oui
+29/11/2026 20:00;Brazilian Serie A;Coritiba;Flamengo;Fernando de Salles Nascimento;21.3;4.69;23.2;0;1;oui
 29/11/2026 20:00;Dutch Eredivisie;NEC Nijmegen;FC Twente;Sander Van der Eijk;20.8;4.81;22.2;0;0;non
 29/11/2026 20:00;Greek Super League;AEK Athens;PAOK;;30.7;3.26;29.8;0;0;non
 29/11/2026 20:45;Italian Serie A;Como;Juventus;Maurizio Mariani;22.4;4.47;23.3;0;0;non
-29/11/2026 20:45;French Ligue 1;Lyon;AS Monaco;Jérôme Brisard;23.4;4.27;29.1;0;0;non
-29/11/2026 21:00;Spanish LALIGA;Real Sociedad;Sevilla;Carlos Muñiz Muñoz;26.8;3.73;27.9;0;0;non
+29/11/2026 20:45;French Ligue 1;Lyon;AS Monaco;Jérôme Brisard;23.8;4.20;29.1;0;0;non
+29/11/2026 21:00;Spanish LALIGA;Real Sociedad;Sevilla;Carlos Muñiz Muñoz;27.1;3.69;28.2;0;0;non
 29/11/2026 21:00;Spanish LALIGA 2;Almería;Sporting Gijón;;27.4;3.65;26.4;0;0;non
 29/11/2026 21:00;Argentine Liga Profesional de Fútbol;Rosario Central;Barracas Central;;21.1;4.74;21.8;0;0;non
-29/11/2026 21:30;Portuguese Primeira Liga;FC Porto;Sporting CP;João Pinheiro;29.3;3.41;29.8;0;0;non
-29/11/2026 22:30;Brazilian Serie A;Mirassol;Athletico-PR;Savio Pereira Sampaio;25.9;3.87;23.3;0;0;non
-29/11/2026 22:30;Brazilian Serie A;Internacional;Red Bull Bragantino;Rodrigo Pereira de Lima;25.3;3.96;23.3;0;0;non
-29/11/2026 22:30;Brazilian Serie A;Corinthians;Grêmio;Davi de Oliveira Lacerda;20.1;4.97;23.3;0;0;non
-29/11/2026 23:30;Brazilian Serie A;Atlético-MG;Vasco da Gama;Rafael Klein;21.7;4.62;23.3;0;0;non
+29/11/2026 21:30;Portuguese Primeira Liga;FC Porto;Sporting CP;João Pinheiro;29.4;3.40;29.8;0;0;non
+29/11/2026 22:30;Brazilian Serie A;Mirassol;Athletico-PR;Savio Pereira Sampaio;25.9;3.87;23.2;0;0;non
+29/11/2026 22:30;Brazilian Serie A;Internacional;Red Bull Bragantino;Rodrigo Pereira de Lima;25.2;3.96;23.2;0;0;non
+29/11/2026 22:30;Brazilian Serie A;Corinthians;Grêmio;Davi de Oliveira Lacerda;20.1;4.97;23.2;0;0;non
+29/11/2026 23:30;Brazilian Serie A;Atlético-MG;Vasco da Gama;Rafael Klein;21.6;4.62;23.2;0;0;non
 30/11/2026 00:30;Argentine Liga Profesional de Fútbol;Boca Juniors;Gimnasia La Plata;;22.3;4.49;21.8;0;0;non
 30/11/2026 02:07;Mexican Liga BBVA MX;Guadalajara;Pachuca;;35.5;2.82;36.0;0;2;oui
 30/11/2026 04:00;Mexican Liga BBVA MX;Cruz Azul;León;;36.6;2.73;36.0;0;0;non
@@ -1079,6 +1079,6 @@ date;ligue;domicile;exterieur;arbitre;proba_%;cote_juste;moyenne_ligue_%;penalti
 30/11/2026 20:30;Spanish LALIGA 2;Real Oviedo;RC Celta Fortuna;;25.5;3.92;26.4;1;2;oui
 30/11/2026 20:30;Italian Serie B;Catanzaro;US Avellino;;21.4;4.67;21.5;0;1;oui
 30/11/2026 20:45;Italian Serie A;Cagliari;AC Milan;Marco Di Bello;21.7;4.60;23.3;0;0;non
-30/11/2026 21:00;Spanish LALIGA;Espanyol;Getafe;Juan Martínez Munuera;26.4;3.79;27.9;0;0;non
+30/11/2026 21:00;Spanish LALIGA;Espanyol;Getafe;Juan Martínez Munuera;26.7;3.74;28.2;0;0;non
 30/11/2026 21:15;Portuguese Primeira Liga;Benfica;FC Famalicao;Miguel Nogueira;29.5;3.39;29.8;1;0;oui
 30/11/2026 21:15;Portuguese Primeira Liga;Casa Pia;Braga;António Nobre;29.0;3.45;29.8;0;1;oui
