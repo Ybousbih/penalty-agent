@@ -224,7 +224,13 @@ def cmd_run(args) -> int:
 
 def cmd_bot(args) -> int:
     """Répond aux nouveaux messages du bot (/start, /stop, /pronos)."""
-    from .subscribers import Subscribers
+    from .subscribers import Subscribers, _call
+    tok = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    if tok:
+        me = _call(tok, "getMe")
+        hook = _call(tok, "getWebhookInfo")
+        log.info("Bot : %s · webhook : %s", (me.get("result") or {}).get("username") or me.get("description"),
+                 (hook.get("result") or {}).get("url") or "aucun")
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
     if not token:
         print("TELEGRAM_BOT_TOKEN manquant")

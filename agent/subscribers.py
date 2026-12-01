@@ -68,6 +68,8 @@ class Subscribers:
         """Lit les nouveaux messages envoyés au bot et répond aux commandes."""
         stats = {"new": 0, "left": 0}
         res = _call(token, "getUpdates", session, offset=self.data.get("offset", 0) + 1, timeout=0)
+        log.info("Telegram getUpdates : ok=%s, %d nouveaux messages%s", res.get("ok"), len(res.get("result") or []),
+                 "" if res.get("ok") else f" ({res.get('description')})")
         for upd in res.get("result", []) if res.get("ok") else []:
             self.data["offset"] = max(self.data.get("offset", 0), upd["update_id"])
             self.changed = True
