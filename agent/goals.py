@@ -33,7 +33,8 @@ def _poisson_cdf(k: int, lam: float) -> float:
 class GoalModel:
     def __init__(self, prev_season_weight: float = 0.5, team_prior: float = 12.0,
                  league_prior_matches: float = 60.0, iterations: int = 5,
-                 min_factor: float = 0.3, max_factor: float = 3.0):
+                 min_factor: float = 0.3, max_factor: float = 3.0, shrink: float = 1.0):
+        self.shrink = shrink  # <1 : rapproche les prévisions de la moyenne de la ligue
         self.prev_w = prev_season_weight
         self.team_prior = team_prior
         self.league_prior = league_prior_matches
@@ -98,8 +99,9 @@ class GoalModel:
             return None
         b = self.base.get(league_id, self.g_rate)
         s = self.share.get(league_id, self.g_share)
-        lh = b * s * self.att.get(home_id, 1.0) * self.dfn.get(away_id, 1.0)
-        la = b * (1 - s) * self.att.get(away_id, 1.0) * self.dfn.get(home_id, 1.0)
+        bh, ba = b * s, b * (1 - s)
+        lh = bh * (self.att.get(home_id, 1.0) * self.dfn.get(away_id, 1.0)) ** self.shrink
+        la = ba * (self.att.get(away_id, 1.0) * self.dfn.get(home_id, 1.0)) ** self.shrink
         ph, pa = 1 - math.exp(-lh), 1 - math.exp(-la)
-        bh, ba = 1 - math.exp(-b * s), 1 - math.exp(-b * (1 - s))
-        return GoalPrediction(lh, la, ph, pa, ph * pa, bh * ba, 1 - _poisson_cdf(2, lh + la))
+        return GoalPrediction(lh, la, ph, pa, ph * pa, (1 - math.exp(-bh)) * (1 - math.exp(-ba)),
+                              1 - _poisson_cdf(2, lh + la))

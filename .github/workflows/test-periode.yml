@@ -17,6 +17,11 @@ on:
         description: "Refaire l'auto-réglage (plus long, ~5 min)"
         type: boolean
         default: false
+      reglage_quoi:
+        description: "Modèle(s) à régler"
+        type: choice
+        options: [all, penalty, goals]
+        default: all
 
 permissions:
   contents: write
@@ -57,7 +62,7 @@ jobs:
 
       - name: Auto-réglage sur les matchs d'avant la période (sans tricher)
         if: ${{ inputs.reglage }}
-        run: python -m agent backtest --tune --until "${{ inputs.date_from }}" --days 120 --no-telegram
+        run: python -m agent backtest --tune --what "${{ inputs.reglage_quoi }}" --until "${{ inputs.date_from }}" --days 120 --no-telegram
 
       - name: Backtest sur la période
         run: |

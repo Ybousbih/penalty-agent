@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from .api import ApiFootball
-from .backtest import format_extra, format_report, tune, walk_forward
+from .backtest import format_extra, format_report, tune, tune_goals, walk_forward
 from .goals import GoalModel
 from datetime import datetime, timedelta, timezone
 
@@ -89,6 +89,25 @@ def paths(cfg=None):
     }
 
 
+def load_goal_params(cfg, path) -> dict:
+    out = dict(cfg.get("goal_model") or {})
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            out.update(json.load(fh).get("goals") or {})
+    return out
+
+
+def save_params(path, **parts):
+    d = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            d = json.load(fh)
+    d.update(parts)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(d, fh, indent=2)
+
+
 def load_params(path) -> tuple[dict, str | None]:
     if not os.path.exists(path):
         return {}, None
@@ -152,7 +171,7 @@ def cmd_run(args) -> int:
         kwargs = dict(cfg.get("model") or {})
         kwargs.update(params)  # réglages issus du dernier auto-réglage, s'il existe
         model = PenaltyModel(**kwargs).fit(matches)
-        goal_model = GoalModel().fit(matches)
+        goal_model = GoalModel(**load_goal_params(cfg, p["params"])).fit(matches)
         preds = predict_rows(model, rows, goal_model)
         save_picks(conn, preds, cfg["min_probability"])
         text = format_telegram(preds, cfg, summary, picks_record(conn), len(matches), tz, note)
@@ -176,24 +195,29 @@ def cmd_backtest(args) -> int:
     matches = load_matches(conn, league_keys(cfg))
     if args.tune:
         until = _parse_day(args.until) if args.until else None
-        res = tune(matches, test_days=args.days, until=until)
-        if not res["ok"]:
-            text = f"Backtest impossible : {res['reason']}"
-        else:
-            os.makedirs(os.path.dirname(p["params"]), exist_ok=True)
-            with open(p["params"], "w", encoding="utf-8") as fh:
-                json.dump({"params": res["params"], "skill": res["result"]["skill"],
-                           "n": res["result"]["n"]}, fh, indent=2)
-            text = format_report(res["result"]) + f"\n\n⚙️ Réglages retenus : {res['params']}"
-            if until:
-                text = text.replace("<b>Backtest</b>", f"<b>Auto-réglage (matchs avant le {args.until})</b>", 1)
+        text = ""
+        if args.what in ("all", "penalty"):
+            res = tune(matches, test_days=args.days, until=until)
+            if not res["ok"]:
+                text = f"Backtest impossible : {res['reason']}"
+            else:
+                save_params(p["params"], params=res["params"], skill=res["result"]["skill"], n=res["result"]["n"])
+                text = format_report(res["result"]) + f"\n\n⚙️ Réglages retenus : {res['params']}"
+                if until:
+                    text = text.replace("<b>Backtest</b>", f"<b>Auto-réglage (matchs avant le {args.until})</b>", 1)
+        if args.what in ("all", "goals"):
+            g = tune_goals(matches, test_days=args.days, until=until)
+            if g["ok"]:
+                save_params(p["params"], goals=g["params"])
+                text += f"\n\n⚙️ Modèle de buts — réglages retenus : {g['params']}"
     else:
         params = dict(cfg.get("model") or {})
         params.update(load_params(p["params"])[0])
         t_from = _parse_day(args.date_from) if args.date_from else None
         t_to = _parse_day(args.date_to) + timedelta(days=1, seconds=-1) if args.date_to else None
         res = walk_forward(matches, params, test_days=None if t_from else args.days,
-                           test_from=t_from, test_to=t_to, keep_rows=True)
+                           test_from=t_from, test_to=t_to, keep_rows=True,
+                           goal_kwargs=load_goal_params(cfg, p["params"]))
         title = f" du {args.date_from} au {args.date_to}" if t_from else ""
         text = format_report(res).replace("<b>Backtest</b>", f"<b>Backtest{title}</b>", 1)
         if res.get("ok"):
@@ -340,6 +364,7 @@ def main(argv=None) -> int:
     b.add_argument("--tune", action="store_true", help="tester plusieurs réglages et garder le meilleur")
     b.add_argument("--days", type=int, default=120, help="période testée (jours)")
     b.add_argument("--until", help="auto-réglage avec les matchs d'avant cette date seulement (AAAA-MM-JJ)")
+    b.add_argument("--what", choices=["all", "penalty", "goals"], default="all", help="modèle(s) à régler")
     b.add_argument("--from", dest="date_from", help="début de la période testée (AAAA-MM-JJ)")
     b.add_argument("--to", dest="date_to", help="fin de la période testée (AAAA-MM-JJ)")
     b.add_argument("--top", type=int, default=25, help="nombre de meilleurs matchs listés")

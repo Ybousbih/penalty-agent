@@ -17,7 +17,7 @@ def _dt(s: str) -> datetime:
 
 def walk_forward(matches, model_kwargs=None, warmup_days: int = 35, step_days: int = 7,
                  test_days: int | None = None, test_from: datetime | None = None,
-                 test_to: datetime | None = None, keep_rows: bool = False,
+                 test_to: datetime | None = None, keep_rows: bool = False, goal_kwargs=None,
                  thresholds=(0.30, 0.33, 0.35, 0.38, 0.40, 0.45)) -> dict:
     model_kwargs = model_kwargs or {}
     ms = sorted(matches, key=lambda m: m.kickoff)
@@ -43,7 +43,7 @@ def walk_forward(matches, model_kwargs=None, warmup_days: int = 35, step_days: i
         test = [m for m in ms[i0:] if _dt(m.kickoff) < min(nxt, end + timedelta(seconds=1))]
         if train and test:
             model = PenaltyModel(**model_kwargs).fit(train)
-            gm = GoalModel().fit(train)
+            gm = GoalModel(**(goal_kwargs or {})).fit(train)
             for m in test:
                 if m.league_id not in model.base:
                     continue
@@ -160,6 +160,49 @@ def tune(matches, grid=None, test_days: int = 120, step_days: int = 7, until: da
             best = (params, res)
     params, res = best
     return {"ok": True, "params": params, "result": res}
+
+
+GOAL_GRID = {"team_prior": [12.0, 30.0, 60.0, 120.0], "shrink": [0.5, 0.75, 1.0]}
+
+
+def tune_goals(matches, test_days: int = 120, step_days: int = 14, until: datetime | None = None) -> dict:
+    """Auto-réglage du modèle de buts (log-loss « l'équipe marque » + « les 2 marquent »)."""
+    import itertools
+    from .goals import GoalModel
+    if until:
+        matches = [m for m in matches if _dt(m.kickoff) < until]
+    ms = sorted((m for m in matches if m.home_goals is not None), key=lambda m: m.kickoff)
+    if len(ms) < 500:
+        return {"ok": False, "reason": "pas assez de scores"}
+    end = _dt(ms[-1].kickoff)
+    start = end - timedelta(days=test_days)
+    eps = 1e-6
+
+    def ll(p, y):
+        return -(y * math.log(max(p, eps)) + (1 - y) * math.log(max(1 - p, eps)))
+
+    best = None
+    for tp, sh in itertools.product(GOAL_GRID["team_prior"], GOAL_GRID["shrink"]):
+        loss = n = 0
+        d, i0 = start, 0
+        while d <= end:
+            nxt = d + timedelta(days=step_days)
+            while i0 < len(ms) and _dt(ms[i0].kickoff) < d:
+                i0 += 1
+            test = [m for m in ms[i0:] if _dt(m.kickoff) < nxt]
+            if test:
+                gm = GoalModel(team_prior=tp, shrink=sh).fit(ms[:i0])
+                for m in test:
+                    g = gm.predict(m.league_id, m.home_id, m.away_id)
+                    if g is None:
+                        continue
+                    loss += ll(g.prob_btts, int(m.home_goals > 0 and m.away_goals > 0))
+                    loss += ll(g.prob_home_scores, int(m.home_goals > 0)) + ll(g.prob_away_scores, int(m.away_goals > 0))
+                    n += 1
+            d = nxt
+        if n and (best is None or loss / n < best[1]):
+            best = ({"team_prior": tp, "shrink": sh}, loss / n)
+    return {"ok": True, "params": best[0], "loss": best[1]}
 
 
 def format_extra(res: dict) -> str:
