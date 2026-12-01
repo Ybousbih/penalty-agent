@@ -1,26 +1,34 @@
+🔬 <b>Avant / après (surface + joueurs)</b>
+Réglages : surface γ=0.5, joueurs κ=0.0, lissage équipes=60.0
+• Gain vs moyenne de la ligue (Brier) : 0.1 % → <b>0.2 %</b>
+• 10 % les plus probables : penalty réel : 34.3 % → <b>33.3 %</b>
+• Matchs ≥33 % : 49 matchs à 45 % → <b>54 matchs à 43 %</b>
+• Matchs ≥35 % : 31 matchs à 52 % → <b>28 matchs à 50 %</b>
+• Équipe qui marque sur penalty, gain vs moyenne : 0.2 % → <b>0.7 %</b>
+
 📈 <b>Backtest du 2026-11-01 au 2026-11-30</b> (1083 matchs prédits à l'aveugle)
 Penalty dans 25 % des matchs.
-Gain de précision vs « moyenne de la ligue » : +0.1 % (Brier)
-10 % des matchs jugés les plus probables : penalty dans 36 % (prévu 33 %, 108 matchs)
+Gain de précision vs « moyenne de la ligue » : +0.2 % (Brier)
+10 % des matchs jugés les plus probables : penalty dans 33 % (prévu 33 %, 108 matchs)
 
 <b>Calibration</b> (prévu → réel)
-• 0-20 % : 18 % → 19 % (170 matchs)
-• 20-30 % : 25 % → 25 % (818 matchs)
-• 30-40 % : 33 % → 35 % (95 matchs)
+• 0-20 % : 18 % → 18 % (187 matchs)
+• 20-30 % : 25 % → 25 % (784 matchs)
+• 30-40 % : 33 % → 34 % (112 matchs)
 
 <b>Si tu avais joué tous les matchs au-dessus du seuil</b>
-• ≥30 % : 95 matchs, penalty dans 35 % → rentable si cote moyenne > 2.88
-• ≥33 % : 50 matchs, penalty dans 44 % → rentable si cote moyenne > 2.27
-• ≥35 % : 31 matchs, penalty dans 52 % → rentable si cote moyenne > 1.94
-• ≥38 % : 3 matchs, penalty dans 100 % → rentable si cote moyenne > 1.00 (échantillon trop petit)
+• ≥30 % : 112 matchs, penalty dans 34 % → rentable si cote moyenne > 2.95
+• ≥33 % : 54 matchs, penalty dans 43 % → rentable si cote moyenne > 2.35
+• ≥35 % : 28 matchs, penalty dans 50 % → rentable si cote moyenne > 2.00 (échantillon trop petit)
+• ≥38 % : 6 matchs, penalty dans 67 % → rentable si cote moyenne > 1.50 (échantillon trop petit)
 
 <b>⚽ Équipe qui marque sur penalty</b> (2166 prédictions)
-Réalisé dans 11 % des cas · gain vs moyenne : +0.2 %
-10 % les plus probables : réalisé 17 % (prévu 15 %)
-• prévu 0-20 % : 10 % → 10 % (2165)
-• prévu 20-30 % : 20 % → 100 % (1)
-• ≥15 % : 110 paris, réussite 22 % → rentable si cote moy. > 4.58
-• ≥20 % : 1 paris, réussite 100 % → rentable si cote moy. > 1.00 (petit échantillon)
+Réalisé dans 11 % des cas · gain vs moyenne : +0.7 %
+10 % les plus probables : réalisé 19 % (prévu 17 %)
+• prévu 0-20 % : 10 % → 10 % (2157)
+• prévu 20-30 % : 21 % → 33 % (9)
+• ≥15 % : 185 paris, réussite 19 % → rentable si cote moy. > 5.29
+• ≥20 % : 9 paris, réussite 33 % → rentable si cote moy. > 3.00 (petit échantillon)
 
 <b>🎯 L'équipe marque (au moins 1 but)</b> (2166 prédictions)
 Réalisé dans 74 % des cas · gain vs moyenne : +2.3 %
@@ -48,11 +56,11 @@ Réalisé dans 54 % des cas · gain vs moyenne : +0.1 %
 • Spanish LALIGA 2 : 26 % → 31 % (48)
 • Italian Serie B : 21 % → 18 % (45)
 • Japanese J.League : 18 % → 5 % (41)
-• Brazilian Serie A : 23 % → 22 % (41)
+• Brazilian Serie A : 24 % → 22 % (41)
 • MLS : 26 % → 30 % (40)
-• Dutch Keuken Kampioen Divisie : 24 % → 15 % (39)
-• Italian Serie A : 23 % → 19 % (37)
-• English League One : 18 % → 24 % (37)
+• Dutch Keuken Kampioen Divisie : 23 % → 15 % (39)
+• Italian Serie A : 24 % → 19 % (37)
+• English League One : 17 % → 24 % (37)
 • English League Two : 23 % → 22 % (37)
 • Argentine Liga Profesional de Fútbol : 22 % → 28 % (36)
 • UEFA Champions League : 28 % → 22 % (36)
@@ -73,75 +81,75 @@ Réalisé dans 54 % des cas · gain vs moyenne : +0.1 %
 • Danish Superliga : 24 % → 4 % (23)
 • Portuguese Primeira Liga : 30 % → 22 % (23)
 • Scottish Premiership : 27 % → 48 % (21)
-• Austrian Bundesliga : 27 % → 19 % (21)
-• French Ligue 2 : 25 % → 30 % (20)
-• Australian A-League Men : 20 % → 13 % (15)
+• Austrian Bundesliga : 28 % → 19 % (21)
+• French Ligue 2 : 24 % → 30 % (20)
+• Australian A-League Men : 19 % → 13 % (15)
 • Saudi Pro League : 34 % → 30 % (10)
-• Chinese Super League : 30 % → 62 % (8)
+• Chinese Super League : 31 % → 62 % (8)
 
 <b>Les 30 matchs les plus probables</b> : penalty dans 15/30
-✅ 39 % · 21/11 FC Juárez – Atlas (Mexican Liga BBVA MX) · 1-0 pen.
-✅ 38 % · 26/11 Toluca – Atlas (Mexican Liga BBVA MX) · 1-0 pen.
-✅ 38 % · 29/11 Atlas – Toluca (Mexican Liga BBVA MX) · 1-1 pen.
-✅ 38 % · 21/11 Tijuana – Atlante (Mexican Liga BBVA MX) · 1-0 pen.
-✅ 37 % · 08/11 Pumas UNAM – América (Mexican Liga BBVA MX) · 1-1 pen.
-❌ 37 % · 15/11 Querétaro – Monterrey (Mexican Liga BBVA MX) · 0-0 pen.
-❌ 37 % · 22/11 Santos – León (Mexican Liga BBVA MX) · 0-0 pen.
-✅ 37 % · 08/11 Atlas – Pachuca (Mexican Liga BBVA MX) · 0-1 pen.
-❌ 37 % · 09/11 León – Guadalajara (Mexican Liga BBVA MX) · 0-0 pen.
-❌ 37 % · 22/11 Pumas UNAM – Monterrey (Mexican Liga BBVA MX) · 0-0 pen.
-❌ 37 % · 22/11 Tigres UANL – América (Mexican Liga BBVA MX) · 0-0 pen.
-❌ 37 % · 27/11 León – Cruz Azul (Mexican Liga BBVA MX) · 0-0 pen.
-✅ 37 % · 23/11 Querétaro – Necaxa (Mexican Liga BBVA MX) · 0-1 pen.
-❌ 37 % · 26/11 Monterrey – América (Mexican Liga BBVA MX) · 0-0 pen.
+✅ 39 % · 26/11 Toluca – Atlas (Mexican Liga BBVA MX) · 1-0 pen.
+✅ 39 % · 29/11 Atlas – Toluca (Mexican Liga BBVA MX) · 1-1 pen.
+✅ 39 % · 23/11 Querétaro – Necaxa (Mexican Liga BBVA MX) · 0-1 pen.
+❌ 38 % · 22/11 Santos – León (Mexican Liga BBVA MX) · 0-0 pen.
+❌ 38 % · 02/11 Santos – Necaxa (Mexican Liga BBVA MX) · 0-0 pen.
+✅ 38 % · 21/11 FC Juárez – Atlas (Mexican Liga BBVA MX) · 1-0 pen.
+❌ 38 % · 15/11 Querétaro – Monterrey (Mexican Liga BBVA MX) · 0-0 pen.
+❌ 37 % · 07/11 Necaxa – Tijuana (Mexican Liga BBVA MX) · 0-0 pen.
+❌ 37 % · 07/11 Atlante – Santos (Mexican Liga BBVA MX) · 0-0 pen.
 ❌ 37 % · 30/11 Cruz Azul – León (Mexican Liga BBVA MX) · 0-0 pen.
-❌ 36 % · 07/11 Necaxa – Tijuana (Mexican Liga BBVA MX) · 0-0 pen.
-✅ 36 % · 01/11 Monterrey – Tijuana (Mexican Liga BBVA MX) · 1-0 pen.
-❌ 36 % · 09/11 Querétaro – Puebla (Mexican Liga BBVA MX) · 0-0 pen.
-❌ 36 % · 07/11 Atlante – Santos (Mexican Liga BBVA MX) · 0-0 pen.
-❌ 36 % · 23/11 Guadalajara – Cruz Azul (Mexican Liga BBVA MX) · 0-0 pen.
-❌ 36 % · 27/11 Pachuca – Guadalajara (Mexican Liga BBVA MX) · 0-0 pen.
-✅ 36 % · 29/11 América – Monterrey (Mexican Liga BBVA MX) · 0-2 pen.
-✅ 36 % · 01/11 Guadalajara – Atlante (Mexican Liga BBVA MX) · 0-1 pen.
-✅ 36 % · 02/11 Cruz Azul – León (Mexican Liga BBVA MX) · 1-1 pen.
-✅ 36 % · 28/11 Al Ahli – Al Taawoun (Saudi Pro League) · 1-0 pen.
+✅ 37 % · 21/11 Tijuana – Atlante (Mexican Liga BBVA MX) · 1-0 pen.
+❌ 37 % · 27/11 León – Cruz Azul (Mexican Liga BBVA MX) · 0-0 pen.
+❌ 37 % · 22/11 Tigres UANL – América (Mexican Liga BBVA MX) · 0-0 pen.
+✅ 37 % · 08/11 Pumas UNAM – América (Mexican Liga BBVA MX) · 1-1 pen.
+❌ 37 % · 22/11 Pumas UNAM – Monterrey (Mexican Liga BBVA MX) · 0-0 pen.
 ✅ 36 % · 08/11 Tigres UANL – Cruz Azul (Mexican Liga BBVA MX) · 0-1 pen.
-❌ 36 % · 02/11 Santos – Necaxa (Mexican Liga BBVA MX) · 0-0 pen.
-✅ 36 % · 30/11 Guadalajara – Pachuca (Mexican Liga BBVA MX) · 0-2 pen.
-❌ 35 % · 08/11 Toluca – Monterrey (Mexican Liga BBVA MX) · 0-0 pen.
+✅ 36 % · 01/11 Monterrey – Tijuana (Mexican Liga BBVA MX) · 1-0 pen.
+✅ 36 % · 08/11 Atlas – Pachuca (Mexican Liga BBVA MX) · 0-1 pen.
+❌ 36 % · 08/11 Toluca – Monterrey (Mexican Liga BBVA MX) · 0-0 pen.
+❌ 36 % · 09/11 León – Guadalajara (Mexican Liga BBVA MX) · 0-0 pen.
+✅ 36 % · 22/11 Marseille – Le Mans (French Ligue 1) · 0-1 pen.
+✅ 36 % · 02/11 Cruz Azul – León (Mexican Liga BBVA MX) · 1-1 pen.
+❌ 36 % · 09/11 Querétaro – Puebla (Mexican Liga BBVA MX) · 0-0 pen.
+✅ 36 % · 28/11 Al Ahli – Al Taawoun (Saudi Pro League) · 1-0 pen.
 ✅ 35 % · 21/11 Pachuca – Toluca (Mexican Liga BBVA MX) · 1-0 pen.
+❌ 35 % · 08/11 Le Mans – AS Monaco (French Ligue 1) · 0-0 pen.
+❌ 35 % · 08/11 C.D. Nacional – Académico de Viseu (Portuguese Primeira Liga) · 0-0 pen.
+✅ 35 % · 07/11 Atlético de San Luis – FC Juárez (Mexican Liga BBVA MX) · 0-1 pen.
+❌ 35 % · 26/11 Monterrey – América (Mexican Liga BBVA MX) · 0-0 pen.
+✅ 35 % · 08/11 Yunnan Yukun – Wuhan Three Towns (Chinese Super League) · 1-1 pen.
 
 <b>⚽ Les 30 équipes jugées les plus susceptibles de marquer sur penalty</b> : réussi 9/30
-✅ 20 % · 21/11 <b>FC Juárez</b> (FC Juárez – Atlas)
+❌ 23 % · 07/11 <b>Sporting CP</b> (Sporting CP – Moreirense)
+❌ 23 % · 05/11 <b>Benfica</b> (Benfica – Lech Poznan)
+✅ 22 % · 26/11 <b>Toluca</b> (Toluca – Atlas)
+✅ 21 % · 29/11 <b>Toluca</b> (Atlas – Toluca)
+❌ 20 % · 30/11 <b>Cruz Azul</b> (Cruz Azul – León)
+❌ 20 % · 03/11 <b>Barcelona</b> (Barcelona – Aston Villa)
+❌ 20 % · 28/11 <b>Paris Saint-Germain</b> (Paris Saint-Germain – Lorient)
+✅ 20 % · 02/11 <b>Benfica</b> (Benfica – Alverca)
+❌ 20 % · 15/11 <b>Monterrey</b> (Querétaro – Monterrey)
+✅ 20 % · 08/11 <b>América</b> (Pumas UNAM – América)
 ✅ 20 % · 28/11 <b>Al Ahli</b> (Al Ahli – Al Taawoun)
-✅ 19 % · 26/11 <b>Toluca</b> (Toluca – Atlas)
-✅ 18 % · 20/11 <b>Al Ahli</b> (Al Ahli – Al Nassr)
-✅ 18 % · 21/11 <b>Tijuana</b> (Tijuana – Atlante)
-❌ 18 % · 08/11 <b>Atlas</b> (Atlas – Pachuca)
-❌ 18 % · 07/11 <b>SV Josko Ried</b> (SV Josko Ried – LASK Linz)
-❌ 18 % · 09/11 <b>León</b> (León – Guadalajara)
-✅ 18 % · 29/11 <b>Toluca</b> (Atlas – Toluca)
-❌ 18 % · 27/11 <b>Al Qadsiah</b> (Al Qadsiah – Al Fayha)
-❌ 18 % · 27/11 <b>Al Ittihad</b> (Al Ittihad – Neom SC)
-✅ 18 % · 29/11 <b>Atlas</b> (Atlas – Toluca)
-❌ 17 % · 30/11 <b>Cruz Azul</b> (Cruz Azul – León)
-❌ 17 % · 08/11 <b>Le Mans</b> (Le Mans – AS Monaco)
-❌ 17 % · 07/11 <b>Atlético de San Luis</b> (Atlético de San Luis – FC Juárez)
-❌ 17 % · 02/11 <b>Gil Vicente</b> (Gil Vicente – Vitória de Guimaraes)
-❌ 17 % · 07/11 <b>Osasuna</b> (Osasuna – Athletic Club)
-❌ 17 % · 09/11 <b>Querétaro</b> (Querétaro – Puebla)
-❌ 17 % · 28/11 <b>Al Ettifaq</b> (Al Ettifaq – Al Hilal)
-❌ 17 % · 27/11 <b>León</b> (León – Cruz Azul)
-✅ 17 % · 08/11 <b>Pumas UNAM</b> (Pumas UNAM – América)
-❌ 17 % · 21/11 <b>Lens</b> (Lens – Toulouse)
-❌ 17 % · 21/11 <b>Atlas</b> (FC Juárez – Atlas)
-❌ 17 % · 27/11 <b>Pachuca</b> (Pachuca – Guadalajara)
-❌ 17 % · 23/11 <b>Querétaro</b> (Querétaro – Necaxa)
-✅ 17 % · 02/11 <b>Cruz Azul</b> (Cruz Azul – León)
-❌ 17 % · 22/11 <b>Pumas UNAM</b> (Pumas UNAM – Monterrey)
-❌ 17 % · 26/11 <b>Al Fateh</b> (Al Fateh – Al Riyadh)
-❌ 17 % · 22/11 <b>Marseille</b> (Marseille – Le Mans)
-❌ 17 % · 08/11 <b>Stade Rennais</b> (Stade Rennais – Lille)
+❌ 20 % · 24/11 <b>Real Madrid</b> (Real Madrid – PSV Eindhoven)
+✅ 20 % · 21/11 <b>FC Juárez</b> (FC Juárez – Atlas)
+✅ 20 % · 02/11 <b>Cruz Azul</b> (Cruz Azul – León)
+❌ 20 % · 22/11 <b>Barcelona</b> (Barcelona – Villarreal)
+❌ 20 % · 22/11 <b>Panathinaikos</b> (Panathinaikos – OFI Crete)
+❌ 19 % · 21/11 <b>Bahia</b> (Bahia – Coritiba)
+❌ 19 % · 07/11 <b>SV Josko Ried</b> (SV Josko Ried – LASK Linz)
+❌ 19 % · 22/11 <b>Marseille</b> (Marseille – Le Mans)
+✅ 19 % · 01/11 <b>Monterrey</b> (Monterrey – Tijuana)
+✅ 19 % · 30/11 <b>Benfica</b> (Benfica – FC Famalicao)
+❌ 19 % · 20/11 <b>Bayern Munich</b> (Bayern Munich – FC Cologne)
+❌ 19 % · 08/11 <b>Beijing Guoan</b> (Beijing Guoan – Chongqing Tonglianglong)
+❌ 19 % · 22/11 <b>América</b> (Tigres UANL – América)
+❌ 19 % · 22/11 <b>Monterrey</b> (Pumas UNAM – Monterrey)
+❌ 19 % · 27/11 <b>Cruz Azul</b> (León – Cruz Azul)
+❌ 19 % · 21/11 <b>Lens</b> (Lens – Toulouse)
+❌ 19 % · 08/11 <b>C.D. Nacional</b> (C.D. Nacional – Académico de Viseu)
+❌ 19 % · 28/11 <b>Real Madrid</b> (Real Madrid – Alavés)
+❌ 19 % · 23/11 <b>Querétaro</b> (Querétaro – Necaxa)
 
 <b>🥅 Les 30 matchs jugés les plus probables pour « les deux équipes marquent »</b> : réussi 16/30
 ✅ 71 % · 20/11 Orlando City SC – FC Cincinnati · 1-3
