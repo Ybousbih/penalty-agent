@@ -173,7 +173,8 @@ def cmd_backtest(args) -> int:
     conn = connect(p["db"])
     matches = load_matches(conn, league_keys(cfg))
     if args.tune:
-        res = tune(matches, test_days=args.days)
+        until = _parse_day(args.until) if args.until else None
+        res = tune(matches, test_days=args.days, until=until)
         if not res["ok"]:
             text = f"Backtest impossible : {res['reason']}"
         else:
@@ -182,6 +183,8 @@ def cmd_backtest(args) -> int:
                 json.dump({"params": res["params"], "skill": res["result"]["skill"],
                            "n": res["result"]["n"]}, fh, indent=2)
             text = format_report(res["result"]) + f"\n\n⚙️ Réglages retenus : {res['params']}"
+            if until:
+                text = text.replace("<b>Backtest</b>", f"<b>Auto-réglage (matchs avant le {args.until})</b>", 1)
     else:
         params, _ = load_params(p["params"])
         t_from = _parse_day(args.date_from) if args.date_from else None
@@ -302,7 +305,8 @@ def main(argv=None) -> int:
     sub.add_parser("sync", help="collecte seulement")
     b = sub.add_parser("backtest")
     b.add_argument("--tune", action="store_true", help="tester plusieurs réglages et garder le meilleur")
-    b.add_argument("--days", type=int, default=182, help="période testée (jours)")
+    b.add_argument("--days", type=int, default=120, help="période testée (jours)")
+    b.add_argument("--until", help="auto-réglage avec les matchs d'avant cette date seulement (AAAA-MM-JJ)")
     b.add_argument("--from", dest="date_from", help="début de la période testée (AAAA-MM-JJ)")
     b.add_argument("--to", dest="date_to", help="fin de la période testée (AAAA-MM-JJ)")
     b.add_argument("--top", type=int, default=25, help="nombre de meilleurs matchs listés")

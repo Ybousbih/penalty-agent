@@ -79,6 +79,7 @@ class PenaltyModel:
         iterations: int = 5,
         min_factor: float = 0.35,
         max_factor: float = 3.0,
+        shrink: float = 1.0,            # <1 : rapproche les probas de la moyenne (anti-excès de confiance)
     ):
         self.prev_w = prev_season_weight
         self.team_prior = team_prior
@@ -87,6 +88,7 @@ class PenaltyModel:
         self.share_prior = home_share_prior
         self.iterations = iterations
         self.min_f, self.max_f = min_factor, max_factor
+        self.shrink = shrink
         self.fitted = False
 
     # ------------------------------------------------------------------ fit
@@ -202,6 +204,9 @@ class PenaltyModel:
         dh, da = self.dfn.get(home_id, 1.0), self.dfn.get(away_id, 1.0)
         mu_h = b * s * ah * da * r
         mu_a = b * (1 - s) * aa * dh * r
+        if self.shrink != 1.0 and b > 0:
+            adj = ((mu_h + mu_a) / b) ** (self.shrink - 1.0)
+            mu_h, mu_a = mu_h * adj, mu_a * adj
         lam = mu_h + mu_a
         rs = self.ref_stats.get(rk) if rk else None
         return Prediction(

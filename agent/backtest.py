@@ -99,17 +99,21 @@ def summarize(rows, thresholds) -> dict:
 
 
 DEFAULT_GRID = {
-    "team_prior": [2.0, 4.0, 8.0],
-    "referee_prior": [2.0, 4.0, 8.0],
-    "prev_season_weight": [0.4, 0.7],
+    "team_prior": [4.0, 10.0, 25.0],
+    "referee_prior": [4.0, 10.0, 25.0],
+    "prev_season_weight": [0.5, 1.0],
+    "shrink": [0.6, 1.0],
 }
 
 
-def tune(matches, grid=None, test_days: int = 182, step_days: int = 7) -> dict:
-    """Teste plusieurs réglages sur les 6 derniers mois et garde le meilleur
-    (log-loss la plus basse)."""
+def tune(matches, grid=None, test_days: int = 120, step_days: int = 7, until: datetime | None = None) -> dict:
+    """Teste plusieurs réglages sur les derniers mois et garde le meilleur
+    (log-loss la plus basse). `until` : n'utilise que les matchs d'avant
+    cette date (pour tester ensuite une période sans tricher)."""
     import itertools
     grid = grid or DEFAULT_GRID
+    if until:
+        matches = [m for m in matches if _dt(m.kickoff) < until]
     keys = list(grid)
     best = None
     for values in itertools.product(*(grid[k] for k in keys)):

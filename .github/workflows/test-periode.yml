@@ -53,6 +53,9 @@ jobs:
           path: data
           key: penalty-db-${{ github.run_id }}
 
+      - name: Auto-réglage sur les matchs d'avant la période (sans tricher)
+        run: python -m agent backtest --tune --until "${{ inputs.date_from }}" --days 120 --no-telegram
+
       - name: Backtest sur la période
         run: |
           mkdir -p reports
