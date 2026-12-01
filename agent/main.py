@@ -18,7 +18,8 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from .api import ApiFootball
-from .backtest import format_report, tune, walk_forward
+from .backtest import format_extra, format_report, tune, walk_forward
+from .goals import GoalModel
 from datetime import datetime, timedelta, timezone
 
 from .collect import run_sync
@@ -151,7 +152,8 @@ def cmd_run(args) -> int:
         kwargs = dict(cfg.get("model") or {})
         kwargs.update(params)  # réglages issus du dernier auto-réglage, s'il existe
         model = PenaltyModel(**kwargs).fit(matches)
-        preds = predict_rows(model, rows)
+        goal_model = GoalModel().fit(matches)
+        preds = predict_rows(model, rows, goal_model)
         save_picks(conn, preds, cfg["min_probability"])
         text = format_telegram(preds, cfg, summary, picks_record(conn), len(matches), tz, note)
         csv_path, md_path = write_files(preds, p["reports"], tz, cfg["min_probability"])
@@ -195,8 +197,11 @@ def cmd_backtest(args) -> int:
         title = f" du {args.date_from} au {args.date_to}" if t_from else ""
         text = format_report(res).replace("<b>Backtest</b>", f"<b>Backtest{title}</b>", 1)
         if res.get("ok"):
+            if res.get("extra"):
+                text += "\n\n" + format_extra(res)
             text += "\n\n" + per_league_report(conn, res["rows"])
             text += "\n\n" + top_picks_report(conn, res["rows"], cfg, args.top)
+            text += "\n\n" + top_extra_report(conn, res.get("extra_rows") or {}, cfg, args.top)
             if args.csv:
                 write_backtest_csv(conn, res["rows"], args.csv, cfg)
     print(text)
@@ -240,6 +245,33 @@ def top_picks_report(conn, rows, cfg, top: int) -> str:
                      f"{html.escape(r['away_name'], quote=False)} ({html.escape(str(r['league']), quote=False)})"
                      f" · {m.home_pens}-{m.away_pens} pen.")
     return "\n".join(lines)
+
+
+def top_extra_report(conn, extra, cfg, top: int) -> str:
+    tz = ZoneInfo(cfg["timezone"])
+    out = []
+    tp = sorted(extra.get("team_pen_goal") or [], key=lambda r: r[0], reverse=True)[:top]
+    if tp:
+        lines = [f"<b>⚽ Les {len(tp)} équipes jugées les plus susceptibles de marquer sur penalty</b> : "
+                 f"réussi {sum(r[2] for r in tp)}/{len(tp)}"]
+        for p, _, y, (m, side) in tp:
+            r = _names(conn, m.fixture_id)
+            ko = datetime.fromisoformat(r["kickoff"]).astimezone(tz)
+            team = r["home_name"] if side == "home" else r["away_name"]
+            lines.append(f"{'✅' if y else '❌'} {p*100:.0f} % · {ko:%d/%m} <b>{html.escape(team, quote=False)}</b>"
+                         f" ({html.escape(r['home_name'], quote=False)} – {html.escape(r['away_name'], quote=False)})")
+        out.append("\n".join(lines))
+    bt = sorted(extra.get("btts") or [], key=lambda r: r[0], reverse=True)[:top]
+    if bt:
+        lines = [f"<b>🥅 Les {len(bt)} matchs jugés les plus probables pour « les deux équipes marquent »</b> : "
+                 f"réussi {sum(r[2] for r in bt)}/{len(bt)}"]
+        for p, _, y, m in bt:
+            r = _names(conn, m.fixture_id)
+            ko = datetime.fromisoformat(r["kickoff"]).astimezone(tz)
+            lines.append(f"{'✅' if y else '❌'} {p*100:.0f} % · {ko:%d/%m} {html.escape(r['home_name'], quote=False)} – "
+                         f"{html.escape(r['away_name'], quote=False)} · {m.home_goals}-{m.away_goals}")
+        out.append("\n".join(lines))
+    return "\n\n".join(out)
 
 
 def write_backtest_csv(conn, rows, path, cfg):

@@ -23,10 +23,10 @@ def test_penalty_parsing_edge_cases():
     ], "header": {"competitions": [{"competitors": [{"score": "1"}, {"score": "1"}], "details": [
         {"type": {"text": "Goal"}, "penaltyKick": True, "scoringPlay": True, "period": {"number": 2},
          "clock": {"displayValue": "90'+3'"}, "team": {"id": "1"}}]}]}}
-    assert penalties_from_summary(summ, 1, 2) == (1, 1, True)
+    assert penalties_from_summary(summ, 1, 2) == (1, 1, 1, 0, True)  # dom marqué, ext arrêté
     # des buts au score mais aucun détail -> pas de données
     assert penalties_from_summary({"keyEvents": [{"type": {"text": "Kickoff"}}],
-                                   "header": {"competitions": [{"competitors": [{"score": "2"}]}]}}, 1, 2)[2] is False
+                                   "header": {"competitions": [{"competitors": [{"score": "2"}]}]}}, 1, 2)[4] is False
     assert referee_from_summary({"gameInfo": {"officials": [
         {"fullName": "X", "position": {"name": "Assistant Referee"}},
         {"fullName": "Clément Turpin", "position": {"name": "Referee"}}]}}) == "Clément Turpin"
@@ -38,13 +38,15 @@ def test_espn_sync_end_to_end(tmp_path):
     conn = connect(str(tmp_path / "e.db"))
     s = run_sync_espn(Espn(session=fake, sleep=lambda x: None, workers=4), conn, CFG)
     assert any("zzz.9" in w for w in s["warnings"])
-    truth = {m.fixture_id: (m.home_pens, m.away_pens, m.referee.split(",")[0]) for m in matches}
-    rows = conn.execute("SELECT id, home_pens, away_pens, referee, events_state, league_id FROM fixtures "
-                        "WHERE status='FT'").fetchall()
+    truth = {m.fixture_id: (m.home_pens, m.away_pens, m.home_pen_goals, m.away_pen_goals,
+                            m.home_goals, m.away_goals, m.referee.split(",")[0]) for m in matches}
+    rows = conn.execute("SELECT * FROM fixtures WHERE status='FT'").fetchall()
     assert len(rows) == len(matches)
     for r in rows:
         assert r["events_state"] == 1
-        assert (r["home_pens"], r["away_pens"], r["referee"]) == truth[r["id"]], r["id"]
+        got = (r["home_pens"], r["away_pens"], r["home_pen_goals"], r["away_pen_goals"],
+               r["home_goals"], r["away_goals"], r["referee"])
+        assert got == truth[r["id"]], (r["id"], got, truth[r["id"]])
     upcoming = conn.execute("SELECT COUNT(*) n FROM fixtures WHERE status='NS'").fetchone()
     assert upcoming["n"] > 0
     # 2e passage : les mois terminés et les matchs déjà analysés ne sont pas retéléchargés

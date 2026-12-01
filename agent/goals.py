@@ -1,0 +1,105 @@
+"""Modèle de buts : « l'équipe marque-t-elle ? » et « les deux équipes marquent ».
+
+Buts de chaque équipe ~ Poisson :
+  λ_dom = buts_ligue × part_dom × attaque(dom) × défense(ext)
+  λ_ext = buts_ligue × (1-part_dom) × attaque(ext) × défense(dom)
+  P(équipe marque) = 1 - exp(-λ)      P(les deux marquent) = P(dom) × P(ext)
+
+Même principe que le modèle penalty : saison en cours + saison dernière,
+lissage vers la moyenne pour les équipes avec peu de matchs.
+"""
+from __future__ import annotations
+
+import math
+from collections import defaultdict
+from dataclasses import dataclass
+
+
+@dataclass
+class GoalPrediction:
+    lam_home: float
+    lam_away: float
+    prob_home_scores: float
+    prob_away_scores: float
+    prob_btts: float
+    prob_btts_league: float
+    prob_over25: float
+
+
+def _poisson_cdf(k: int, lam: float) -> float:
+    return sum(math.exp(-lam) * lam ** i / math.factorial(i) for i in range(k + 1))
+
+
+class GoalModel:
+    def __init__(self, prev_season_weight: float = 0.5, team_prior: float = 12.0,
+                 league_prior_matches: float = 60.0, iterations: int = 5,
+                 min_factor: float = 0.3, max_factor: float = 3.0):
+        self.prev_w = prev_season_weight
+        self.team_prior = team_prior
+        self.league_prior = league_prior_matches
+        self.iterations = iterations
+        self.min_f, self.max_f = min_factor, max_factor
+
+    def _clamp(self, x):
+        return min(self.max_f, max(self.min_f, x))
+
+    def fit(self, matches) -> "GoalModel":
+        ms = [m for m in matches if m.home_goals is not None and m.away_goals is not None]
+        cur = {}
+        for m in ms:
+            cur[m.league_id] = max(cur.get(m.league_id, -1), m.season)
+        data = []
+        for m in ms:
+            c = cur[m.league_id]
+            w = 1.0 if m.season == c else (self.prev_w if m.season == c - 1 else 0.0)
+            if w > 0:
+                data.append((m, w))
+        tw = sum(w for _, w in data) or 1.0
+        g_rate = sum(w * (m.home_goals + m.away_goals) for m, w in data) / tw if data else 2.6
+        g_share = (sum(w * m.home_goals for m, w in data) / (g_rate * tw)) if data and g_rate else 0.55
+        lw, lg, lh = defaultdict(float), defaultdict(float), defaultdict(float)
+        for m, w in data:
+            lw[m.league_id] += w
+            lg[m.league_id] += w * (m.home_goals + m.away_goals)
+            lh[m.league_id] += w * m.home_goals
+        k = self.league_prior
+        self.base = {L: (lg[L] + k * g_rate) / (lw[L] + k) for L in lw}
+        self.share = {L: (lh[L] + 20 * g_share) / (lg[L] + 20) for L in lw}
+        self.g_rate, self.g_share = g_rate, g_share
+        att, dfn = {}, {}
+
+        def mus(m):
+            b, s = self.base[m.league_id], self.share[m.league_id]
+            return (b * s * att.get(m.home_id, 1.0) * dfn.get(m.away_id, 1.0),
+                    b * (1 - s) * att.get(m.away_id, 1.0) * dfn.get(m.home_id, 1.0))
+
+        for _ in range(self.iterations):
+            A, E = defaultdict(float), defaultdict(float)
+            for m, w in data:
+                mh, ma = mus(m)
+                A[m.home_id] += w * m.home_goals
+                E[m.home_id] += w * mh / att.get(m.home_id, 1.0)
+                A[m.away_id] += w * m.away_goals
+                E[m.away_id] += w * ma / att.get(m.away_id, 1.0)
+            att = {t: self._clamp((A[t] + self.team_prior) / (E[t] + self.team_prior)) for t in E}
+            C, E = defaultdict(float), defaultdict(float)
+            for m, w in data:
+                mh, ma = mus(m)
+                C[m.away_id] += w * m.home_goals
+                E[m.away_id] += w * mh / dfn.get(m.away_id, 1.0)
+                C[m.home_id] += w * m.away_goals
+                E[m.home_id] += w * ma / dfn.get(m.home_id, 1.0)
+            dfn = {t: self._clamp((C[t] + self.team_prior) / (E[t] + self.team_prior)) for t in E}
+        self.att, self.dfn = att, dfn
+        return self
+
+    def predict(self, league_id, home_id, away_id) -> GoalPrediction | None:
+        if league_id not in self.base:  # pas de scores connus pour cette ligue
+            return None
+        b = self.base.get(league_id, self.g_rate)
+        s = self.share.get(league_id, self.g_share)
+        lh = b * s * self.att.get(home_id, 1.0) * self.dfn.get(away_id, 1.0)
+        la = b * (1 - s) * self.att.get(away_id, 1.0) * self.dfn.get(home_id, 1.0)
+        ph, pa = 1 - math.exp(-lh), 1 - math.exp(-la)
+        bh, ba = 1 - math.exp(-b * s), 1 - math.exp(-b * (1 - s))
+        return GoalPrediction(lh, la, ph, pa, ph * pa, bh * ba, 1 - _poisson_cdf(2, lh + la))

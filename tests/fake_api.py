@@ -58,12 +58,14 @@ class FakeSession:
         f = self._fx(m.fixture_id, m.league_id, m.season, m.kickoff, "FT", m.home_id, m.away_id, m.referee)
         ev = [{"time": {"elapsed": 12, "extra": None}, "team": {"id": m.home_id},
                "type": "Card", "detail": "Yellow Card", "comments": None}]
-        for team, n in ((m.home_id, m.home_pens), (m.away_id, m.away_pens)):
-            for _ in range(n):
-                ev.append({"time": {"elapsed": self.rng.randint(1, 90), "extra": None},
+        for team, n, n_sc in ((m.home_id, m.home_pens, m.home_pen_goals), (m.away_id, m.away_pens, m.away_pen_goals)):
+            for i, minute in enumerate(self.rng.sample(range(1, 91), n)):
+                ev.append({"time": {"elapsed": minute, "extra": None},
                            "team": {"id": team}, "type": "Goal",
-                           "detail": self.rng.choice(["Penalty", "Penalty", "Missed Penalty"]),
+                           "detail": "Penalty" if i < n_sc else "Missed Penalty",
                            "comments": None})
+        f["goals"] = {"home": m.home_goals, "away": m.away_goals}
+        f["score"] = {"fulltime": {"home": m.home_goals, "away": m.away_goals}}
         # bruit qui NE doit PAS être compté
         if m.fixture_id % 7 == 0:
             ev.append({"time": {"elapsed": 120, "extra": None}, "team": {"id": m.home_id},

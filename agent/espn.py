@@ -116,9 +116,18 @@ def parse_event(ev: dict, default_season: int | None) -> dict | None:
 
     hid, hname = team(teams["home"])
     aid, aname = team(teams["away"])
+    status = map_status(stype)
+
+    def score(c):
+        try:
+            return int(c.get("score")) if status in PLAYED else None
+        except (TypeError, ValueError):
+            return None
+
     return {
+        "home_goals": score(teams["home"]), "away_goals": score(teams["away"]),
         "id": int(ev["id"]), "season": season, "kickoff": _iso_date(ev.get("date") or comp.get("date")),
-        "status": map_status(stype), "home_id": hid, "home_name": hname,
+        "status": status, "home_id": hid, "home_name": hname,
         "away_id": aid, "away_name": aname,
     }
 
@@ -148,13 +157,21 @@ def is_penalty_play(play: dict) -> bool:
     return "penalty" in text and any(w in text for w in ("scored", "missed", "saved", "goal"))
 
 
-def penalties_from_summary(summ: dict, home_id: int, away_id: int) -> tuple[int, int, bool]:
-    """(penalties domicile, penalties extérieur, données_disponibles)."""
+def _is_scored(play: dict) -> bool:
+    t = play.get("type") or {}
+    text = f"{t.get('text') or ''} {t.get('type') or ''}".lower()
+    if "missed" in text or "saved" in text:
+        return False
+    return "scored" in text or bool(play.get("scoringPlay")) or (play.get("penaltyKick") is True and "goal" in text)
+
+
+def penalties_from_summary(summ: dict, home_id: int, away_id: int):
+    """(pen. dom, pen. ext, pen. réussis dom, pen. réussis ext, données_disponibles)."""
     plays = list(summ.get("keyEvents") or [])
     header_comp = ((summ.get("header") or {}).get("competitions") or [{}])[0]
     plays += list(header_comp.get("details") or [])
     if not plays:
-        return 0, 0, False
+        return 0, 0, 0, 0, False
     # couverture incomplète : des buts au score mais aucun but dans le détail
     try:
         goals = sum(int(c.get("score") or 0) for c in header_comp.get("competitors") or [])
@@ -163,8 +180,8 @@ def penalties_from_summary(summ: dict, home_id: int, away_id: int) -> tuple[int,
     goal_plays = sum(1 for p in plays if p.get("scoringPlay")
                      or "goal" in str((p.get("type") or {}).get("text", "")).lower())
     if goals > 0 and goal_plays == 0:
-        return 0, 0, False
-    seen, h, a = set(), 0, 0
+        return 0, 0, 0, 0, False
+    found = {}  # (équipe, minute) -> réussi ?
     for p in plays:
         if not is_penalty_play(p):
             continue
@@ -178,14 +195,16 @@ def penalties_from_summary(summ: dict, home_id: int, away_id: int) -> tuple[int,
         tid = (p.get("team") or {}).get("id")
         tid = int(tid) if tid is not None and str(tid).isdigit() else None
         key = (tid, base, extra)
-        if key in seen:
-            continue
-        seen.add(key)
+        found[key] = found.get(key, False) or _is_scored(p)
+    h = a = hs = as_ = 0
+    for (tid, _, _), scored in found.items():
         if tid == home_id:
             h += 1
+            hs += scored
         elif tid == away_id:
             a += 1
-    return h, a, True
+            as_ += scored
+    return h, a, hs, as_, True
 
 
 def referee_from_summary(summ: dict) -> str | None:
@@ -206,13 +225,16 @@ def referee_from_summary(summ: dict) -> str | None:
 # --------------------------------------------------------------------------
 def upsert(conn, slug: str, f: dict):
     conn.execute(
-        """INSERT INTO fixtures(id,league_id,season,kickoff,status,home_id,home_name,away_id,away_name,updated_at)
-           VALUES(?,?,?,?,?,?,?,?,?,?)
+        """INSERT INTO fixtures(id,league_id,season,kickoff,status,home_id,home_name,away_id,away_name,
+                                home_goals,away_goals,updated_at)
+           VALUES(?,?,?,?,?,?,?,?,?,?,?,?)
            ON CONFLICT(id) DO UPDATE SET kickoff=excluded.kickoff, status=excluded.status,
              season=excluded.season, home_name=excluded.home_name, away_name=excluded.away_name,
+             home_goals=COALESCE(excluded.home_goals, fixtures.home_goals),
+             away_goals=COALESCE(excluded.away_goals, fixtures.away_goals),
              updated_at=excluded.updated_at""",
         (f["id"], slug, f["season"], f["kickoff"], f["status"], f["home_id"], f["home_name"],
-         f["away_id"], f["away_name"], iso(now_utc())),
+         f["away_id"], f["away_name"], f.get("home_goals"), f.get("away_goals"), iso(now_utc())),
     )
 
 
@@ -354,11 +376,11 @@ def sync_summaries(espn: Espn, conn, items, max_items: int | None = None) -> int
             if summ is None:
                 continue
             ref = referee_from_summary(summ)
-            h, a, ok = penalties_from_summary(summ, hid, aid)
+            h, a, hs, as_, ok = penalties_from_summary(summ, hid, aid)
             if ok:
                 conn.execute(
-                    "UPDATE fixtures SET events_state=1, home_pens=?, away_pens=?, "
-                    "referee=COALESCE(?, referee) WHERE id=?", (h, a, ref, fid))
+                    "UPDATE fixtures SET events_state=1, home_pens=?, away_pens=?, home_pen_goals=?, "
+                    "away_pen_goals=?, referee=COALESCE(?, referee) WHERE id=?", (h, a, hs, as_, ref, fid))
                 done += 1
             else:
                 conn.execute("UPDATE fixtures SET events_state=2, referee=COALESCE(?, referee) WHERE id=?",
@@ -385,11 +407,29 @@ def sync_referees(espn: Espn, conn, items) -> int:
     return n
 
 
+def migrate_new_columns(conn):
+    """Bases créées avant l'ajout des penalties réussis et du score :
+    on complète sans tout retélécharger."""
+    conn.execute("UPDATE fixtures SET home_pen_goals=0, away_pen_goals=0 WHERE events_state=1 "
+                 "AND home_pens=0 AND away_pens=0 AND home_pen_goals IS NULL")
+    n = conn.execute("UPDATE fixtures SET events_state=0 WHERE events_state=1 AND "
+                     "(home_pens+away_pens)>0 AND home_pen_goals IS NULL").rowcount
+    missing = conn.execute("SELECT DISTINCT league_id FROM fixtures WHERE status IN ('FT','AET','PEN') "
+                           "AND home_goals IS NULL").fetchall()
+    for r in missing:  # scores manquants : on relit les journées concernées
+        conn.execute("DELETE FROM month_sync WHERE league_id=? AND month NOT LIKE 'fd-%'", (r["league_id"],))
+    if n or missing:
+        log.info("Migration : %d matchs avec penalty à relire, %d ligues à rescanner pour les scores",
+                 n, len(missing))
+    conn.commit()
+
+
 def run_sync_espn(espn: Espn, conn, league_cfgs, max_summaries: int | None = None,
                   football_data_key: str | None = None) -> dict:
     today = now_utc().date()
     slugs = [c["espn"] for c in league_cfgs if c.get("espn")]
     summary = {"warnings": [], "quota_hit": False, "events_added": 0, "leagues": {}}
+    migrate_new_columns(conn)
     for c in league_cfgs:
         slug = c.get("espn")
         if not slug:

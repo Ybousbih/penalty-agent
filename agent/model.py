@@ -32,6 +32,10 @@ class Match:
     referee: str | None
     home_pens: int
     away_pens: int
+    home_pen_goals: int | None = None   # penalties réussis
+    away_pen_goals: int | None = None
+    home_goals: int | None = None       # score final
+    away_goals: int | None = None
 
 
 @dataclass
@@ -44,6 +48,11 @@ class Prediction:
     referee_known: bool
     factors: dict = field(default_factory=dict)
     low_data: bool = False
+    prob_home_pen_goal: float = 0.0   # P(l'équipe à domicile marque sur penalty)
+    prob_away_pen_goal: float = 0.0
+    prob_any_pen_goal: float = 0.0    # P(au moins un penalty marqué)
+    conv_home: float = 0.0            # taux de réussite estimé des tireurs
+    conv_away: float = 0.0
 
     @property
     def fair_odds(self) -> float:
@@ -80,6 +89,7 @@ class PenaltyModel:
         min_factor: float = 0.35,
         max_factor: float = 3.0,
         shrink: float = 1.0,            # <1 : rapproche les probas de la moyenne (anti-excès de confiance)
+        conversion_prior: float = 15.0,  # penalties fictifs pour lisser le taux de réussite d'une équipe
     ):
         self.prev_w = prev_season_weight
         self.team_prior = team_prior
@@ -89,6 +99,7 @@ class PenaltyModel:
         self.iterations = iterations
         self.min_f, self.max_f = min_factor, max_factor
         self.shrink = shrink
+        self.conv_prior = conversion_prior
         self.fitted = False
 
     # ------------------------------------------------------------------ fit
@@ -179,6 +190,19 @@ class PenaltyModel:
             self.base[L] *= (obs + tau) / (pred[L] + tau)
 
         self.att, self.dfn, self.ref = att, dfn, ref
+        # taux de réussite des penalties (par équipe, lissé vers la moyenne)
+        tot_a = tot_s = 0.0
+        sa, ss = defaultdict(float), defaultdict(float)
+        for m, wi in data:
+            for team, a, sc in ((m.home_id, m.home_pens, m.home_pen_goals), (m.away_id, m.away_pens, m.away_pen_goals)):
+                if sc is None or not a:
+                    continue
+                sa[team] += wi * a
+                ss[team] += wi * sc
+                tot_a += wi * a
+                tot_s += wi * sc
+        self.conv_global = (tot_s / tot_a) if tot_a else 0.78
+        self.conv = {t: (ss[t] + self.conv_prior * self.conv_global) / (sa[t] + self.conv_prior) for t in sa}
         # stats brutes pour les explications
         self.team_n = defaultdict(float)
         self.ref_stats = defaultdict(lambda: [0, 0])  # matchs, penalties (saisons en cours + préc.)
@@ -209,7 +233,13 @@ class PenaltyModel:
             mu_h, mu_a = mu_h * adj, mu_a * adj
         lam = mu_h + mu_a
         rs = self.ref_stats.get(rk) if rk else None
+        ch = self.conv.get(home_id, self.conv_global)
+        ca = self.conv.get(away_id, self.conv_global)
         return Prediction(
+            prob_home_pen_goal=1 - math.exp(-mu_h * ch),
+            prob_away_pen_goal=1 - math.exp(-mu_a * ca),
+            prob_any_pen_goal=1 - math.exp(-(mu_h * ch + mu_a * ca)),
+            conv_home=ch, conv_away=ca,
             prob=1 - math.exp(-lam),
             lam=lam,
             prob_home=1 - math.exp(-mu_h),

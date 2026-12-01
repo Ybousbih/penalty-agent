@@ -26,12 +26,12 @@ PEN_DETAILS = {"penalty", "missed penalty"}
 # --------------------------------------------------------------------------
 # Comptage des penalties dans la liste d'événements d'un match
 # --------------------------------------------------------------------------
-def count_penalties(events, home_id: int, away_id: int) -> tuple[int, int]:
+def count_penalties(events, home_id: int, away_id: int, with_goals: bool = False):
     """Penalties obtenus par chaque équipe dans le temps réglementaire
     (90' + arrêts de jeu). Exclut prolongations, tirs au but, et les
     penalties annulés par la VAR (ils n'apparaissent pas comme tirés)."""
     seen = set()
-    home = away = 0
+    home = away = home_s = away_s = 0
     for ev in events or []:
         if (ev.get("type") or "").strip().lower() == "var":
             continue
@@ -50,11 +50,14 @@ def count_penalties(events, home_id: int, away_id: int) -> tuple[int, int]:
         if key in seen:  # penalty à retirer = 1 seul penalty obtenu
             continue
         seen.add(key)
+        scored = detail == "penalty"
         if team_id == home_id:
             home += 1
+            home_s += scored
         elif team_id == away_id:
             away += 1
-    return home, away
+            away_s += scored
+    return (home, away, home_s, away_s) if with_goals else (home, away)
 
 
 # --------------------------------------------------------------------------
@@ -121,20 +124,28 @@ def league_seasons(conn, league_id: int) -> tuple[int | None, int | None, dict]:
 # --------------------------------------------------------------------------
 def upsert_fixture(conn, f: dict):
     fx, lg, teams = f["fixture"], f["league"], f["teams"]
+    status = ((fx.get("status") or {}).get("short") or "")
+    ft = ((f.get("score") or {}).get("fulltime") or {})
+    goals = f.get("goals") or {}
+    hg = ft.get("home") if ft.get("home") is not None else goals.get("home")
+    ag = ft.get("away") if ft.get("away") is not None else goals.get("away")
+    if status not in PLAYED:
+        hg = ag = None
     conn.execute(
         """INSERT INTO fixtures(id,league_id,season,kickoff,status,home_id,home_name,
-                                away_id,away_name,referee,updated_at)
-           VALUES(?,?,?,?,?,?,?,?,?,?,?)
+                                away_id,away_name,referee,home_goals,away_goals,updated_at)
+           VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)
            ON CONFLICT(id) DO UPDATE SET kickoff=excluded.kickoff, status=excluded.status,
              home_name=excluded.home_name, away_name=excluded.away_name,
              referee=COALESCE(excluded.referee, fixtures.referee),
+             home_goals=COALESCE(excluded.home_goals, fixtures.home_goals),
+             away_goals=COALESCE(excluded.away_goals, fixtures.away_goals),
              updated_at=excluded.updated_at""",
         (
-            fx["id"], lg["id"], lg["season"], fx.get("date"),
-            ((fx.get("status") or {}).get("short") or ""),
+            fx["id"], lg["id"], lg["season"], fx.get("date"), status,
             teams["home"]["id"], teams["home"].get("name"),
             teams["away"]["id"], teams["away"].get("name"),
-            (fx.get("referee") or None), iso(now_utc()),
+            (fx.get("referee") or None), hg, ag, iso(now_utc()),
         ),
     )
 
@@ -219,10 +230,12 @@ def sync_events(api, conn, fixture_ids: list[int], batch: int = 20) -> int:
                     (fid,),
                 )
                 continue
-            hp, ap = count_penalties(events, f["teams"]["home"]["id"], f["teams"]["away"]["id"])
+            hp, ap, hs, as_ = count_penalties(events, f["teams"]["home"]["id"], f["teams"]["away"]["id"],
+                                              with_goals=True)
             conn.execute(
-                "UPDATE fixtures SET events_state=1, home_pens=?, away_pens=? WHERE id=?",
-                (hp, ap, fid),
+                "UPDATE fixtures SET events_state=1, home_pens=?, away_pens=?, home_pen_goals=?, "
+                "away_pen_goals=? WHERE id=?",
+                (hp, ap, hs, as_, fid),
             )
             done += 1
         for fid in set(chunk) - returned:

@@ -9,10 +9,14 @@ on:
       date_to:
         description: "Fin (AAAA-MM-JJ)"
         default: "2026-11-30"
-      rapide:
-        description: "Rapide : réutilise les données et réglages déjà calculés"
+      collecte:
+        description: "Mettre à jour les données avant le test"
         type: boolean
         default: true
+      reglage:
+        description: "Refaire l'auto-réglage (plus long, ~5 min)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -48,11 +52,11 @@ jobs:
           restore-keys: penalty-db-
 
       - name: Collecte (saison en cours + saison dernière)
-        if: ${{ !inputs.rapide }}
+        if: ${{ inputs.collecte }}
         run: python -m agent sync
 
       - name: Auto-réglage sur les matchs d'avant la période (sans tricher)
-        if: ${{ !inputs.rapide }}
+        if: ${{ inputs.reglage }}
         run: python -m agent backtest --tune --until "${{ inputs.date_from }}" --days 120 --no-telegram
 
       - name: Backtest sur la période

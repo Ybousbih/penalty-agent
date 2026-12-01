@@ -29,6 +29,9 @@ def make_world(seed=1, n_leagues=3, n_teams=20, n_refs=16, sigma_team=0.4, sigma
         for t in teams:
             truth["att"][t] = math.exp(rng.gauss(0, sigma_team) - sigma_team**2 / 2)
             truth["def"][t] = math.exp(rng.gauss(0, sigma_team) - sigma_team**2 / 2)
+            truth.setdefault("gatt", {})[t] = math.exp(rng.gauss(0, 0.3))
+            truth.setdefault("gdef", {})[t] = math.exp(rng.gauss(0, 0.3))
+            truth.setdefault("conv", {})[t] = min(0.95, max(0.5, rng.gauss(0.78, 0.08)))
         for r in refs:
             truth["ref"][r] = math.exp(rng.gauss(0, sigma_ref) - sigma_ref**2 / 2)
         for season in seasons:
@@ -46,7 +49,11 @@ def make_world(seed=1, n_leagues=3, n_teams=20, n_refs=16, sigma_team=0.4, sigma
                     mu_h = base * 0.57 * truth["att"][h] * truth["def"][a] * r
                     mu_a = base * 0.43 * truth["att"][a] * truth["def"][h] * r
                     ko = start + timedelta(days=7 * wk, hours=rng.randint(0, 50))
-                    matches.append(Match(fid, L, season, ko.isoformat(), h, a, ref,
-                                         poisson(rng, mu_h), poisson(rng, mu_a)))
+                    hp, ap = poisson(rng, mu_h), poisson(rng, mu_a)
+                    hs = sum(rng.random() < truth["conv"][h] for _ in range(hp))
+                    as_ = sum(rng.random() < truth["conv"][a] for _ in range(ap))
+                    hg = hs + poisson(rng, 1.45 * truth["gatt"][h] * truth["gdef"][a])
+                    ag = as_ + poisson(rng, 1.15 * truth["gatt"][a] * truth["gdef"][h])
+                    matches.append(Match(fid, L, season, ko.isoformat(), h, a, ref, hp, ap, hs, as_, hg, ag))
                     fid += 1
     return matches, truth

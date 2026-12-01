@@ -35,7 +35,8 @@ def test_count_penalties_rules():
 
 def test_sync_counts_and_quota_resume(tmp_path):
     matches, _ = make_world(seed=2, weeks_current=12)
-    truth = {m.fixture_id: (m.home_pens, m.away_pens) for m in matches}
+    truth = {m.fixture_id: (m.home_pens, m.away_pens, m.home_pen_goals, m.away_pen_goals,
+                            m.home_goals, m.away_goals) for m in matches}
     no_ev = {matches[5].fixture_id, matches[-3].fixture_id}
     fake = FakeSession(matches, NAMES, daily_limit=25, no_events_ids=no_ev)
     conn = connect(str(tmp_path / "db.sqlite"))
@@ -53,13 +54,15 @@ def test_sync_counts_and_quota_resume(tmp_path):
             break
     assert s["events_pending"] == 0
 
-    rows = conn.execute("SELECT id,home_pens,away_pens,events_state FROM fixtures WHERE status='FT'").fetchall()
+    rows = conn.execute("SELECT * FROM fixtures WHERE status='FT'").fetchall()
     assert len(rows) == len(matches)
     for r in rows:
         if r["id"] in no_ev:
             assert r["events_state"] == 2
         else:
-            assert r["events_state"] == 1 and (r["home_pens"], r["away_pens"]) == truth[r["id"]]
+            got = (r["home_pens"], r["away_pens"], r["home_pen_goals"], r["away_pen_goals"],
+                   r["home_goals"], r["away_goals"])
+            assert r["events_state"] == 1 and got == truth[r["id"]], (got, truth[r["id"]])
 
     # saison précédente terminée -> plus jamais re-téléchargée
     before = len(fake.log)

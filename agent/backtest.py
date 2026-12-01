@@ -7,6 +7,7 @@ from __future__ import annotations
 import math
 from datetime import datetime, timedelta
 
+from .goals import GoalModel
 from .model import PenaltyModel
 
 
@@ -31,6 +32,7 @@ def walk_forward(matches, model_kwargs=None, warmup_days: int = 35, step_days: i
     if test_to:
         end = min(end, test_to)
     rows = []  # (p_model, p_base, y)
+    extra = {"team_pen_goal": [], "team_scores": [], "btts": []}
     d = start
     i0 = 0
     while d <= end:
@@ -41,19 +43,52 @@ def walk_forward(matches, model_kwargs=None, warmup_days: int = 35, step_days: i
         test = [m for m in ms[i0:] if _dt(m.kickoff) < min(nxt, end + timedelta(seconds=1))]
         if train and test:
             model = PenaltyModel(**model_kwargs).fit(train)
+            gm = GoalModel().fit(train)
             for m in test:
                 if m.league_id not in model.base:
                     continue
-                p = model.predict(m.league_id, m.home_id, m.away_id, m.referee).prob
+                pr = model.predict(m.league_id, m.home_id, m.away_id, m.referee)
                 pb = model.league_prob(m.league_id)
-                rows.append((p, pb, 1 if (m.home_pens + m.away_pens) > 0 else 0, m))
+                rows.append((pr.prob, pb, 1 if (m.home_pens + m.away_pens) > 0 else 0, m))
+                if m.home_pen_goals is not None:
+                    b, sh = model.base[m.league_id], model.share[m.league_id]
+                    for pp, base_lam, yy, side in (
+                            (pr.prob_home_pen_goal, b * sh, m.home_pen_goals, "home"),
+                            (pr.prob_away_pen_goal, b * (1 - sh), m.away_pen_goals, "away")):
+                        extra["team_pen_goal"].append((pp, 1 - math.exp(-base_lam * model.conv_global),
+                                                       1 if yy > 0 else 0, (m, side)))
+                g = gm.predict(m.league_id, m.home_id, m.away_id) if m.home_goals is not None else None
+                if g is not None:
+                    gb, gs = gm.base[m.league_id], gm.share[m.league_id]
+                    extra["btts"].append((g.prob_btts, g.prob_btts_league,
+                                          1 if (m.home_goals > 0 and m.away_goals > 0) else 0, m))
+                    extra["team_scores"].append((g.prob_home_scores, 1 - math.exp(-gb * gs),
+                                                 1 if m.home_goals > 0 else 0, (m, "home")))
+                    extra["team_scores"].append((g.prob_away_scores, 1 - math.exp(-gb * (1 - gs)),
+                                                 1 if m.away_goals > 0 else 0, (m, "away")))
         d = nxt
     if not rows:
         return {"ok": False, "reason": "Aucune prédiction produite."}
     res = summarize(rows, thresholds)
     if keep_rows:
         res["rows"] = rows
+        res["extra_rows"] = extra
+    res["extra"] = {
+        k: summarize(v, EXTRA_THRESHOLDS[k]) for k, v in extra.items() if len(v) >= 50
+    }
     return res
+
+
+EXTRA_THRESHOLDS = {
+    "team_pen_goal": (0.15, 0.20, 0.25, 0.30),
+    "team_scores": (0.70, 0.75, 0.80, 0.85),
+    "btts": (0.50, 0.55, 0.60, 0.65, 0.70),
+}
+EXTRA_TITLES = {
+    "team_pen_goal": "⚽ Équipe qui marque sur penalty",
+    "team_scores": "🎯 L'équipe marque (au moins 1 but)",
+    "btts": "🥅 Les deux équipes marquent",
+}
 
 
 def summarize(rows, thresholds) -> dict:
@@ -125,6 +160,25 @@ def tune(matches, grid=None, test_days: int = 120, step_days: int = 7, until: da
             best = (params, res)
     params, res = best
     return {"ok": True, "params": params, "result": res}
+
+
+def format_extra(res: dict) -> str:
+    out = []
+    for key, r in (res.get("extra") or {}).items():
+        if not r.get("ok"):
+            continue
+        lines = [f"<b>{EXTRA_TITLES[key]}</b> ({r['n']} prédictions)",
+                 f"Réalisé dans {r['base_rate']*100:.0f} % des cas · gain vs moyenne : {r['skill']*100:+.1f} %",
+                 f"10 % les plus probables : réalisé {r['top10']['hit_rate']*100:.0f} % "
+                 f"(prévu {r['top10']['avg_prob']*100:.0f} %)"]
+        for c in r["calibration"]:
+            lines.append(f"• prévu {c['range']} : {c['predicted']*100:.0f} % → {c['observed']*100:.0f} % ({c['n']})")
+        for p in r["picks"]:
+            be = f"rentable si cote moy. > {p['breakeven_odds']:.2f}" if p["hit_rate"] else "jamais rentable"
+            small = " (petit échantillon)" if p["n"] < 30 else ""
+            lines.append(f"• ≥{p['threshold']*100:.0f} % : {p['n']} paris, réussite {p['hit_rate']*100:.0f} % → {be}{small}")
+        out.append("\n".join(lines))
+    return "\n\n".join(out)
 
 
 def format_report(res: dict) -> str:

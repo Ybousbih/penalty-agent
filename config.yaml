@@ -13,6 +13,10 @@ min_probability: 0.35
 # Nombre maximum de matchs envoyés sur Telegram
 top_n: 15
 
+# Sections supplémentaires du message (0 pour masquer)
+top_n_team_penalty: 5   # équipes les plus susceptibles de marquer sur penalty
+top_n_btts: 5           # matchs « les deux équipes marquent » les plus probables
+
 # Réglages du modèle (appris sur les matchs d'avant le 01/11/2026).
 # Remplacés automatiquement par l'auto-réglage du lundi.
 model:

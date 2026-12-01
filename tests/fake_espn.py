@@ -45,25 +45,26 @@ class FakeEspn:
         goals = {m.home_id: 0, m.away_id: 0}
         key.append({"type": {"text": "Kickoff", "type": "kickoff"}, "period": {"number": 1},
                     "clock": {"displayValue": "0'"}})
-        for team, n in ((m.home_id, m.home_pens), (m.away_id, m.away_pens)):
-            for _ in range(n):
-                minute = self.rng.randint(1, 95)
+        for team, n, n_sc in ((m.home_id, m.home_pens, m.home_pen_goals), (m.away_id, m.away_pens, m.away_pen_goals)):
+            outcomes = ["Scored"] * n_sc + [self.rng.choice(["Missed", "Saved"]) for _ in range(n - n_sc)]
+            minutes = self.rng.sample(range(1, 96), len(outcomes))  # minutes distinctes
+            for outcome, minute in zip(outcomes, minutes):
                 period = 1 if minute <= 45 else 2
                 disp = f"{min(minute, 90)}'" + (f"+{minute-90}'" if minute > 90 else "")
-                outcome = self.rng.choice(["Scored", "Scored", "Missed", "Saved"])
                 ev = {"type": {"text": f"Penalty - {outcome}", "type": f"penalty---{outcome.lower()}"},
                       "period": {"number": period}, "clock": {"displayValue": disp},
                       "team": {"id": str(team)}, "scoringPlay": outcome == "Scored"}
                 key.append(ev)
                 if outcome == "Scored":
-                    goals[team] += 1
                     details.append({"type": {"text": "Goal"}, "penaltyKick": True, "scoringPlay": True,
                                     "period": {"number": period}, "clock": {"displayValue": disp},
                                     "team": {"id": str(team)}})
+        goals = {m.home_id: m.home_goals, m.away_id: m.away_goals}
+        for team, g, ps in ((m.home_id, m.home_goals, m.home_pen_goals), (m.away_id, m.away_goals, m.away_pen_goals)):
+            for _ in range(g - ps):
+                key.append({"type": {"text": "Goal", "type": "goal"}, "period": {"number": 2},
+                            "clock": {"displayValue": "60'"}, "team": {"id": str(team)}, "scoringPlay": True})
         if m.fixture_id % 5 == 0:  # bruit à ignorer
-            goals[m.home_id] += 1
-            key.append({"type": {"text": "Goal", "type": "goal"}, "period": {"number": 2},
-                        "clock": {"displayValue": "70'"}, "team": {"id": str(m.home_id)}, "scoringPlay": True})
             key.append({"type": {"text": "Penalty - Scored", "type": "penalty---scored"}, "period": {"number": 3},
                         "clock": {"displayValue": "105'"}, "team": {"id": str(m.away_id)}})
             key.append({"type": {"text": "Penalty - Scored", "type": "penalty---scored"}, "period": {"number": 5},
