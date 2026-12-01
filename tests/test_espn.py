@@ -45,11 +45,58 @@ def test_espn_sync_end_to_end(tmp_path):
     for r in rows:
         assert r["events_state"] == 1
         assert (r["home_pens"], r["away_pens"], r["referee"]) == truth[r["id"]], r["id"]
-    upcoming = conn.execute("SELECT COUNT(*) n, SUM(referee IS NOT NULL) r FROM fixtures WHERE status='NS'").fetchone()
-    assert upcoming["n"] > 0 and upcoming["r"] == upcoming["n"]
+    upcoming = conn.execute("SELECT COUNT(*) n FROM fixtures WHERE status='NS'").fetchone()
+    assert upcoming["n"] > 0
     # 2e passage : les mois terminés et les matchs déjà analysés ne sont pas retéléchargés
     n0 = len(fake.calls)
     s2 = run_sync_espn(Espn(session=fake, sleep=lambda x: None, workers=4), conn, CFG)
     new = fake.calls[n0:]
     assert sum(1 for c in new if c[1] == "summary") == 0
     assert sum(1 for c in new if c[1] == "scoreboard") <= 3 * 10  # seulement les jours récents/à venir
+
+
+# ---------------------------------------------------------------- football-data
+from agent.footballdata import FootballData, enrich_referees, similarity  # noqa: E402
+from tests.fake_api import FakeResponse  # noqa: E402
+
+
+def test_team_name_similarity():
+    assert similarity("Paris Saint-Germain", "Paris Saint-Germain FC") > 0.8
+    assert similarity("Stade Rennais", "Stade Rennais FC 1901") > 0.6
+    assert similarity("Marseille", "Olympique de Marseille") > 0.6
+    assert similarity("Internazionale", "FC Internazionale Milano") > 0.6
+    assert similarity("Marseille", "Paris Saint-Germain FC") < 0.4
+
+
+class FakeFD:
+    def __init__(self, conn, slug):
+        self.headers = {}
+        rows = conn.execute("SELECT id, kickoff, home_name, away_name, status FROM fixtures WHERE league_id=?",
+                            (slug,)).fetchall()
+        self.truth = {}
+        self.matches = []
+        for r in rows:
+            ref = f"Referee {r['id'] % 13}"
+            self.truth[r["id"]] = ref
+            self.matches.append({"utcDate": r["kickoff"].replace("+00:00", "Z"),
+                                 "status": "FINISHED" if r["status"] == "FT" else "TIMED",
+                                 "homeTeam": {"name": r["home_name"] + " FC"},
+                                 "awayTeam": {"name": "AS " + r["away_name"]},
+                                 "season": {}, "referees": [{"name": ref, "type": "REFEREE"},
+                                                            {"name": "VAR guy", "type": "VIDEO_ASSISTANT_REFEREE_N1"}]})
+
+    def get(self, url, params=None, timeout=None):
+        return FakeResponse({"matches": self.matches}, {})
+
+
+def test_football_data_referees(tmp_path):
+    matches, _ = make_world(seed=9, n_leagues=1, weeks_current=6)
+    fake = FakeEspn(matches, {1: "fra.1"})
+    conn = connect(str(tmp_path / "e.db"))
+    run_sync_espn(Espn(session=fake, sleep=lambda x: None, workers=4), conn, [{"espn": "fra.1"}])
+    fd_fake = FakeFD(conn, "fra.1")
+    stats = enrich_referees(FootballData("k", session=fd_fake, sleep=lambda x: None, min_interval=0), conn, ["fra.1"])
+    assert stats["matched"] > 0
+    rows = conn.execute("SELECT id, referee FROM fixtures WHERE league_id='fra.1'").fetchall()
+    good = sum(1 for r in rows if r["referee"] == fd_fake.truth[r["id"]])
+    assert good / len(rows) > 0.97, good / len(rows)

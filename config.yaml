@@ -18,9 +18,10 @@ top_n: 15
 previous_season_weight: 0.6
 
 # Source des données :
-#   espn         -> GRATUIT, sans clé (par défaut)
-#   api-football -> clé API-Football requise (secret API_FOOTBALL_KEY)
-source: espn
+#   auto         -> API-Football si ta clé est en plan payant, sinon ESPN (recommandé)
+#   espn         -> GRATUIT, sans clé ; arbitres ajoutés via football-data.org (secret FOOTBALL_DATA_KEY)
+#   api-football -> clé API-Football payante requise (le plan gratuit s'arrête à 2024)
+source: auto
 
 api:
   daily_reserve: 3        # requêtes gardées en réserve chaque jour
@@ -68,11 +69,7 @@ leagues:
   - {espn: "nor.1", api_football: 103, name: "Eliteserien"}
   - {espn: "swe.1", api_football: 113, name: "Allsvenskan"}
   - {espn: "gre.1", api_football: 197, name: "Super League (Grèce)"}
-  - {espn: "pol.1", api_football: 106, name: "Ekstraklasa"}
-  - {espn: "cze.1", api_football: 345, name: "Czech Liga"}
-  - {espn: "cro.1", api_football: 210, name: "HNL (Croatie)"}
   - {espn: "rou.1", api_football: 283, name: "Liga I (Roumanie)"}
-  - {espn: "ukr.1", api_football: 333, name: "Premier League (Ukraine)"}
   # --- Amériques
   - {espn: "usa.1", api_football: 253, name: "MLS"}
   - {espn: "bra.1", api_football: 71, name: "Brasileirão"}
@@ -81,6 +78,5 @@ leagues:
   # --- Asie / Océanie
   - {espn: "ksa.1", api_football: 307, name: "Saudi Pro League"}
   - {espn: "jpn.1", api_football: 98, name: "J1 League"}
-  - {espn: "kor.1", api_football: 292, name: "K League 1"}
   - {espn: "aus.1", api_football: 188, name: "A-League"}
   - {espn: "chn.1", api_football: 169, name: "Chinese Super League"}

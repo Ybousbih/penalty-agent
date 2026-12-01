@@ -52,8 +52,8 @@ class Espn:
                     return None
             if r.status_code in (400, 404):
                 return None
-            if r.status_code in (429, 500, 502, 503, 504):
-                self.sleep(3 * (attempt + 1))
+            if r.status_code in (403, 429, 500, 502, 503, 504):
+                self.sleep(4 * (attempt + 1))
                 continue
             log.warning("ESPN HTTP %s sur %s", r.status_code, url)
             return None
@@ -217,14 +217,33 @@ def upsert(conn, slug: str, f: dict):
 
 
 def _calendar_dates(lg: dict) -> set:
+    """Jours de match d'après le calendrier ESPN (liste de dates, ou de
+    phases avec début/fin pour les coupes)."""
     out = set()
-    for c in lg.get("calendar") or []:
-        if isinstance(c, dict):
-            c = c.get("startDate") or c.get("value") or ""
+
+    def parse(x):
         try:
-            out.add(datetime.fromisoformat(str(c).replace("Z", "+00:00")).date())
+            return datetime.fromisoformat(str(x).replace("Z", "+00:00")).date()
         except ValueError:
-            continue
+            return None
+
+    def walk(items):
+        for c in items or []:
+            if isinstance(c, dict):
+                if c.get("entries"):
+                    walk(c["entries"])
+                    continue
+                a, b = parse(c.get("startDate") or c.get("value") or ""), parse(c.get("endDate") or "")
+                if a and b and 0 <= (b - a).days <= 150:
+                    out.update(a + timedelta(days=i) for i in range((b - a).days + 1))
+                elif a:
+                    out.add(a)
+            else:
+                d = parse(c)
+                if d:
+                    out.add(d)
+
+    walk(lg.get("calendar"))
     return out
 
 
@@ -262,7 +281,7 @@ def sync_league_calendar(espn: Espn, conn, slug: str, today: date) -> dict:
         info["name"] = info["name"] or lg.get("name")
         cal |= _calendar_dates(lg)
         info["events"] += len(_store_events(conn, slug, sb))
-    if not cal:  # pas de calendrier : tous les jours de la période
+    if len(cal) < 10:  # calendrier absent ou incomplet : tous les jours de la période
         cal = {start + timedelta(days=i) for i in range((end - start).days + 1)}
     cal |= {today + timedelta(days=i) for i in range(-3, 3)}  # résultats récents + matchs à venir
     days = sorted(d for d in cal if start <= d <= end and d.isoformat() not in done)
@@ -283,6 +302,7 @@ def sync_league_calendar(espn: Espn, conn, slug: str, today: date) -> dict:
                 "ON CONFLICT(league_id,month) DO UPDATE SET state=excluded.state, last_sync=excluded.last_sync",
                 (slug, d.isoformat(), "complete" if complete else "partial", iso(now_utc())))
     conn.commit()
+    log.info("%-18s %-35s %4d jours téléchargés, %5d matchs", slug, info["name"], info["days"], info["events"])
     if info["name"]:
         row = conn.execute("SELECT MAX(season) s FROM fixtures WHERE league_id=?", (slug,)).fetchone()
         conn.execute(
@@ -365,7 +385,8 @@ def sync_referees(espn: Espn, conn, items) -> int:
     return n
 
 
-def run_sync_espn(espn: Espn, conn, league_cfgs, max_summaries: int | None = None) -> dict:
+def run_sync_espn(espn: Espn, conn, league_cfgs, max_summaries: int | None = None,
+                  football_data_key: str | None = None) -> dict:
     today = now_utc().date()
     slugs = [c["espn"] for c in league_cfgs if c.get("espn")]
     summary = {"warnings": [], "quota_hit": False, "events_added": 0, "leagues": {}}
@@ -383,7 +404,9 @@ def run_sync_espn(espn: Espn, conn, league_cfgs, max_summaries: int | None = Non
     pend = pending_summaries(conn, slugs)
     log.info("%d matchs terminés à analyser", len(pend))
     summary["events_added"] = sync_summaries(espn, conn, pend, max_summaries)
-    summary["referees_found"] = sync_referees(espn, conn, upcoming_without_referee(conn, slugs))
+    if football_data_key:  # ESPN ne donne pas les arbitres : football-data.org les complète
+        from .footballdata import FootballData, enrich_referees
+        summary["referees"] = enrich_referees(FootballData(football_data_key), conn, slugs)
     summary["events_pending"] = len(pending_summaries(conn, slugs))
     summary["calls"] = espn.calls
     summary["remaining"] = None

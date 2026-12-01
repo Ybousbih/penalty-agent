@@ -23,6 +23,7 @@ jobs:
     timeout-minutes: 240
     env:
       API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+      FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
@@ -41,9 +42,6 @@ jobs:
           path: data
           key: penalty-db-${{ github.run_id }}
           restore-keys: penalty-db-
-
-      - name: Diagnostic de la source de données
-        run: python tools/probe_espn.py
 
       - name: Collecte (saison en cours + saison dernière)
         run: python -m agent sync

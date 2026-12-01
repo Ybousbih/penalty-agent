@@ -42,8 +42,28 @@ def load_config() -> dict:
     cfg.setdefault("min_probability", 0.40)
     cfg.setdefault("top_n", 15)
     cfg.setdefault("api", {})
-    cfg.setdefault("source", "espn")
+    cfg.setdefault("source", "auto")
+    cfg["source"] = resolve_source(cfg["source"])
     return cfg
+
+
+def resolve_source(source: str) -> str:
+    """auto : API-Football si la clé donne accès aux saisons actuelles
+    (plan payant), sinon ESPN (gratuit) + arbitres football-data.org."""
+    if source != "auto":
+        return source
+    key = os.environ.get("API_FOOTBALL_KEY", "")
+    if key:
+        try:
+            st = ApiFootball(key).status()
+            plan = ((st.get("subscription") or {}).get("plan") or "").lower()
+            if plan and plan != "free":
+                log.info("Source : API-Football (plan %s)", plan)
+                return "api-football"
+            log.info("API-Football en plan gratuit (saisons 2022-2024 seulement) : source ESPN utilisée")
+        except Exception as e:
+            log.warning("API-Football indisponible (%s) : source ESPN utilisée", e)
+    return "espn"
 
 
 def league_keys(cfg) -> list[str]:
@@ -53,15 +73,17 @@ def league_keys(cfg) -> list[str]:
 
 def sync(cfg, conn) -> dict:
     if cfg["source"] == "espn":
-        return run_sync_espn(Espn(workers=int(cfg.get("espn_workers", 8))), conn, cfg["leagues"])
+        return run_sync_espn(Espn(workers=int(cfg.get("espn_workers", 8))), conn, cfg["leagues"],
+                             football_data_key=os.environ.get("FOOTBALL_DATA_KEY") or None)
     return run_sync(make_api(cfg), conn, cfg["leagues"])
 
 
-def paths():
+def paths(cfg=None):
     data = os.environ.get("PENALTY_DATA", os.path.join(ROOT, "data"))
+    src = (cfg or {}).get("source", "espn").replace("-", "")
     return {
-        "db": os.path.join(data, "penalty.db"),
-        "params": os.path.join(data, "params.json"),
+        "db": os.path.join(data, f"penalty-{src}.db"),
+        "params": os.path.join(data, f"params-{src}.json"),
         "reports": os.environ.get("PENALTY_REPORTS", os.path.join(ROOT, "reports")),
     }
 
@@ -104,7 +126,8 @@ def step_summary(text: str):
 
 
 def cmd_run(args) -> int:
-    cfg, p = load_config(), paths()
+    cfg = load_config()
+    p = paths(cfg)
     tz = ZoneInfo(cfg["timezone"])
     conn = connect(p["db"])
     ids = league_keys(cfg)
@@ -145,7 +168,8 @@ def _parse_day(s: str) -> datetime:
 
 
 def cmd_backtest(args) -> int:
-    cfg, p = load_config(), paths()
+    cfg = load_config()
+    p = paths(cfg)
     conn = connect(p["db"])
     matches = load_matches(conn, league_keys(cfg))
     if args.tune:
@@ -231,7 +255,8 @@ def write_backtest_csv(conn, rows, path, cfg):
 
 
 def cmd_sync(args) -> int:
-    cfg, p = load_config(), paths()
+    cfg = load_config()
+    p = paths(cfg)
     conn = connect(p["db"])
     summary = sync(cfg, conn)
     print({k: v for k, v in summary.items() if k != "leagues"})

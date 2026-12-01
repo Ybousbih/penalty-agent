@@ -95,7 +95,7 @@ def test_full_run_end_to_end(tmp_path, monkeypatch, capsys):
     # backtest + auto-réglage, puis un run qui utilise les réglages trouvés
     assert main_mod.main(["backtest", "--tune", "--days", "60"]) == 0
     assert "Backtest" in sent[-1]
-    assert os.path.exists(tmp_path / "data" / "params.json")
+    assert os.path.exists(tmp_path / "data" / "params-apifootball.json")
     assert main_mod.main(["run", "--no-sync"]) == 0
     print("\n===== MESSAGE TELEGRAM =====\n" + sent[-1])
     print("\n===== BACKTEST =====\n" + sent[-2])
