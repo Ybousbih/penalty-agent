@@ -1,76 +1,74 @@
 📈 <b>Backtest du 2026-11-29 au 2026-11-29</b> (91 matchs prédits à l'aveugle)
 Penalty dans 25 % des matchs.
-Gain de précision vs « moyenne de la ligue » : -4.2 % (Brier)
-10 % des matchs jugés les plus probables : penalty dans 33 % (prévu 38 %, 9 matchs)
+Gain de précision vs « moyenne de la ligue » : -0.3 % (Brier)
+10 % des matchs jugés les plus probables : penalty dans 33 % (prévu 32 %, 9 matchs)
 
 <b>Calibration</b> (prévu → réel)
-• 0-20 % : 16 % → 26 % (27 matchs)
-• 20-30 % : 25 % → 25 % (48 matchs)
-• 30-40 % : 34 % → 23 % (13 matchs)
-• 40-50 % : 42 % → 33 % (3 matchs)
+• 0-20 % : 19 % → 13 % (15 matchs)
+• 20-30 % : 25 % → 26 % (70 matchs)
+• 30-40 % : 33 % → 50 % (6 matchs)
 
 <b>Si tu avais joué tous les matchs au-dessus du seuil</b>
-• ≥30 % : 16 matchs, penalty dans 25 % → rentable si cote moyenne > 4.00 (échantillon trop petit)
-• ≥33 % : 10 matchs, penalty dans 30 % → rentable si cote moyenne > 3.33 (échantillon trop petit)
-• ≥35 % : 7 matchs, penalty dans 29 % → rentable si cote moyenne > 3.50 (échantillon trop petit)
-• ≥38 % : 4 matchs, penalty dans 25 % → rentable si cote moyenne > 4.00 (échantillon trop petit)
-• ≥40 % : 3 matchs, penalty dans 33 % → rentable si cote moyenne > 3.00 (échantillon trop petit)
+• ≥30 % : 6 matchs, penalty dans 50 % → rentable si cote moyenne > 2.00 (échantillon trop petit)
+• ≥33 % : 2 matchs, penalty dans 100 % → rentable si cote moyenne > 1.00 (échantillon trop petit)
+• ≥35 % : 2 matchs, penalty dans 100 % → rentable si cote moyenne > 1.00 (échantillon trop petit)
+• ≥38 % : 1 matchs, penalty dans 100 % → rentable si cote moyenne > 1.00 (échantillon trop petit)
 
 <b>Par championnat</b> (prévu → réel, nb matchs)
-• Swedish Allsvenskan : 21 % → 12 % (8)
+• Swedish Allsvenskan : 20 % → 12 % (8)
 • Brazilian Serie A : 23 % → 43 % (7)
-• English Premier League : 19 % → 33 % (6)
-• Japanese J.League : 16 % → 0 % (5)
-• Dutch Eredivisie : 18 % → 20 % (5)
-• Norwegian Eliteserien : 32 % → 20 % (5)
-• Italian Serie A : 21 % → 0 % (4)
-• Belgian Pro League : 28 % → 0 % (4)
-• Danish Superliga : 27 % → 25 % (4)
+• English Premier League : 21 % → 33 % (6)
+• Japanese J.League : 18 % → 0 % (5)
+• Dutch Eredivisie : 21 % → 20 % (5)
+• Norwegian Eliteserien : 28 % → 20 % (5)
+• Italian Serie A : 22 % → 0 % (4)
+• Belgian Pro League : 29 % → 0 % (4)
+• Danish Superliga : 24 % → 25 % (4)
 • Spanish LALIGA : 27 % → 25 % (4)
-• Spanish LALIGA 2 : 28 % → 25 % (4)
+• Spanish LALIGA 2 : 27 % → 25 % (4)
 • Italian Serie B : 21 % → 25 % (4)
 • Greek Super League : 30 % → 25 % (4)
-• Argentine Liga Profesional de Fútbol : 20 % → 33 % (3)
-• Turkish Super Lig : 21 % → 33 % (3)
-• German 2. Bundesliga : 29 % → 0 % (3)
-• Austrian Bundesliga : 30 % → 33 % (3)
-• French Ligue 1 : 21 % → 67 % (3)
-• German Bundesliga : 26 % → 33 % (3)
-• Mexican Liga BBVA MX : 36 % → 100 % (2)
-• MLS : 24 % → 100 % (2)
-• Portuguese Primeira Liga : 32 % → 0 % (2)
-• English League Championship : 29 % → 0 % (1)
-• Scottish Premiership : 27 % → 0 % (1)
-• Dutch Keuken Kampioen Divisie : 21 % → 0 % (1)
+• Argentine Liga Profesional de Fútbol : 22 % → 33 % (3)
+• Turkish Super Lig : 26 % → 33 % (3)
+• German 2. Bundesliga : 27 % → 0 % (3)
+• Austrian Bundesliga : 28 % → 33 % (3)
+• French Ligue 1 : 27 % → 67 % (3)
+• German Bundesliga : 25 % → 33 % (3)
+• Mexican Liga BBVA MX : 37 % → 100 % (2)
+• MLS : 26 % → 100 % (2)
+• Portuguese Primeira Liga : 30 % → 0 % (2)
+• English League Championship : 19 % → 0 % (1)
+• Scottish Premiership : 29 % → 0 % (1)
+• Dutch Keuken Kampioen Divisie : 23 % → 0 % (1)
 
 <b>Les 30 matchs les plus probables</b> : penalty dans 7/30
-✅ 43 % · 29/11 Atlas – Toluca (Mexican Liga BBVA MX) · 1-1 pen.
-❌ 43 % · 29/11 TSG Hoffenheim – FC Augsburg (German Bundesliga) · 0-0 pen.
-❌ 42 % · 29/11 Viking FK – Vålerenga (Norwegian Eliteserien) · 0-0 pen.
-❌ 40 % · 29/11 SK Brann – Kristiansund BK (Norwegian Eliteserien) · 0-0 pen.
-✅ 37 % · 29/11 SK Sturm Graz – WSG Swarovski Tirol (Austrian Bundesliga) · 0-1 pen.
-❌ 37 % · 29/11 IFK Göteborg – IK Sirius (Swedish Allsvenskan) · 0-0 pen.
-❌ 36 % · 29/11 IK Start – Sarpsborg FK (Norwegian Eliteserien) · 0-0 pen.
-✅ 34 % · 29/11 Atromitos – Panathinaikos (Greek Super League) · 0-1 pen.
-❌ 34 % · 29/11 Almería – Sporting Gijón (Spanish LALIGA 2) · 0-0 pen.
-❌ 34 % · 29/11 Gil Vicente – Estoril (Portuguese Primeira Liga) · 0-0 pen.
-❌ 33 % · 29/11 Antwerp – Anderlecht (Belgian Pro League) · 0-0 pen.
-❌ 32 % · 29/11 Valencia – Osasuna (Spanish LALIGA) · 0-0 pen.
-❌ 32 % · 29/11 AEK Athens – PAOK (Greek Super League) · 0-0 pen.
-❌ 32 % · 29/11 1. FC Magdeburg – Energie Cottbus (German 2. Bundesliga) · 0-0 pen.
-❌ 31 % · 29/11 Mirassol – Athletico-PR (Brazilian Serie A) · 0-0 pen.
-✅ 30 % · 29/11 Vitória – Santos (Brazilian Serie A) · 0-1 pen.
-❌ 30 % · 29/11 Degerfors IF – Örgryte IS (Swedish Allsvenskan) · 0-0 pen.
-✅ 30 % · 29/11 América – Monterrey (Mexican Liga BBVA MX) · 0-2 pen.
+✅ 38 % · 29/11 Atlas – Toluca (Mexican Liga BBVA MX) · 1-1 pen.
+✅ 36 % · 29/11 América – Monterrey (Mexican Liga BBVA MX) · 0-2 pen.
+❌ 31 % · 29/11 Gil Vicente – Estoril (Portuguese Primeira Liga) · 0-0 pen.
+✅ 31 % · 29/11 Atromitos – Panathinaikos (Greek Super League) · 0-1 pen.
+❌ 31 % · 29/11 AEK Athens – PAOK (Greek Super League) · 0-0 pen.
+❌ 30 % · 29/11 OFI Crete – Levadiakos (Greek Super League) · 0-0 pen.
+❌ 30 % · 29/11 Viking FK – Vålerenga (Norwegian Eliteserien) · 0-0 pen.
+❌ 30 % · 29/11 SK Brann – Kristiansund BK (Norwegian Eliteserien) · 0-0 pen.
+❌ 30 % · 29/11 Antwerp – Anderlecht (Belgian Pro League) · 0-0 pen.
+❌ 29 % · 29/11 Aris – Olympiacos (Greek Super League) · 0-0 pen.
 ❌ 29 % · 29/11 FC Porto – Sporting CP (Portuguese Primeira Liga) · 0-0 pen.
-❌ 29 % · 29/11 Internacional – Red Bull Bragantino (Brazilian Serie A) · 0-0 pen.
-❌ 29 % · 29/11 SpVgg Greuther Fürth – Arminia Bielefeld (German 2. Bundesliga) · 0-0 pen.
-❌ 29 % · 29/11 Swansea City – Cardiff City (English League Championship) · 0-0 pen.
-❌ 29 % · 29/11 F.C. København – FC Midtjylland (Danish Superliga) · 0-0 pen.
-❌ 29 % · 29/11 Mallorca – Castellón (Spanish LALIGA 2) · 0-0 pen.
-❌ 28 % · 29/11 OFI Crete – Levadiakos (Greek Super League) · 0-0 pen.
+❌ 29 % · 29/11 TSG Hoffenheim – FC Augsburg (German Bundesliga) · 0-0 pen.
+❌ 29 % · 29/11 IK Start – Sarpsborg FK (Norwegian Eliteserien) · 0-0 pen.
+❌ 29 % · 29/11 Sint-Truidense – Racing Genk (Belgian Pro League) · 0-0 pen.
+❌ 29 % · 29/11 Standard Liege – Club Brugge (Belgian Pro League) · 0-0 pen.
+✅ 29 % · 29/11 Toulouse – Stade Rennais (French Ligue 1) · 1-1 pen.
+✅ 29 % · 29/11 SK Sturm Graz – WSG Swarovski Tirol (Austrian Bundesliga) · 0-1 pen.
+❌ 29 % · 29/11 Heart of Midlothian – Celtic (Scottish Premiership) · 0-0 pen.
+✅ 29 % · 29/11 AJ Auxerre – Marseille (French Ligue 1) · 0-1 pen.
+❌ 28 % · 29/11 Valencia – Osasuna (Spanish LALIGA) · 0-0 pen.
+❌ 28 % · 29/11 Union St.-Gilloise – KAA Gent (Belgian Pro League) · 0-0 pen.
 ✅ 28 % · 29/11 Celta Vigo – Villarreal (Spanish LALIGA) · 0-1 pen.
-❌ 28 % · 29/11 Real Sociedad – Sevilla (Spanish LALIGA) · 0-0 pen.
-❌ 28 % · 29/11 Sint-Truidense – Racing Genk (Belgian Pro League) · 0-0 pen.
-✅ 28 % · 29/11 AJ Auxerre – Marseille (French Ligue 1) · 0-1 pen.
-❌ 28 % · 29/11 PEC Zwolle – AZ Alkmaar (Dutch Eredivisie) · 0-0 pen.
+❌ 28 % · 29/11 1. FC Magdeburg – Energie Cottbus (German 2. Bundesliga) · 0-0 pen.
+❌ 28 % · 29/11 SpVgg Greuther Fürth – Arminia Bielefeld (German 2. Bundesliga) · 0-0 pen.
+❌ 28 % · 29/11 SV Josko Ried – TSV Hartberg (Austrian Bundesliga) · 0-0 pen.
+❌ 27 % · 29/11 Almería – Sporting Gijón (Spanish LALIGA 2) · 0-0 pen.
+❌ 27 % · 29/11 TSV Eintracht Braunschweig – VfL Wolfsburg (German 2. Bundesliga) · 0-0 pen.
+❌ 27 % · 29/11 RB Salzburg – LASK Linz (Austrian Bundesliga) · 0-0 pen.
+❌ 27 % · 29/11 Real Sociedad – Sevilla (Spanish LALIGA) · 0-0 pen.
+❌ 27 % · 29/11 Mallorca – Castellón (Spanish LALIGA 2) · 0-0 pen.
