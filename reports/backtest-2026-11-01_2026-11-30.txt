@@ -1,0 +1,1 @@
+Backtest impossible : Pas assez de matchs (0) pour un backtest fiable.
