@@ -86,7 +86,7 @@ def test_full_run_end_to_end(tmp_path, monkeypatch, capsys):
     monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(tmp_path / "summary.md"))
     monkeypatch.setattr(main_mod, "make_api", lambda cfg: make_api(fake))
     sent = []
-    monkeypatch.setattr(main_mod, "send_telegram", lambda tok, cid, text: sent.append(text))
+    monkeypatch.setattr(main_mod, "broadcast", lambda text, subscribers=True: sent.append(text))
 
     assert main_mod.main(["run"]) == 0
     text = sent[-1]

@@ -75,6 +75,17 @@ Onglet **Actions → Test sur une période → Run workflow**, puis choisis les 
 
 ---
 
+## Partager le bot avec d'autres personnes
+
+N'importe qui peut s'abonner : il suffit d'ouvrir **t.me/Penalty_direct_bot** et d'appuyer sur **Démarrer** (`/start`).
+- Le bot vérifie ses messages **toutes les heures** : le nouvel abonné reçoit un message de bienvenue et les derniers pronostics.
+- Ensuite il reçoit les pronostics **chaque matin**, comme toi.
+- `/pronos` renvoie les derniers pronostics, `/stop` désabonne.
+- La liste des abonnés est dans `abonnes/abonnes.json` (dépôt privé).
+- Les bilans techniques (auto-réglage du lundi, backtests) ne sont envoyés **qu'à toi**.
+
+Autre option, sans abonnement : crée une **chaîne Telegram**, ajoute le bot comme administrateur, et mets l'identifiant de la chaîne (ex. `@ma_chaine`) dans le secret `TELEGRAM_CHAT_ID`, séparé de ton Id par une virgule (`123456789,@ma_chaine`).
+
 ## Personnaliser (`config.yaml`)
 
 | Réglage | Rôle | Défaut |

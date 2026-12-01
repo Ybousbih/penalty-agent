@@ -1,0 +1,60 @@
+⚽ <b>Agent Penalty</b> — mar. 01/12 23:41
+18 matchs à venir analysés · 7 ≥ 30 % · base : 1560 matchs terminés
+
+1. <b>Team3009 – Team3000</b>
+   Ligue Test C · mer. 22:41
+   🎯 <b>57 %</b> · cote juste <b>1.76</b> · moy. ligue 29 %
+   ⚽ Pen. marqué : Team3009 43 % · Team3000 11 %
+   🥅 Les 2 marquent 56 % · dom. marque 89 % · ext. marque 66 %
+   👨‍⚖️ Ref Surname3x9 ×1.30 (25 pen. en 41 m.) · Team3000 obtient ×1.16 · Team3000 concède ×1.12
+
+2. <b>Team3014 – Team3007</b>
+   Ligue Test C · mer. 18:41
+   🎯 <b>39 %</b> · cote juste <b>2.54</b> · moy. ligue 29 %
+   ⚽ Pen. marqué : Team3014 23 % · Team3007 12 %
+   🥅 Les 2 marquent 51 % · dom. marque 70 % · ext. marque 79 %
+   Team3014 concède ×0.76 · 👨‍⚖️ Ref Surname3x9 ×1.30 (25 pen. en 41 m.) · Team3007 concède ×1.25
+
+3. <b>Team3017 – Team3016</b>
+   Ligue Test C · mer. 02:41
+   🎯 <b>39 %</b> · cote juste <b>2.57</b> · moy. ligue 29 %
+   ⚽ Pen. marqué : Team3017 27 % · Team3016 7 %
+   🥅 Les 2 marquent 46 % · dom. marque 84 % · ext. marque 60 %
+   👨‍⚖️ Ref Surname3x9 ×1.30 (25 pen. en 41 m.) · Team3016 obtient ×0.78
+
+4. <b>Team1003 – Team1017</b>
+   Ligue Test A · mer. 18:41
+   🎯 <b>39 %</b> · cote juste <b>2.58</b> · moy. ligue 29 %
+   ⚽ Pen. marqué : Team1003 15 % · Team1017 21 %
+   🥅 Les 2 marquent 70 % · dom. marque 83 % · ext. marque 84 %
+   Team1017 obtient ×2.24 · Team1003 obtient ×1.27 · 👨‍⚖️ Ref Surname1x11 ×0.86 (5 pen. en 27 m.)
+
+5. <b>Team3003 – Team3008</b>
+   Ligue Test C · mer. 10:41
+   🎯 <b>38 %</b> · cote juste <b>2.65</b> · moy. ligue 29 %
+   ⚽ Pen. marqué : Team3003 22 % · Team3008 9 %
+   🥅 Les 2 marquent 28 % · dom. marque 67 % · ext. marque 53 %
+   👨‍⚖️ Ref Surname3x9 ×1.30 (25 pen. en 41 m.) · Team3003 concède ×0.86
+
+6. <b>Team3019 – Team3001</b>
+   Ligue Test C · mer. 06:41
+   🎯 <b>32 %</b> · cote juste <b>3.11</b> · moy. ligue 29 %
+   ⚽ Pen. marqué : Team3019 18 % · Team3001 8 %
+   🥅 Les 2 marquent 39 % · dom. marque 81 % · ext. marque 56 %
+   Team3001 concède ×0.73 · Team3001 obtient ×0.74 · 👨‍⚖️ Ref Surname3x9 ×1.30 (25 pen. en 41 m.)
+
+7. <b>Team1001 – Team1011</b>
+   Ligue Test A · mer. 10:41
+   🎯 <b>31 %</b> · cote juste <b>3.27</b> · moy. ligue 29 %
+   ⚽ Pen. marqué : Team1001 8 % · Team1011 16 %
+   🥅 Les 2 marquent 44 % · dom. marque 65 % · ext. marque 77 %
+   Team1001 concède ×1.54 · 👨‍⚖️ Ref Surname1x11 ×0.86 (5 pen. en 27 m.) · Team1011 concède ×0.86
+
+⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
+• <b>Team3009</b> 43 % · cote juste 2.35 — Team3009 – Team3000 (mer. 22:41)
+• <b>Team3017</b> 27 % · cote juste 3.73 — Team3017 – Team3016 (mer. 02:41)
+• <b>Team3014</b> 23 % · cote juste 4.38 — Team3014 – Team3007 (mer. 18:41)
+• <b>Team3003</b> 22 % · cote juste 4.51 — Team3003 – Team3008 (mer. 10:41)
+• <b>Team1017</b> 21 % · cote juste 4.68 — Team1003 – Team1017 (mer. 18:41)
+
+💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.

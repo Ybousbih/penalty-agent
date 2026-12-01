@@ -80,6 +80,31 @@ def sync(cfg, conn) -> dict:
     return run_sync(make_api(cfg), conn, cfg["leagues"])
 
 
+SUBS_PATH = os.path.join(ROOT, "abonnes", "abonnes.json")
+LAST_MSG = os.path.join(ROOT, "reports", "dernier-message.txt")
+
+
+def read_last_message():
+    try:
+        with open(LAST_MSG, encoding="utf-8") as fh:
+            return fh.read()
+    except OSError:
+        return None
+
+
+def broadcast(text: str, subscribers: bool = True):
+    """Envoie au propriétaire (TELEGRAM_CHAT_ID, plusieurs possibles séparés par des virgules,
+    ou un canal @nom) et, si demandé, à tous les abonnés du bot."""
+    from .subscribers import Subscribers, owner_ids, send
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    if not token:
+        log.info("Telegram non configuré : message affiché ci-dessous seulement.")
+        return
+    targets = list(dict.fromkeys(owner_ids() + (Subscribers(SUBS_PATH).chat_ids if subscribers else [])))
+    ok = sum(send(token, cid, text) for cid in targets)
+    log.info("Message Telegram envoyé à %d / %d destinataires", ok, len(targets))
+
+
 def paths(cfg=None):
     data = os.environ.get("PENALTY_DATA", os.path.join(ROOT, "data"))
     src = (cfg or {}).get("source", "espn").replace("-", "")
@@ -181,8 +206,33 @@ def cmd_run(args) -> int:
         with open(md_path, encoding="utf-8") as fh:
             step_summary(fh.read())
     print(text)
+    if preds:
+        os.makedirs(os.path.dirname(LAST_MSG), exist_ok=True)
+        with open(LAST_MSG, "w", encoding="utf-8") as fh:
+            fh.write(text)
     if not args.no_telegram:
-        send_telegram(os.environ.get("TELEGRAM_BOT_TOKEN", ""), os.environ.get("TELEGRAM_CHAT_ID", ""), text)
+        token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+        if token:
+            from .subscribers import Subscribers
+            subs = Subscribers(SUBS_PATH)
+            st = subs.poll(token, None)  # nouveaux abonnés reçoivent le message ci-dessous
+            subs.save()
+            log.info("Abonnés : %d (+%d / -%d)", len(subs.chat_ids), st["new"], st["left"])
+        broadcast(text)
+    return 0
+
+
+def cmd_bot(args) -> int:
+    """Répond aux nouveaux messages du bot (/start, /stop, /pronos)."""
+    from .subscribers import Subscribers
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    if not token:
+        print("TELEGRAM_BOT_TOKEN manquant")
+        return 1
+    subs = Subscribers(SUBS_PATH)
+    st = subs.poll(token, read_last_message())
+    subs.save()
+    print(f"Abonnés : {len(subs.chat_ids)} (+{st['new']} / -{st['left']})")
     return 0
 
 
@@ -249,7 +299,7 @@ def cmd_backtest(args) -> int:
     print(text)
     step_summary(text.replace("<b>", "**").replace("</b>", "**"))
     if not args.no_telegram:
-        send_telegram(os.environ.get("TELEGRAM_BOT_TOKEN", ""), os.environ.get("TELEGRAM_CHAT_ID", ""), text)
+        broadcast(text, subscribers=False)
     return 0
 
 
@@ -409,7 +459,7 @@ def cmd_experiment(args) -> int:
                 f"Gain vs moyenne : {first['skill']*100:+.2f} % avant → <b>{last['skill']*100:+.2f} %</b> après\n"
                 f"10 % les plus probables : penalty réel {last['top10']*100:.0f} % (prévu {last['top10_pred']*100:.0f} %)\n"
                 + (f"Coefficients modifiés : {changed}" if changed else "Coefficients inchangés."))
-        send_telegram(os.environ.get("TELEGRAM_BOT_TOKEN", ""), os.environ.get("TELEGRAM_CHAT_ID", ""), text)
+        broadcast(text, subscribers=False)
     return 0
 
 
@@ -456,11 +506,13 @@ def main(argv=None) -> int:
     e.add_argument("--out", help="fichier markdown du rapport")
     e.add_argument("--save", action="store_true", help="enregistrer les réglages finaux")
     e.add_argument("--telegram", action="store_true", help="envoyer un résumé sur Telegram")
+    sub.add_parser("bot", help="répondre aux messages du bot (/start, /stop, /pronos)")
     sub.add_parser("status")
     sub.add_parser("telegram-id")
     args = ap.parse_args(argv)
     return {"run": cmd_run, "backtest": cmd_backtest, "status": cmd_status,
-            "telegram-id": cmd_telegram_id, "sync": cmd_sync, "experiment": cmd_experiment}[args.cmd](args)
+            "telegram-id": cmd_telegram_id, "sync": cmd_sync, "experiment": cmd_experiment,
+            "bot": cmd_bot}[args.cmd](args)
 
 
 if __name__ == "__main__":
