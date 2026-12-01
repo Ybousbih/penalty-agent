@@ -16,5 +16,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python tools/diagnostic.py
-      - run: python tools/uefa_check.py
+      - run: python tools/probe_commentary.py
