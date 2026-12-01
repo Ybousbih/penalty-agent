@@ -9,6 +9,7 @@ class PlayerData:
     def __init__(self):
         self.events = defaultdict(list)            # fixture_id -> [(side, winner, conceder, taker, scored)]
         self.apps = defaultdict(list)              # team_id -> [(kickoff, set(joueurs))] trié
+        self.lineups = defaultdict(dict)           # fixture_id -> {"home": set, "away": set}
 
     @classmethod
     def load(cls, conn, league_ids) -> "PlayerData":
@@ -24,6 +25,7 @@ class PlayerData:
                     JOIN fixtures f ON f.id=a.fixture_id WHERE f.league_id IN ({q})""", list(league_ids)):
             team = r["home_id"] if r["side"] == "home" else r["away_id"]
             tmp[team][r["kickoff"]].add(r["player"])
+            pd.lineups[r["fixture_id"]].setdefault(r["side"], set()).add(r["player"])
         for team, by_ko in tmp.items():
             pd.apps[team] = sorted(by_ko.items())
         return pd

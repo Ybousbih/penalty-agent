@@ -21,6 +21,32 @@ RE_SHOT_TEAM = re.compile(r"^(?:Attempt (?:missed|saved|blocked)|Goal!)[^.]*\.(?
                           r"\((?P<team>[^)]+)\)")
 
 
+def shot_xg(low: str) -> float:
+    """xG approximatif d'un tir d'après sa description (zone, tête, coup franc direct).
+    Valeurs moyennes publiques par zone (modèles xG courants)."""
+    if "very close range" in low:
+        v = 0.33
+    elif "six yard box" in low:
+        v = 0.28
+    elif "centre of the box" in low:
+        v = 0.11
+    elif "left side of the box" in low or "right side of the box" in low:
+        v = 0.055
+    elif "difficult angle" in low:
+        v = 0.035
+    elif "outside the box" in low:
+        v = 0.03
+    elif "yards" in low or "long range" in low:
+        v = 0.015
+    else:
+        v = 0.05
+    if "header" in low:
+        v *= 0.55
+    if "direct free kick" in low:
+        v = max(v, 0.06)
+    return v
+
+
 def norm_name(name: str | None) -> str:
     if not name:
         return ""
@@ -40,8 +66,9 @@ def parse_commentary(summ: dict, home_name: str, away_name: str) -> dict:
     """{'box': {'home': n, 'away': n} ou None, 'pens': [ {side, winner, conceder, taker, scored, handball} ]}"""
     com = sorted(summ.get("commentary") or [], key=lambda c: c.get("sequence") or 0)
     if not com:
-        return {"box": None, "pens": []}
+        return {"box": None, "xg": None, "pens": []}
     box = {"home": 0, "away": 0}
+    xg = {"home": 0.0, "away": 0.0}
     winners = {"home": [], "away": []}     # joueur qui obtient le penalty
     conceders = {"home": [], "away": []}   # joueur adverse qui concède (clé = équipe qui bénéficie)
     takers = {"home": [], "away": []}      # (tireur, réussi)
@@ -58,8 +85,10 @@ def parse_commentary(summ: dict, home_name: str, away_name: str) -> dict:
                 m = RE_SHOT_TEAM.search(text)
                 team = m.group("team") if m else None
             side = _side(team, home_name, away_name) if team else None
-            if side and any(z in low for z in INSIDE):
-                box[side] += 1
+            if side and "own goal" not in low:
+                xg[side] += shot_xg(low)
+                if any(z in low for z in INSIDE):
+                    box[side] += 1
             continue
         m = RE_WIN.search(text)
         if m:
@@ -88,7 +117,7 @@ def parse_commentary(summ: dict, home_name: str, away_name: str) -> dict:
             t, sc = takers[side][i] if i < len(takers[side]) else (None, None)
             pens.append({"side": side, "idx": i, "winner": w, "conceder": c, "handball": int(hb),
                          "taker": t, "scored": None if sc is None else int(sc)})
-    return {"box": box, "pens": pens}
+    return {"box": box, "xg": {k: round(v, 3) for k, v in xg.items()}, "pens": pens}
 
 
 def parse_rosters(summ: dict) -> dict:

@@ -50,7 +50,7 @@ def walk_forward(matches, model_kwargs=None, warmup_days: int = 35, step_days: i
                     continue
                 pres_h = players.presence(m.home_id, m.kickoff) if players else None
                 pres_a = players.presence(m.away_id, m.kickoff) if players else None
-                pr = model.predict(m.league_id, m.home_id, m.away_id, m.referee, pres_h, pres_a)
+                pr = model.predict(m.league_id, m.home_id, m.away_id, m.referee, pres_h, pres_a, m.kickoff)
                 pb = model.league_prob(m.league_id)
                 rows.append((pr.prob, pb, 1 if (m.home_pens + m.away_pens) > 0 else 0, m))
                 if m.home_pen_goals is not None:

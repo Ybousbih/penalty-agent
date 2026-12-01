@@ -1,0 +1,71 @@
+name: Expérience coefficients
+
+on:
+  workflow_dispatch:
+    inputs:
+      date_from:
+        description: "Début de la période testée (AAAA-MM-JJ)"
+        default: "2026-11-01"
+      date_to:
+        description: "Fin de la période testée (AAAA-MM-JJ)"
+        default: "2026-11-30"
+      collecte:
+        description: "Mettre à jour les données avant"
+        type: boolean
+        default: true
+      enregistrer:
+        description: "Utiliser les meilleurs réglages trouvés pour l'agent quotidien"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: penalty-agent
+  cancel-in-progress: false
+
+jobs:
+  experience:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+      API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restaurer la base de données
+        uses: actions/cache/restore@v4
+        with:
+          path: data
+          key: penalty-db-${{ github.run_id }}
+          restore-keys: penalty-db-
+      - name: Collecte
+        if: ${{ inputs.collecte }}
+        run: python -m agent sync
+      - name: Expérience
+        run: |
+          mkdir -p reports
+          python -m agent experiment --from "${{ inputs.date_from }}" --to "${{ inputs.date_to }}" \
+            --out "reports/experience-${{ inputs.date_from }}_${{ inputs.date_to }}.md" \
+            ${{ inputs.enregistrer && '--save' || '' }}
+      - name: Sauvegarder la base de données
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data
+          key: penalty-db-${{ github.run_id }}
+      - name: Publier le rapport
+        if: always()
+        run: |
+          git config user.name "agent-penalty[bot]"
+          git config user.email "agent-penalty@users.noreply.github.com"
+          git add reports || true
+          git diff --cached --quiet || git commit -m "Expérience coefficients ${{ inputs.date_from }} → ${{ inputs.date_to }}"
+          git pull --rebase -q || true
+          git push || echo "Rien à publier"

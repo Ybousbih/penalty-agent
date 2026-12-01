@@ -345,10 +345,11 @@ def store_details(conn, fid: int, summ: dict, home_name: str, away_name: str):
     for side in ("home", "away"):
         t = st.get(side) or {}
         conn.execute(
-            "INSERT OR REPLACE INTO match_stats(fixture_id,side,box_shots,shots,corners,possession,crosses) "
-            "VALUES(?,?,?,?,?,?,?)",
+            "INSERT OR REPLACE INTO match_stats(fixture_id,side,box_shots,shots,corners,possession,crosses,xg) "
+            "VALUES(?,?,?,?,?,?,?,?)",
             (fid, side, (com["box"] or {}).get(side) if com["box"] else None,
-             t.get("shots"), t.get("corners"), t.get("possession"), t.get("crosses")))
+             t.get("shots"), t.get("corners"), t.get("possession"), t.get("crosses"),
+             (com["xg"] or {}).get(side) if com["xg"] else None))
     conn.execute("DELETE FROM pen_events WHERE fixture_id=?", (fid,))
     for p in com["pens"]:
         conn.execute("INSERT INTO pen_events VALUES(?,?,?,?,?,?,?,?)",
@@ -445,6 +446,9 @@ def migrate_new_columns(conn):
     # v3 : commentaire détaillé (surface, joueurs) et compositions -> relire les résumés
     n3 = conn.execute("UPDATE fixtures SET events_state=0 WHERE events_state=1 AND "
                       "id NOT IN (SELECT fixture_id FROM match_stats)").rowcount
+    # v4 : xG maison (commentaire) -> relire les résumés qui avaient un commentaire
+    n3 += conn.execute("UPDATE fixtures SET events_state=0 WHERE events_state=1 AND id IN "
+                       "(SELECT fixture_id FROM match_stats WHERE box_shots IS NOT NULL AND xg IS NULL)").rowcount
     if n or missing or n3:
         log.info("Migration : %d matchs avec penalty à relire, %d ligues à rescanner pour les scores, "
                  "%d résumés à relire pour les joueurs et la surface", n, len(missing), n3)

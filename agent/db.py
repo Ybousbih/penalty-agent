@@ -79,5 +79,8 @@ def connect(path: str) -> sqlite3.Connection:
     for c in ("home_pen_goals", "away_pen_goals", "home_goals", "away_goals"):
         if c not in cols:  # migration des bases existantes
             conn.execute(f"ALTER TABLE fixtures ADD COLUMN {c} INTEGER")
+    scols = {r[1] for r in conn.execute("PRAGMA table_info(match_stats)")}
+    if "xg" not in scols:
+        conn.execute("ALTER TABLE match_stats ADD COLUMN xg REAL")
     conn.commit()
     return conn

@@ -34,7 +34,9 @@ class GoalModel:
     def __init__(self, prev_season_weight: float = 0.5, team_prior: float = 12.0,
                  league_prior_matches: float = 60.0, iterations: int = 5,
                  min_factor: float = 0.3, max_factor: float = 3.0, shrink: float = 1.0,
-                 btts_a: float = 0.0, btts_b: float = 1.0):
+                 btts_a: float = 0.0, btts_b: float = 1.0, xg_gamma: float = 0.0,
+                 venue_mix: float = 0.0, half_life_days: float | None = None):
+        self.xg_gamma, self.venue_mix, self.half_life = xg_gamma, venue_mix, half_life_days
         self.btts_a, self.btts_b = btts_a, btts_b  # recalibration « les 2 marquent » (Platt)
         self.shrink = shrink  # <1 : rapproche les prévisions de la moyenne de la ligue
         self.prev_w = prev_season_weight
@@ -51,12 +53,17 @@ class GoalModel:
         cur = {}
         for m in ms:
             cur[m.league_id] = max(cur.get(m.league_id, -1), m.season)
+        from .model import _day, ratio_priors
+        ref_day = max((_day(m.kickoff) for m in ms), default=0)
         data = []
         for m in ms:
             c = cur[m.league_id]
             w = 1.0 if m.season == c else (self.prev_w if m.season == c - 1 else 0.0)
+            if w and self.half_life:
+                w *= 0.5 ** ((ref_day - _day(m.kickoff)) / self.half_life)
             if w > 0:
                 data.append((m, w))
+        pa_, pd_ = ratio_priors(data, "home_xg", "away_xg", self.xg_gamma) if self.xg_gamma else ({}, {})
         tw = sum(w for _, w in data) or 1.0
         g_rate = sum(w * (m.home_goals + m.away_goals) for m, w in data) / tw if data else 2.6
         g_share = (sum(w * m.home_goals for m, w in data) / (g_rate * tw)) if data and g_rate else 0.55
@@ -84,7 +91,7 @@ class GoalModel:
                 E[m.home_id] += w * mh / att.get(m.home_id, 1.0)
                 A[m.away_id] += w * m.away_goals
                 E[m.away_id] += w * ma / att.get(m.away_id, 1.0)
-            att = {t: self._clamp((A[t] + self.team_prior) / (E[t] + self.team_prior)) for t in E}
+            att = {t: self._clamp((A[t] + self.team_prior * pa_.get(t, 1.0)) / (E[t] + self.team_prior)) for t in E}
             C, E = defaultdict(float), defaultdict(float)
             for m, w in data:
                 mh, ma = mus(m)
@@ -92,8 +99,19 @@ class GoalModel:
                 E[m.away_id] += w * mh / dfn.get(m.away_id, 1.0)
                 C[m.home_id] += w * m.away_goals
                 E[m.home_id] += w * ma / dfn.get(m.home_id, 1.0)
-            dfn = {t: self._clamp((C[t] + self.team_prior) / (E[t] + self.team_prior)) for t in E}
+            dfn = {t: self._clamp((C[t] + self.team_prior * pd_.get(t, 1.0)) / (E[t] + self.team_prior)) for t in E}
         self.att, self.dfn = att, dfn
+        self.venue = {}
+        if self.venue_mix:
+            acc = defaultdict(lambda: [0.0, 0.0])
+            for m, w in data:
+                mh, ma = mus(m)
+                for key, obs, ex in (((m.home_id, "att_home"), m.home_goals, mh), ((m.away_id, "att_away"), m.away_goals, ma),
+                                     ((m.home_id, "def_home"), m.away_goals, ma), ((m.away_id, "def_away"), m.home_goals, mh)):
+                    acc[key][0] += w * obs
+                    acc[key][1] += w * ex
+            half = self.team_prior / 2
+            self.venue = {k: ((o + half) / (e + half)) ** self.venue_mix for k, (o, e) in acc.items()}
         return self
 
     def predict(self, league_id, home_id, away_id) -> GoalPrediction | None:
@@ -102,8 +120,11 @@ class GoalModel:
         b = self.base.get(league_id, self.g_rate)
         s = self.share.get(league_id, self.g_share)
         bh, ba = b * s, b * (1 - s)
-        lh = bh * (self.att.get(home_id, 1.0) * self.dfn.get(away_id, 1.0)) ** self.shrink
-        la = ba * (self.att.get(away_id, 1.0) * self.dfn.get(home_id, 1.0)) ** self.shrink
+        v = getattr(self, "venue", {}) or {}
+        fh = self.att.get(home_id, 1.0) * self.dfn.get(away_id, 1.0) * v.get((home_id, "att_home"), 1.0) * v.get((away_id, "def_away"), 1.0)
+        fa = self.att.get(away_id, 1.0) * self.dfn.get(home_id, 1.0) * v.get((away_id, "att_away"), 1.0) * v.get((home_id, "def_home"), 1.0)
+        lh = bh * fh ** self.shrink
+        la = ba * fa ** self.shrink
         ph, pa = 1 - math.exp(-lh), 1 - math.exp(-la)
         return GoalPrediction(lh, la, ph, pa, self.calibrate_btts(ph * pa),
                               self.calibrate_btts((1 - math.exp(-bh)) * (1 - math.exp(-ba))),

@@ -24,7 +24,7 @@ def load_matches(conn, league_ids) -> list[Match]:
     rows = conn.execute(
         f"""SELECT f.id,league_id,season,kickoff,home_id,away_id,referee,home_pens,away_pens,
                    home_pen_goals,away_pen_goals,home_goals,away_goals,
-                   sh.box_shots AS home_box, sa.box_shots AS away_box
+                   sh.box_shots AS home_box, sa.box_shots AS away_box, sh.xg AS home_xg, sa.xg AS away_xg
             FROM fixtures f
             LEFT JOIN match_stats sh ON sh.fixture_id=f.id AND sh.side='home'
             LEFT JOIN match_stats sa ON sa.fixture_id=f.id AND sa.side='away'
@@ -33,7 +33,8 @@ def load_matches(conn, league_ids) -> list[Match]:
     ).fetchall()
     return [Match(r["id"], r["league_id"], r["season"], r["kickoff"], r["home_id"], r["away_id"],
                   r["referee"], r["home_pens"], r["away_pens"], r["home_pen_goals"], r["away_pen_goals"],
-                  r["home_goals"], r["away_goals"], r["home_box"], r["away_box"]) for r in rows]
+                  r["home_goals"], r["away_goals"], r["home_box"], r["away_box"],
+                  r["home_xg"], r["away_xg"]) for r in rows]
 
 
 def upcoming(conn, league_ids, hours_ahead: float):
@@ -54,7 +55,7 @@ def predict_rows(model: PenaltyModel, rows, goal_model=None, players=None) -> li
     for r in rows:
         ph = players.presence(r["home_id"], r["kickoff"]) if players else None
         pa = players.presence(r["away_id"], r["kickoff"]) if players else None
-        p = model.predict(r["league_id"], r["home_id"], r["away_id"], r["referee"], ph, pa)
+        p = model.predict(r["league_id"], r["home_id"], r["away_id"], r["referee"], ph, pa, r["kickoff"])
         p.factors["players"] = player_notes(model, r, ph, pa)
         g = goal_model.predict(r["league_id"], r["home_id"], r["away_id"]) if goal_model else None
         out.append({"row": r, "pred": p, "goals": g})

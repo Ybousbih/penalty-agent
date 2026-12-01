@@ -375,6 +375,35 @@ def cmd_sync(args) -> int:
     return 0
 
 
+def cmd_experiment(args) -> int:
+    from .experiment import format_markdown, run_goals, run_penalty
+    cfg = load_config()
+    p = paths(cfg)
+    conn = connect(p["db"])
+    keys = league_keys(cfg)
+    matches = load_matches(conn, keys)
+    players = PlayerData.load(conn, keys)
+    until = _parse_day(args.date_from)
+    test_to = _parse_day(args.date_to) + timedelta(days=1, seconds=-1)
+    base = dict(cfg.get("model") or {})
+    for k in ("box_gamma", "player_kappa"):
+        base.pop(k, None)
+    log.info("Expérience penalties (%d matchs)…", len(matches))
+    pen = run_penalty(matches, base, players, until, test_to, tune_days=args.days, log=log.info)
+    log.info("Expérience buts…")
+    goals = run_goals(matches, dict(cfg.get("goal_model") or {}), until, test_to, tune_days=args.days, log=log.info)
+    md = format_markdown(pen, goals, f"{args.date_from} → {args.date_to}")
+    print(md)
+    step_summary(md)
+    if args.out:
+        os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
+        with open(args.out, "w", encoding="utf-8") as fh:
+            fh.write(md + "\n")
+    if args.save:
+        save_params(p["params"], params=pen["params"], goals=goals["params"])
+    return 0
+
+
 def cmd_status(args) -> int:
     api = make_api(load_config())
     print(f"Plan : {api.plan} · requêtes restantes aujourd'hui : {api.remaining_day}/{api.limit_day}")
@@ -411,11 +440,17 @@ def main(argv=None) -> int:
     b.add_argument("--top", type=int, default=25, help="nombre de meilleurs matchs listés")
     b.add_argument("--csv", help="fichier CSV de toutes les prédictions testées")
     b.add_argument("--no-telegram", action="store_true")
+    e = sub.add_parser("experiment", help="ce que chaque coefficient apporte")
+    e.add_argument("--from", dest="date_from", required=True)
+    e.add_argument("--to", dest="date_to", required=True)
+    e.add_argument("--days", type=int, default=56, help="échantillon de réglage avant la période (jours)")
+    e.add_argument("--out", help="fichier markdown du rapport")
+    e.add_argument("--save", action="store_true", help="enregistrer les réglages finaux")
     sub.add_parser("status")
     sub.add_parser("telegram-id")
     args = ap.parse_args(argv)
     return {"run": cmd_run, "backtest": cmd_backtest, "status": cmd_status,
-            "telegram-id": cmd_telegram_id, "sync": cmd_sync}[args.cmd](args)
+            "telegram-id": cmd_telegram_id, "sync": cmd_sync, "experiment": cmd_experiment}[args.cmd](args)
 
 
 if __name__ == "__main__":
