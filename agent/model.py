@@ -159,6 +159,7 @@ class PenaltyModel:
         month_tau: float = 0.0,          # mois de la rencontre (0 = ignoré ; sinon lissage)
         dominance_beta: float = 0.0,     # écart de niveau : un favori obtient plus de penalties
         xg_gamma: float = 0.0,           # poids des xG (pour / contre) comme point de départ des facteurs
+        dominance_cap: float | None = None,  # plafond de l'écart de niveau (sécurité pour les gros déséquilibres)
     ):
         self.prev_w = prev_season_weight
         self.team_prior = team_prior
@@ -172,6 +173,7 @@ class PenaltyModel:
         self.box_gamma, self.player_kappa, self.taker_prior = box_gamma, player_kappa, taker_prior
         self.half_life, self.continuity_eta, self.venue_mix = half_life_days, continuity_eta, venue_mix
         self.month_tau, self.dominance_beta, self.xg_gamma = month_tau, dominance_beta, xg_gamma
+        self.dominance_cap = dominance_cap
         self.players = None
         self.gm = None
         self.fitted = False
@@ -192,6 +194,10 @@ class PenaltyModel:
             out.append(w)
         self.current_season = cur
         return out
+
+    def _cap(self, d: float) -> float:
+        c = self.dominance_cap
+        return max(-c, min(c, d)) if c else d
 
     def _clamp(self, x):
         return min(self.max_f, max(self.min_f, x))
@@ -234,7 +240,7 @@ class PenaltyModel:
             for i, (m, _) in enumerate(data):
                 g = self.gm.predict(m.league_id, m.home_id, m.away_id)
                 if g and g.lam_home > 0 and g.lam_away > 0:
-                    dom[i] = math.log(g.lam_home / g.lam_away)
+                    dom[i] = self._cap(math.log(g.lam_home / g.lam_away))
         self.n_matches = len(data)
         tot_w = sum(wi for _, wi in data) or 1.0
         tot_p = sum(wi * (m.home_pens + m.away_pens) for m, wi in data)
@@ -437,7 +443,7 @@ class PenaltyModel:
         if self.dominance_beta and self.gm is not None:
             g = self.gm.predict(league_id, home_id, away_id)
             if g and g.lam_home > 0 and g.lam_away > 0:
-                d = math.log(g.lam_home / g.lam_away)
+                d = self._cap(math.log(g.lam_home / g.lam_away))
                 mu_h *= math.exp(self.dominance_beta * d / 2)
                 mu_a *= math.exp(-self.dominance_beta * d / 2)
         if self.month_f and kickoff:

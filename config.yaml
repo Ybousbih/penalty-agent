@@ -30,6 +30,7 @@ model:
   box_gamma: 1.0          # présence dans la surface (tirs dans la surface pour / contre)
   venue_mix: 0.5          # domicile / extérieur : facteurs à moitié séparés selon le lieu
   dominance_beta: 1.5     # écart de niveau : le favori obtient plus de penalties, l'outsider moins
+  dominance_cap: 1.2      # sécurité : l'effet est plafonné pour les très gros déséquilibres (×2,5 max)
   continuity_eta: 0.0     # effectif (changements d'une saison à l'autre) : testé, sans gain -> désactivé
   month_tau: 0.0          # mois de la rencontre : testé, sans gain -> désactivé
   xg_gamma: 0.0           # xG : testé, n'apporte rien de plus que la surface -> désactivé
