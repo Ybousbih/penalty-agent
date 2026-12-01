@@ -84,3 +84,17 @@ def test_backtest_new_markets():
     print({k: round(v["skill"], 3) for k, v in ex.items()})
     assert set(ex) == {"team_pen_goal", "team_scores", "btts"}
     assert ex["btts"]["skill"] > 0 and ex["team_scores"]["skill"] > 0
+
+
+def test_platt_recalibration():
+    import random
+    from agent.goals import GoalModel, fit_platt
+    rng = random.Random(1)
+    pairs = []
+    for _ in range(4000):  # modèle trop sûr de lui : vraie proba = 0.5 + 0.5*(p-0.5)
+        p = rng.uniform(0.3, 0.8)
+        pairs.append((p, int(rng.random() < 0.5 + 0.5 * (p - 0.5))))
+    a, b = fit_platt(pairs)
+    assert 0.3 < b < 0.75
+    gm = GoalModel(btts_a=a, btts_b=b)
+    assert abs(gm.calibrate_btts(0.75) - 0.625) < 0.04

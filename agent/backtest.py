@@ -184,6 +184,7 @@ def tune_goals(matches, test_days: int = 120, step_days: int = 14, until: dateti
     best = None
     for tp, sh in itertools.product(GOAL_GRID["team_prior"], GOAL_GRID["shrink"]):
         loss = n = 0
+        pairs = []
         d, i0 = start, 0
         while d <= end:
             nxt = d + timedelta(days=step_days)
@@ -196,13 +197,18 @@ def tune_goals(matches, test_days: int = 120, step_days: int = 14, until: dateti
                     g = gm.predict(m.league_id, m.home_id, m.away_id)
                     if g is None:
                         continue
-                    loss += ll(g.prob_btts, int(m.home_goals > 0 and m.away_goals > 0))
+                    yb = int(m.home_goals > 0 and m.away_goals > 0)
+                    loss += ll(g.prob_btts, yb)
+                    pairs.append((g.prob_btts, yb))
                     loss += ll(g.prob_home_scores, int(m.home_goals > 0)) + ll(g.prob_away_scores, int(m.away_goals > 0))
                     n += 1
             d = nxt
         if n and (best is None or loss / n < best[1]):
-            best = ({"team_prior": tp, "shrink": sh}, loss / n)
-    return {"ok": True, "params": best[0], "loss": best[1]}
+            best = ({"team_prior": tp, "shrink": sh}, loss / n, pairs)
+    from .goals import fit_platt
+    a, b = fit_platt(best[2])
+    params = dict(best[0], btts_a=round(a, 4), btts_b=round(b, 4))
+    return {"ok": True, "params": params, "loss": best[1]}
 
 
 def format_extra(res: dict) -> str:

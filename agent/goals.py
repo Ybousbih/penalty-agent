@@ -33,7 +33,9 @@ def _poisson_cdf(k: int, lam: float) -> float:
 class GoalModel:
     def __init__(self, prev_season_weight: float = 0.5, team_prior: float = 12.0,
                  league_prior_matches: float = 60.0, iterations: int = 5,
-                 min_factor: float = 0.3, max_factor: float = 3.0, shrink: float = 1.0):
+                 min_factor: float = 0.3, max_factor: float = 3.0, shrink: float = 1.0,
+                 btts_a: float = 0.0, btts_b: float = 1.0):
+        self.btts_a, self.btts_b = btts_a, btts_b  # recalibration « les 2 marquent » (Platt)
         self.shrink = shrink  # <1 : rapproche les prévisions de la moyenne de la ligue
         self.prev_w = prev_season_weight
         self.team_prior = team_prior
@@ -103,5 +105,39 @@ class GoalModel:
         lh = bh * (self.att.get(home_id, 1.0) * self.dfn.get(away_id, 1.0)) ** self.shrink
         la = ba * (self.att.get(away_id, 1.0) * self.dfn.get(home_id, 1.0)) ** self.shrink
         ph, pa = 1 - math.exp(-lh), 1 - math.exp(-la)
-        return GoalPrediction(lh, la, ph, pa, ph * pa, (1 - math.exp(-bh)) * (1 - math.exp(-ba)),
+        return GoalPrediction(lh, la, ph, pa, self.calibrate_btts(ph * pa),
+                              self.calibrate_btts((1 - math.exp(-bh)) * (1 - math.exp(-ba))),
                               1 - _poisson_cdf(2, lh + la))
+
+    def calibrate_btts(self, p: float) -> float:
+        if self.btts_a == 0.0 and self.btts_b == 1.0:
+            return p
+        p = min(max(p, 1e-4), 1 - 1e-4)
+        z = self.btts_a + self.btts_b * math.log(p / (1 - p))
+        return 1 / (1 + math.exp(-z))
+
+
+def fit_platt(pairs, iters: int = 50) -> tuple[float, float]:
+    """Régression logistique y ~ a + b·logit(p) (méthode de Newton)."""
+    a, b = 0.0, 1.0
+    xs = [math.log(min(max(p, 1e-4), 1 - 1e-4) / (1 - min(max(p, 1e-4), 1 - 1e-4))) for p, _ in pairs]
+    ys = [y for _, y in pairs]
+    for _ in range(iters):
+        ga = gb = haa = hab = hbb = 0.0
+        for x, y in zip(xs, ys):
+            q = 1 / (1 + math.exp(-(a + b * x)))
+            ga += q - y
+            gb += (q - y) * x
+            w = q * (1 - q)
+            haa += w
+            hab += w * x
+            hbb += w * x * x
+        det = haa * hbb - hab * hab
+        if abs(det) < 1e-12:
+            break
+        da = (hbb * ga - hab * gb) / det
+        db = (haa * gb - hab * ga) / det
+        a, b = a - da, b - db
+        if abs(da) < 1e-8 and abs(db) < 1e-8:
+            break
+    return a, b
