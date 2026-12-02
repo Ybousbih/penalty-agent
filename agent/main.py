@@ -82,6 +82,18 @@ def sync(cfg, conn) -> dict:
 
 SUBS_PATH = os.path.join(ROOT, "abonnes", "abonnes.json")
 LAST_MSG = os.path.join(ROOT, "reports", "dernier-message.txt")
+SENT_MARK = os.path.join(ROOT, "reports", "dernier-envoi.txt")
+
+
+def already_sent_today(tz) -> bool:
+    """Évite d'envoyer deux fois les pronostics le même jour (lancements en double)."""
+    if os.environ.get("FORCE_SEND") == "1":
+        return False
+    try:
+        with open(SENT_MARK, encoding="utf-8") as fh:
+            return fh.read().strip() == datetime.now(tz).strftime("%Y-%m-%d")
+    except OSError:
+        return False
 
 
 def read_last_message():
@@ -210,7 +222,9 @@ def cmd_run(args) -> int:
         os.makedirs(os.path.dirname(LAST_MSG), exist_ok=True)
         with open(LAST_MSG, "w", encoding="utf-8") as fh:
             fh.write(text)
-    if not args.no_telegram:
+    if not args.no_telegram and preds and already_sent_today(tz):
+        log.info("Pronostics déjà envoyés aujourd'hui : pas de second envoi.")
+    elif not args.no_telegram:
         token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
         if token:
             from .subscribers import Subscribers
@@ -219,6 +233,9 @@ def cmd_run(args) -> int:
             subs.save()
             log.info("Abonnés : %d (+%d / -%d)", len(subs.chat_ids), st["new"], st["left"])
         broadcast(text)
+        if preds and token:
+            with open(SENT_MARK, "w", encoding="utf-8") as fh:
+                fh.write(datetime.now(tz).strftime("%Y-%m-%d"))
     return 0
 
 
