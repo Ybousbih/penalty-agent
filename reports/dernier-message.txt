@@ -1,7 +1,15 @@
-⚽ <b>Agent Penalty</b> — jeu. 03/12 09:10
-33 matchs à venir analysés · 4 ≥ 35 % · base : 17328 matchs terminés
+⚽ <b>Agent Penalty</b> — ven. 04/12 16:19
+109 matchs à venir analysés · 7 ≥ 35 % · base : 17336 matchs terminés
 
-1. <b>Bayern Munich – SC Paderborn 07</b>
+1. <b>Sporting CP – Maritimo</b>
+   Portuguese Primeira Liga · ven. 21:15
+   🎯 <b>45 %</b> · cote juste <b>2.20</b> · moy. ligue 26 %
+   ⚽ Pen. marqué : Sporting CP 38 % · Maritimo 4 %
+   🥅 Les 2 marquent 58 % · dom. marque 87 % · ext. marque 64 %
+   Sporting CP obtient ×1.23 · Sporting CP concède ×0.85 · arbitre pas encore désigné
+   👤 Sporting CP : tireur Suarez 8/8, obtient Araujo (2) | Maritimo : face à Quaresma qui concède (2)
+
+2. <b>Bayern Munich – SC Paderborn 07</b>
    German Bundesliga · ven. 20:30
    🎯 <b>45 %</b> · cote juste <b>2.23</b> · moy. ligue 23 %
    ⚽ Pen. marqué : Bayern Munich 38 % · SC Paderborn 07 3 %
@@ -9,34 +17,53 @@
    Bayern Munich concède ×0.73 · Bayern Munich obtient ×1.24 · SC Paderborn 07 concède ×1.11 · arbitre pas encore désigné
    👤 Bayern Munich : tireur Kane 6/6
 
-2. <b>Al Ahli – Al Faisaly</b>
-   Saudi Pro League · ven. 16:15
-   🎯 <b>44 %</b> · cote juste <b>2.25</b> · moy. ligue 31 %
-   ⚽ Pen. marqué : Al Ahli 33 % · Al Faisaly 7 %
-   🥅 Les 2 marquent 63 % · dom. marque 89 % · ext. marque 72 %
-   Al Ahli obtient ×1.16 · arbitre pas encore désigné
+3. <b>Barcelona – Celta Vigo</b>
+   Spanish LALIGA · sam. 21:00
+   🎯 <b>45 %</b> · cote juste <b>2.24</b> · moy. ligue 25 %
+   ⚽ Pen. marqué : Barcelona 37 % · Celta Vigo 3 %
+   🥅 Les 2 marquent 59 % · dom. marque 91 % · ext. marque 63 %
+   Barcelona concède ×0.71 · Barcelona obtient ×1.38 · Celta Vigo obtient ×0.83 · arbitre pas encore désigné
+   👤 Barcelona : tireur Raphinha 5/5, obtient Yamal (3), face à Rodriguez qui concède (2)
 
-3. <b>Al Hilal – Al Diriyah</b>
-   Saudi Pro League · jeu. 18:30
-   🎯 <b>43 %</b> · cote juste <b>2.34</b> · moy. ligue 31 %
-   ⚽ Pen. marqué : Al Hilal 29 % · Al Diriyah 6 %
-   🥅 Les 2 marquent 58 % · dom. marque 86 % · ext. marque 63 %
-   arbitre pas encore désigné
+4. <b>Lens – Le Havre AC</b>
+   French Ligue 1 · sam. 20:45
+   🎯 <b>40 %</b> · cote juste <b>2.53</b> · moy. ligue 28 %
+   ⚽ Pen. marqué : Lens 29 % · Le Havre AC 7 %
+   🥅 Les 2 marquent 62 % · dom. marque 87 % · ext. marque 72 %
+   Lens obtient ×1.19 · arbitre pas encore désigné
+   👤 Lens : tireur Thauvin 3/3
 
-4. <b>Neom SC – Al Kholood</b>
-   Saudi Pro League · ven. 13:40
-   🎯 <b>36 %</b> · cote juste <b>2.81</b> · moy. ligue 31 %
-   ⚽ Pen. marqué : Neom SC 22 % · Al Kholood 8 %
-   🥅 Les 2 marquent 59 % · dom. marque 82 % · ext. marque 70 %
-   arbitre pas encore désigné
+5. <b>Cruz Azul – Toluca</b>
+   Mexican Liga BBVA MX · dim. 04:00
+   🎯 <b>38 %</b> · cote juste <b>2.63</b> · moy. ligue 35 %
+   ⚽ Pen. marqué : Cruz Azul 20 % · Toluca 16 %
+   🥅 Les 2 marquent 64 % · dom. marque 83 % · ext. marque 78 %
+   Toluca obtient ×1.19 · Cruz Azul obtient ×1.11 · arbitre pas encore désigné
+   👤 Cruz Azul : tireur Montano 4/4, obtient Fernandez (2) | Toluca : tireur Helinho 3/3, obtient Paulinho (3), face à Ditta qui concède (2)
+
+6. <b>C.D. Nacional – Benfica</b>
+   Portuguese Primeira Liga · sam. 16:30
+   🎯 <b>38 %</b> · cote juste <b>2.66</b> · moy. ligue 26 %
+   ⚽ Pen. marqué : C.D. Nacional 6 % · Benfica 29 %
+   🥅 Les 2 marquent 59 % · dom. marque 67 % · ext. marque 85 %
+   Benfica obtient ×1.41 · Benfica concède ×0.78 · C.D. Nacional concède ×1.15 · arbitre pas encore désigné
+   👤 Benfica : tireur Pavlidis 6/6, face à Vitor qui concède (2)
+
+7. <b>AS Monaco – Angers</b>
+   French Ligue 1 · sam. 20:45
+   🎯 <b>37 %</b> · cote juste <b>2.68</b> · moy. ligue 28 %
+   ⚽ Pen. marqué : AS Monaco 27 % · Angers 5 %
+   🥅 Les 2 marquent 58 % · dom. marque 88 % · ext. marque 63 %
+   Angers obtient ×0.84 · Angers concède ×1.17 · arbitre pas encore désigné
+   👤 AS Monaco : tireur Balogun 2/2
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
 • <b>Bayern Munich</b> 38 % · cote juste 2.62 — Bayern Munich – SC Paderborn 07 (ven. 20:30)
-• <b>Al Ahli</b> 33 % · cote juste 3.04 — Al Ahli – Al Faisaly (ven. 16:15)
-• <b>Al Hilal</b> 29 % · cote juste 3.42 — Al Hilal – Al Diriyah (jeu. 18:30)
-• <b>Neom SC</b> 22 % · cote juste 4.56 — Neom SC – Al Kholood (ven. 13:40)
-• <b>Al Shabab</b> 18 % · cote juste 5.42 — Al Shabab – Al Ettifaq (jeu. 15:40)
+• <b>Sporting CP</b> 38 % · cote juste 2.63 — Sporting CP – Maritimo (ven. 21:15)
+• <b>Barcelona</b> 37 % · cote juste 2.68 — Barcelona – Celta Vigo (sam. 21:00)
+• <b>Benfica</b> 29 % · cote juste 3.47 — C.D. Nacional – Benfica (sam. 16:30)
+• <b>Lens</b> 29 % · cote juste 3.48 — Lens – Le Havre AC (sam. 20:45)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
-📊 Bilan 30 j : 3 picks, penalty dans 33 % (prévu 42 %) → rentable si cote moy. > 3.00
-🔄 Collecte : 429 requêtes
+📊 Bilan 30 j : 5 picks, penalty dans 40 % (prévu 41 %) → rentable si cote moy. > 2.50
+🔄 Collecte : 390 requêtes
