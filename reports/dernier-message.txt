@@ -1,60 +1,20 @@
-⚽ <b>Agent Penalty</b> — sam. 05/12 16:55
-105 matchs à venir analysés · 6 ≥ 35 % · base : 17384 matchs terminés
+⚽ <b>Agent Penalty</b> — dim. 06/12 16:58
+46 matchs à venir analysés · 1 ≥ 35 % · base : 17477 matchs terminés
 
-1. <b>Barcelona – Celta Vigo</b>
-   Spanish LALIGA · sam. 21:00
-   🎯 <b>45 %</b> · cote juste <b>2.21</b> · moy. ligue 26 %
-   ⚽ Pen. marqué : Barcelona 38 % · Celta Vigo 3 %
-   🥅 Les 2 marquent 59 % · dom. marque 91 % · ext. marque 63 %
-   Barcelona concède ×0.70 · Barcelona obtient ×1.38 · Celta Vigo obtient ×0.83 · arbitre pas encore désigné
-   👤 Barcelona : tireur Raphinha 5/5, obtient Yamal (3), face à Rodriguez qui concède (2)
-
-2. <b>PAOK – Volos NFC</b>
+1. <b>PAOK – Volos NFC</b>
    Greek Super League · dim. 18:30
-   🎯 <b>40 %</b> · cote juste <b>2.52</b> · moy. ligue 26 %
+   🎯 <b>40 %</b> · cote juste <b>2.51</b> · moy. ligue 27 %
    ⚽ Pen. marqué : PAOK 28 % · Volos NFC 5 %
-   🥅 Les 2 marquent 56 % · dom. marque 88 % · ext. marque 57 %
+   🥅 Les 2 marquent 56 % · dom. marque 88 % · ext. marque 58 %
    arbitre pas encore désigné
 
-3. <b>Panathinaikos – Aris</b>
-   Greek Super League · dim. 16:30
-   🎯 <b>40 %</b> · cote juste <b>2.52</b> · moy. ligue 26 %
-   ⚽ Pen. marqué : Panathinaikos 29 % · Aris 5 %
-   🥅 Les 2 marquent 56 % · dom. marque 87 % · ext. marque 59 %
-   Panathinaikos obtient ×1.21 · Panathinaikos concède ×0.87 · arbitre pas encore désigné
-   👤 Panathinaikos : tireur Dessers 2/2, obtient Dessers (3)
-
-4. <b>Lens – Le Havre AC</b>
-   French Ligue 1 · sam. 20:45
-   🎯 <b>39 %</b> · cote juste <b>2.54</b> · moy. ligue 28 %
-   ⚽ Pen. marqué : Lens 29 % · Le Havre AC 7 %
-   🥅 Les 2 marquent 62 % · dom. marque 87 % · ext. marque 72 %
-   Lens obtient ×1.19 · arbitre pas encore désigné
-   👤 Lens : tireur Thauvin 3/3
-
-5. <b>Cruz Azul – Toluca</b>
-   Mexican Liga BBVA MX · dim. 04:00
-   🎯 <b>38 %</b> · cote juste <b>2.63</b> · moy. ligue 35 %
-   ⚽ Pen. marqué : Cruz Azul 20 % · Toluca 16 %
-   🥅 Les 2 marquent 64 % · dom. marque 83 % · ext. marque 78 %
-   Toluca obtient ×1.19 · Cruz Azul obtient ×1.11 · arbitre pas encore désigné
-   👤 Cruz Azul : tireur Montano 4/4, obtient Fernandez (2) | Toluca : tireur Helinho 3/3, obtient Paulinho (3), face à Ditta qui concède (2)
-
-6. <b>AS Monaco – Angers</b>
-   French Ligue 1 · sam. 20:45
-   🎯 <b>37 %</b> · cote juste <b>2.69</b> · moy. ligue 28 %
-   ⚽ Pen. marqué : AS Monaco 27 % · Angers 5 %
-   🥅 Les 2 marquent 58 % · dom. marque 88 % · ext. marque 63 %
-   Angers obtient ×0.84 · Angers concède ×1.17 · arbitre pas encore désigné
-   👤 AS Monaco : tireur Balogun 2/2
-
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>Barcelona</b> 38 % · cote juste 2.64 — Barcelona – Celta Vigo (sam. 21:00)
-• <b>Panathinaikos</b> 29 % · cote juste 3.41 — Panathinaikos – Aris (dim. 16:30)
-• <b>Lens</b> 29 % · cote juste 3.50 — Lens – Le Havre AC (sam. 20:45)
-• <b>PAOK</b> 28 % · cote juste 3.57 — PAOK – Volos NFC (dim. 18:30)
-• <b>AS Monaco</b> 27 % · cote juste 3.69 — AS Monaco – Angers (sam. 20:45)
+• <b>PAOK</b> 28 % · cote juste 3.54 — PAOK – Volos NFC (dim. 18:30)
+• <b>Vancouver Whitecaps</b> 26 % · cote juste 3.84 — Vancouver Whitecaps – San Jose Earthquakes (lun. 00:30)
+• <b>Trabzonspor</b> 23 % · cote juste 4.42 — Trabzonspor – Çorum FK (dim. 17:00)
+• <b>Tromso</b> 22 % · cote juste 4.59 — Tromso – IK Start (dim. 17:00)
+• <b>AC Milan</b> 21 % · cote juste 4.74 — AC Milan – Parma (dim. 20:45)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
-📊 Bilan 30 j : 8 picks, penalty dans 50 % (prévu 43 %) → rentable si cote moy. > 2.00
-🔄 Collecte : 401 requêtes
+📊 Bilan 30 j : 13 picks, penalty dans 31 % (prévu 41 %) → rentable si cote moy. > 3.25
+🔄 Collecte : 434 requêtes
