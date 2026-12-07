@@ -1,0 +1,25 @@
+date;heure;ligue;domicile;exterieur;arbitre;proba_penalty_%;cote_juste;proba_pen_domicile_%;proba_pen_exterieur_%;moyenne_ligue_%;facteur_arbitre;dom_obtient;dom_concede;ext_obtient;ext_concede;peu_de_donnees;proba_dom_marque_sur_penalty_%;proba_ext_marque_sur_penalty_%;proba_dom_marque_%;proba_ext_marque_%;proba_les_2_marquent_%;cote_juste_les_2_marquent
+08/12/2026;21:00;UEFA Champions League;Bayern Munich;Slavia Prague;;49.0;2.04;47.0;3.9;24.4;1.00;1.22;0.74;1.04;1.02;oui;38.4;2.9;93.9;65.0;61.3;1.63
+08/12/2026;18:45;UEFA Champions League;Villarreal;Sabah FK;;39.0;2.56;35.3;5.7;24.4;1.00;0.99;0.98;0.80;1.42;oui;29.4;4.3;89.6;74.3;64.6;1.55
+08/12/2026;21:00;UEFA Champions League;Napoli;Club Brugge;;30.3;3.30;22.6;10.0;24.4;1.00;1.10;0.92;1.05;1.23;;18.4;8.1;82.7;82.7;65.6;1.52
+08/12/2026;21:00;UEFA Champions League;Barcelona;Manchester City;;30.0;3.34;25.4;6.2;24.4;1.00;1.37;0.70;1.24;0.77;;21.9;5.0;94.6;79.3;69.7;1.43
+08/12/2026;21:00;UEFA Champions League;Manchester United;RB Leipzig;;28.3;3.53;18.7;11.9;24.4;1.00;1.15;1.02;1.22;0.92;;16.0;9.6;87.1;86.9;70.1;1.43
+08/12/2026;21:00;UEFA Champions League;AS Roma;Sporting CP;;25.9;3.86;19.1;8.4;24.4;1.00;1.20;0.83;1.19;0.83;;16.4;7.4;89.3;78.2;66.5;1.50
+08/12/2026;18:45;UEFA Champions League;Viking FK;Feyenoord Rotterdam;;25.4;3.94;17.2;9.9;24.4;1.00;0.93;1.20;1.19;0.78;;12.5;7.9;91.4;77.8;67.2;1.49
+07/12/2026;21:15;Portuguese Primeira Liga;Alverca;Moreirense;Anzhony Rodrigues;25.2;3.98;18.3;8.4;26.2;1.00;0.88;1.01;0.73;1.22;;14.7;6.4;76.6;69.5;56.9;1.76
+08/12/2026;21:00;UEFA Champions League;AEK Athens;Galatasaray;;24.2;4.13;18.9;6.5;24.4;1.00;0.96;0.96;0.83;1.01;;14.9;5.3;87.2;79.5;66.2;1.51
+08/12/2026;17:15;Italian Serie B;Ascoli;Juve Stabia;;24.1;4.15;19.1;6.2;19.8;1.00;1.06;1.00;1.02;0.98;;14.8;4.6;79.9;64.3;55.9;1.79
+08/12/2026;21:00;English League Championship;Birmingham City;Watford;;23.6;4.23;19.8;4.8;18.0;1.00;1.05;1.00;0.86;1.11;;15.8;3.7;83.0;58.8;54.5;1.84
+08/12/2026;20:45;English League Championship;West Bromwich Albion;Cardiff City;;23.4;4.28;17.1;7.6;18.0;1.00;1.09;0.90;1.12;1.23;;13.4;6.3;84.5;69.8;60.2;1.66
+08/12/2026;21:00;UEFA Champions League;Aston Villa;Paris Saint-Germain;;23.2;4.32;11.9;12.8;24.4;1.00;1.03;0.95;1.27;0.78;;9.5;10.4;82.4;85.8;67.0;1.49
+08/12/2026;12:30;Italian Serie B;Benevento;Padova;;22.6;4.42;18.0;5.7;19.8;1.00;1.01;0.98;0.97;0.98;;14.3;4.5;79.5;64.4;55.8;1.79
+08/12/2026;18:45;Dutch Keuken Kampioen Divisie;VVV-Venlo;RKC Waalwijk;;22.5;4.45;12.6;11.3;23.2;1.00;0.97;1.02;0.97;0.98;;10.3;9.0;85.1;78.8;64.8;1.54
+08/12/2026;15:00;Italian Serie B;Carrarese;Pisa;;21.2;4.72;16.9;5.1;19.8;1.00;0.96;1.00;0.85;1.00;;13.2;4.0;76.8;65.0;55.1;1.81
+08/12/2026;15:00;Italian Serie B;Vicenza;Mantova;;20.1;4.97;13.0;8.1;19.8;1.00;0.96;1.05;1.02;0.99;;10.0;5.9;76.2;75.0;59.1;1.69
+08/12/2026;20:45;English League Championship;Swansea City;Bolton Wanderers;;19.3;5.18;12.1;8.2;18.0;1.00;0.89;1.08;1.11;1.05;;10.1;6.6;84.4;72.5;61.4;1.63
+08/12/2026;21:00;English League Championship;West Ham United;Middlesbrough;;18.8;5.32;10.1;9.7;18.0;1.00;1.16;0.98;1.24;0.79;;8.0;7.7;80.8;74.8;61.0;1.64
+08/12/2026;20:45;English League Championship;Millwall;Sheffield United;;18.5;5.41;12.4;7.0;18.0;1.00;1.08;0.94;0.99;0.97;;9.8;5.4;76.5;73.2;58.5;1.71
+08/12/2026;19:30;Italian Serie B;Sampdoria;Modena;;18.1;5.51;10.5;8.5;19.8;1.00;0.99;0.96;0.96;0.98;;7.7;6.5;69.1;74.2;55.8;1.79
+08/12/2026;20:45;English League Championship;Blackburn Rovers;Norwich City;;16.8;5.95;8.2;9.4;18.0;1.00;0.90;1.11;1.03;0.88;;6.7;7.4;77.0;75.7;59.8;1.67
+08/12/2026;20:45;English League Championship;Wrexham;Charlton Athletic;;16.8;5.97;12.4;5.0;18.0;1.00;0.83;0.93;0.88;1.06;;9.5;3.8;77.4;63.2;54.6;1.83
+08/12/2026;20:45;English League Championship;Queens Park Rangers;Wolverhampton Wanderers;;15.7;6.37;10.1;6.2;18.0;1.00;1.01;0.82;1.11;0.82;;8.2;4.9;76.3;70.8;57.4;1.74
