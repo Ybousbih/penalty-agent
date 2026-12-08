@@ -1,28 +1,21 @@
-⚽ <b>Agent Penalty</b> — lun. 07/12 21:10
-24 matchs à venir analysés · 2 ≥ 35 % · base : 17525 matchs terminés
+⚽ <b>Agent Penalty</b> — mar. 08/12 20:01
+37 matchs à venir analysés · 1 ≥ 35 % · base : 17538 matchs terminés
 
 1. <b>Bayern Munich – Slavia Prague</b>
    UEFA Champions League · mar. 21:00
-   🎯 <b>49 %</b> · cote juste <b>2.04</b> · moy. ligue 24 % ⚠️ peu de données
-   ⚽ Pen. marqué : Bayern Munich 38 % · Slavia Prague 3 %
-   🥅 Les 2 marquent 61 % · dom. marque 94 % · ext. marque 65 %
-   Bayern Munich concède ×0.74 · Bayern Munich obtient ×1.22 · arbitre pas encore désigné
-
-2. <b>Villarreal – Sabah FK</b>
-   UEFA Champions League · mar. 18:45
-   🎯 <b>39 %</b> · cote juste <b>2.56</b> · moy. ligue 24 % ⚠️ peu de données
-   ⚽ Pen. marqué : Villarreal 29 % · Sabah FK 4 %
-   🥅 Les 2 marquent 65 % · dom. marque 90 % · ext. marque 74 %
-   Sabah FK concède ×1.42 · Sabah FK obtient ×0.80 · arbitre pas encore désigné
-   👤 Villarreal : tireur Mikautadze 2/2
+   🎯 <b>44 %</b> · cote juste <b>2.28</b> · moy. ligue 26 % ⚠️ peu de données
+   ⚽ Pen. marqué : Bayern Munich 33 % · Slavia Prague 4 %
+   🥅 Les 2 marquent 61 % · dom. marque 93 % · ext. marque 67 %
+   Bayern Munich concède ×0.74 · Bayern Munich obtient ×1.33 · 👨‍⚖️ Goga Kikacheishvili ×0.99 (1 pen. en 4 m.)
+   👤 Bayern Munich : obtient Olise (2)
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>Bayern Munich</b> 38 % · cote juste 2.61 — Bayern Munich – Slavia Prague (mar. 21:00)
-• <b>Villarreal</b> 29 % · cote juste 3.40 — Villarreal – Sabah FK (mar. 18:45)
-• <b>Barcelona</b> 22 % · cote juste 4.57 — Barcelona – Manchester City (mar. 21:00)
-• <b>Napoli</b> 18 % · cote juste 5.44 — Napoli – Club Brugge (mar. 21:00)
-• <b>AS Roma</b> 16 % · cote juste 6.11 — AS Roma – Sporting CP (mar. 21:00)
+• <b>Bayern Munich</b> 33 % · cote juste 3.02 — Bayern Munich – Slavia Prague (mar. 21:00)
+• <b>Barcelona</b> 21 % · cote juste 4.71 — Barcelona – Manchester City (mar. 21:00)
+• <b>PSV Eindhoven</b> 19 % · cote juste 5.23 — PSV Eindhoven – Atlético Madrid (mer. 21:00)
+• <b>Napoli</b> 19 % · cote juste 5.23 — Napoli – Club Brugge (mar. 21:00)
+• <b>Southampton</b> 17 % · cote juste 5.84 — Southampton – Burnley (mer. 21:00)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 15 picks, penalty dans 40 % (prévu 41 %) → rentable si cote moy. > 2.50
-🔄 Collecte : 393 requêtes
+🔄 Collecte : 376 requêtes
