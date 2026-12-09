@@ -1,12 +1,12 @@
-⚽ <b>Agent Penalty</b> — mer. 09/12 20:03
-55 matchs à venir analysés · 2 ≥ 35 % · base : 17557 matchs terminés
+⚽ <b>Agent Penalty</b> — mer. 09/12 22:40
+42 matchs à venir analysés · 2 ≥ 35 % · base : 17566 matchs terminés
 
 1. <b>Benfica – OFI Crete</b>
    UEFA Europa League · jeu. 21:00
    🎯 <b>51 %</b> · cote juste <b>1.96</b> · moy. ligue 25 %
    ⚽ Pen. marqué : Benfica 45 % · OFI Crete 3 %
    🥅 Les 2 marquent 55 % · dom. marque 93 % · ext. marque 55 %
-   Benfica obtient ×1.50 · OFI Crete obtient ×0.68 · Benfica concède ×0.74 · arbitre pas encore désigné
+   Benfica obtient ×1.51 · OFI Crete obtient ×0.68 · Benfica concède ×0.74 · arbitre pas encore désigné
    👤 Benfica : tireur Pavlidis 8/8
 
 2. <b>Heart of Midlothian – Borac Banja Luka</b>
@@ -18,11 +18,11 @@
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
 • <b>Benfica</b> 45 % · cote juste 2.24 — Benfica – OFI Crete (jeu. 21:00)
-• <b>Heart of Midlothian</b> 29 % · cote juste 3.49 — Heart of Midlothian – Borac Banja Luka (jeu. 21:00)
+• <b>Heart of Midlothian</b> 29 % · cote juste 3.50 — Heart of Midlothian – Borac Banja Luka (jeu. 21:00)
 • <b>AZ Alkmaar</b> 25 % · cote juste 4.07 — AZ Alkmaar – SK Sturm Graz (jeu. 18:45)
 • <b>Mjällby AIF</b> 23 % · cote juste 4.39 — Mjällby AIF – Pafos (jeu. 21:00)
-• <b>Trabzonspor</b> 22 % · cote juste 4.47 — Trabzonspor – Jablonec (jeu. 18:45)
+• <b>Trabzonspor</b> 22 % · cote juste 4.48 — Trabzonspor – Jablonec (jeu. 18:45)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 17 picks, penalty dans 35 % (prévu 41 %) → rentable si cote moy. > 2.83
-🔄 Collecte : 410 requêtes
+🔄 Collecte : 381 requêtes
