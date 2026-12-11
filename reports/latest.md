@@ -1,9 +1,10 @@
-# Matchs à fort potentiel penalty — 2026-12-11
+# Matchs à fort potentiel penalty — 2026-12-12
 
 | Match | Ligue | Coup d'envoi | Penalty | Cote juste | Pen. marqué dom / ext | 2 équipes marquent | Arbitre |
 |---|---|---|---|---|---|---|---|
-| Al Kholood – Al Hilal | Saudi Pro League | ven. 11/12 15:50 | **39 %** | 2.55 | 10 % / 22 % | 61 % | — |
-| Al Qadsiah – Al Fateh | Saudi Pro League | ven. 11/12 12:40 | **38 %** | 2.61 | 26 % / 8 % | 58 % | — |
-| Al Ittihad – Al Ahli | Saudi Pro League | ven. 11/12 18:30 | **35 %** | 2.83 | 18 % / 15 % | 62 % | — |
+| Real Betis – Racing Santander | Spanish LALIGA | sam. 12/12 21:00 | **37 %** | 2.71 | 25 % / 8 % | 65 % | — |
+| Al Nassr – Al Shabab | Saudi Pro League | sam. 12/12 17:00 | **37 %** | 2.72 | 21 % / 10 % | 59 % | — |
+| Neom SC – Al Taawoun | Saudi Pro League | sam. 12/12 13:40 | **36 %** | 2.76 | 20 % / 11 % | 56 % | — |
+| Paris Saint-Germain – Paris FC | French Ligue 1 | sam. 12/12 17:15 | **35 %** | 2.84 | 25 % / 7 % | 56 % | — |
 
-Toutes les prédictions : `predictions-2026-12-11.csv`
+Toutes les prédictions : `predictions-2026-12-12.csv`

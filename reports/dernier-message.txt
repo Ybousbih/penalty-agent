@@ -1,34 +1,43 @@
-⚽ <b>Agent Penalty</b> — ven. 11/12 00:28
-40 matchs à venir analysés · 3 ≥ 35 % · base : 17619 matchs terminés
+⚽ <b>Agent Penalty</b> — sam. 12/12 00:54
+114 matchs à venir analysés · 4 ≥ 35 % · base : 17652 matchs terminés
 
-1. <b>Al Kholood – Al Hilal</b>
-   Saudi Pro League · ven. 15:50
-   🎯 <b>39 %</b> · cote juste <b>2.55</b> · moy. ligue 33 %
-   ⚽ Pen. marqué : Al Kholood 10 % · Al Hilal 22 %
-   🥅 Les 2 marquent 61 % · dom. marque 73 % · ext. marque 87 %
-   Al Kholood concède ×1.16 · Al Hilal obtient ×1.11 · arbitre pas encore désigné
+1. <b>Real Betis – Racing Santander</b>
+   Spanish LALIGA · sam. 21:00
+   🎯 <b>37 %</b> · cote juste <b>2.71</b> · moy. ligue 27 %
+   ⚽ Pen. marqué : Real Betis 25 % · Racing Santander 8 %
+   🥅 Les 2 marquent 65 % · dom. marque 91 % · ext. marque 77 %
+   Racing Santander concède ×1.43 · arbitre pas encore désigné
+   👤 Real Betis : tireur Isco 3/3, face à Belocian qui concède (2) | Racing Santander : tireur Canales 2/2, obtient Salinas (2)
 
-2. <b>Al Qadsiah – Al Fateh</b>
-   Saudi Pro League · ven. 12:40
-   🎯 <b>38 %</b> · cote juste <b>2.61</b> · moy. ligue 33 %
-   ⚽ Pen. marqué : Al Qadsiah 26 % · Al Fateh 8 %
-   🥅 Les 2 marquent 58 % · dom. marque 88 % · ext. marque 65 %
+2. <b>Al Nassr – Al Shabab</b>
+   Saudi Pro League · sam. 17:00
+   🎯 <b>37 %</b> · cote juste <b>2.72</b> · moy. ligue 34 %
+   ⚽ Pen. marqué : Al Nassr 21 % · Al Shabab 10 %
+   🥅 Les 2 marquent 59 % · dom. marque 82 % · ext. marque 72 %
    arbitre pas encore désigné
 
-3. <b>Al Ittihad – Al Ahli</b>
-   Saudi Pro League · ven. 18:30
-   🎯 <b>35 %</b> · cote juste <b>2.83</b> · moy. ligue 33 %
-   ⚽ Pen. marqué : Al Ittihad 18 % · Al Ahli 15 %
-   🥅 Les 2 marquent 62 % · dom. marque 81 % · ext. marque 80 %
+3. <b>Neom SC – Al Taawoun</b>
+   Saudi Pro League · sam. 13:40
+   🎯 <b>36 %</b> · cote juste <b>2.76</b> · moy. ligue 34 %
+   ⚽ Pen. marqué : Neom SC 20 % · Al Taawoun 11 %
+   🥅 Les 2 marquent 56 % · dom. marque 79 % · ext. marque 67 %
    arbitre pas encore désigné
+
+4. <b>Paris Saint-Germain – Paris FC</b>
+   French Ligue 1 · sam. 17:15
+   🎯 <b>35 %</b> · cote juste <b>2.84</b> · moy. ligue 28 %
+   ⚽ Pen. marqué : Paris Saint-Germain 25 % · Paris FC 7 %
+   🥅 Les 2 marquent 56 % · dom. marque 82 % · ext. marque 66 %
+   Paris Saint-Germain obtient ×1.30 · Paris Saint-Germain concède ×0.83 · arbitre pas encore désigné
+   👤 Paris Saint-Germain : tireur Dembele 3/3, face à Otavio qui concède (2) | Paris FC : tireur Sinayoko 4/4
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>Al Qadsiah</b> 26 % · cote juste 3.90 — Al Qadsiah – Al Fateh (ven. 12:40)
-• <b>Al Hilal</b> 22 % · cote juste 4.54 — Al Kholood – Al Hilal (ven. 15:50)
-• <b>Racing Genk</b> 19 % · cote juste 5.27 — Racing Genk – OH Leuven (ven. 20:45)
-• <b>Al Ittihad</b> 18 % · cote juste 5.65 — Al Ittihad – Al Ahli (ven. 18:30)
-• <b>Cruz Azul</b> 17 % · cote juste 5.83 — Cruz Azul – Guadalajara (ven. 03:00)
+• <b>Real Betis</b> 25 % · cote juste 3.94 — Real Betis – Racing Santander (sam. 21:00)
+• <b>Vancouver Whitecaps</b> 25 % · cote juste 4.02 — Vancouver Whitecaps – St. Louis CITY SC (dim. 03:00)
+• <b>Paris Saint-Germain</b> 25 % · cote juste 4.06 — Paris Saint-Germain – Paris FC (sam. 17:15)
+• <b>Barcelona</b> 22 % · cote juste 4.48 — Málaga – Barcelona (sam. 18:30)
+• <b>Borussia Dortmund</b> 22 % · cote juste 4.65 — Borussia Dortmund – FC Augsburg (sam. 15:30)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
-📊 Bilan 30 j : 19 picks, penalty dans 32 % (prévu 41 %) → rentable si cote moy. > 3.17
-🔄 Collecte : 450 requêtes
+📊 Bilan 30 j : 22 picks, penalty dans 36 % (prévu 41 %) → rentable si cote moy. > 2.75
+🔄 Collecte : 418 requêtes
