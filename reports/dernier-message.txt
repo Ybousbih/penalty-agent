@@ -1,44 +1,52 @@
-⚽ <b>Agent Penalty</b> — sam. 12/12 23:43
-76 matchs à venir analysés · 4 ≥ 35 % · base : 17752 matchs terminés
+⚽ <b>Agent Penalty</b> — dim. 13/12 23:12
+13 matchs à venir analysés · 0 ≥ 35 % · base : 17827 matchs terminés
 
-1. <b>Real Madrid – Osasuna</b>
-   Spanish LALIGA · dim. 21:00
-   🎯 <b>42 %</b> · cote juste <b>2.40</b> · moy. ligue 27 %
-   ⚽ Pen. marqué : Real Madrid 33 % · Osasuna 7 %
-   🥅 Les 2 marquent 57 % · dom. marque 91 % · ext. marque 59 %
-   Real Madrid obtient ×1.36 · Real Madrid concède ×0.89 · arbitre pas encore désigné
-   👤 Real Madrid : tireur Mbappe 6/6, obtient Mbappe (4) | Osasuna : tireur Budimir 7/7, obtient Budimir (3)
+Aucun match au-dessus du seuil. Les 5 plus probables :
 
-2. <b>AEK Athens – Volos NFC</b>
-   Greek Super League · dim. 18:00
-   🎯 <b>41 %</b> · cote juste <b>2.41</b> · moy. ligue 28 %
-   ⚽ Pen. marqué : AEK Athens 30 % · Volos NFC 6 %
-   🥅 Les 2 marquent 55 % · dom. marque 86 % · ext. marque 59 %
-   Volos NFC concède ×1.12 · arbitre pas encore désigné
-   👤 AEK Athens : tireur Jovic 2/2
+1. <b>Guadalajara – Cruz Azul</b>
+   Mexican Liga BBVA MX · lun. 03:07
+   🎯 <b>31 %</b> · cote juste <b>3.18</b> · moy. ligue 35 %
+   ⚽ Pen. marqué : Guadalajara 13 % · Cruz Azul 15 %
+   🥅 Les 2 marquent 58 % · dom. marque 78 % · ext. marque 73 %
+   Cruz Azul concède ×0.81 · Cruz Azul obtient ×1.20 · Guadalajara concède ×0.87 · arbitre pas encore désigné
+   👤 Guadalajara : tireur Marin 2/2, obtient Sandoval (2), face à Ditta qui concède (2) | Cruz Azul : tireur Montano 4/4, obtient Fernandez (2), face à Gomez qui concède (2)
 
-3. <b>FC Porto – Estrela</b>
-   Portuguese Primeira Liga · dim. 21:30
-   🎯 <b>39 %</b> · cote juste <b>2.53</b> · moy. ligue 28 %
-   ⚽ Pen. marqué : FC Porto 29 % · Estrela 6 %
-   🥅 Les 2 marquent 55 % · dom. marque 87 % · ext. marque 58 %
-   FC Porto concède ×0.79 · FC Porto obtient ×1.21 · arbitre pas encore désigné
-   👤 FC Porto : tireur Aghehowa 3/3, obtient Aghehowa (2)
+2. <b>Kifisia – OFI Crete</b>
+   Greek Super League · lun. 18:00
+   🎯 <b>31 %</b> · cote juste <b>3.21</b> · moy. ligue 28 %
+   ⚽ Pen. marqué : Kifisia 21 % · OFI Crete 6 %
+   🥅 Les 2 marquent 54 % · dom. marque 89 % · ext. marque 56 %
+   OFI Crete obtient ×0.61 · OFI Crete concède ×1.33 · arbitre pas encore désigné
 
-4. <b>Heart of Midlothian – Motherwell</b>
-   Scottish Premiership · dim. 16:00
-   🎯 <b>36 %</b> · cote juste <b>2.80</b> · moy. ligue 30 %
-   ⚽ Pen. marqué : Heart of Midlothian 23 % · Motherwell 9 %
-   🥅 Les 2 marquent 61 % · dom. marque 86 % · ext. marque 73 %
-   Heart of Midlothian concède ×0.85 · Heart of Midlothian obtient ×1.18 · Motherwell obtient ×1.11 · arbitre pas encore désigné
+3. <b>Benfica – Braga</b>
+   Portuguese Primeira Liga · lun. 21:15
+   🎯 <b>31 %</b> · cote juste <b>3.25</b> · moy. ligue 28 %
+   ⚽ Pen. marqué : Benfica 21 % · Braga 8 %
+   🥅 Les 2 marquent 57 % · dom. marque 83 % · ext. marque 67 %
+   Benfica obtient ×1.48 · Benfica concède ×0.72 · Braga concède ×0.77 · arbitre pas encore désigné
+   👤 Benfica : tireur Pavlidis 7/7 | Braga : tireur Horta 3/3, obtient Lagerbielke (2)
+
+4. <b>Eldense – FC Andorra</b>
+   Spanish LALIGA 2 · lun. 20:30
+   🎯 <b>29 %</b> · cote juste <b>3.49</b> · moy. ligue 26 %
+   ⚽ Pen. marqué : Eldense 16 % · FC Andorra 9 %
+   🥅 Les 2 marquent 57 % · dom. marque 81 % · ext. marque 68 %
+   arbitre pas encore désigné
+
+5. <b>Gaziantep FK – Besiktas</b>
+   Turkish Super Lig · lun. 18:00
+   🎯 <b>27 %</b> · cote juste <b>3.64</b> · moy. ligue 26 %
+   ⚽ Pen. marqué : Gaziantep FK 8 % · Besiktas 13 %
+   🥅 Les 2 marquent 60 % · dom. marque 73 % · ext. marque 83 %
+   Besiktas obtient ×1.16 · Besiktas concède ×0.90 · arbitre pas encore désigné
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>Real Madrid</b> 33 % · cote juste 3.04 — Real Madrid – Osasuna (dim. 21:00)
-• <b>AEK Athens</b> 30 % · cote juste 3.30 — AEK Athens – Volos NFC (dim. 18:00)
-• <b>FC Porto</b> 29 % · cote juste 3.41 — FC Porto – Estrela (dim. 21:30)
-• <b>Vancouver Whitecaps</b> 25 % · cote juste 4.02 — Vancouver Whitecaps – St. Louis CITY SC (dim. 03:00)
-• <b>Internazionale</b> 24 % · cote juste 4.12 — Internazionale – Torino (dim. 15:00)
+• <b>Benfica</b> 21 % · cote juste 4.76 — Benfica – Braga (lun. 21:15)
+• <b>Kifisia</b> 21 % · cote juste 4.84 — Kifisia – OFI Crete (lun. 18:00)
+• <b>Juventus</b> 17 % · cote juste 5.81 — Juventus – Monza (lun. 20:45)
+• <b>Atalanta</b> 16 % · cote juste 6.14 — Atalanta – Genoa (lun. 18:30)
+• <b>Eldense</b> 16 % · cote juste 6.41 — Eldense – FC Andorra (lun. 20:30)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
-📊 Bilan 30 j : 26 picks, penalty dans 35 % (prévu 40 %) → rentable si cote moy. > 2.89
-🔄 Collecte : 455 requêtes
+📊 Bilan 30 j : 29 picks, penalty dans 34 % (prévu 40 %) → rentable si cote moy. > 2.90
+🔄 Collecte : 418 requêtes
