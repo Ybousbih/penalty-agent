@@ -44,3 +44,29 @@ def test_subscribe_unsubscribe(tmp_path):
     s2 = Subscribers(path)
     s2.poll("tok", "X", session=tg)
     assert tg.sent == []
+
+
+def test_network_errors_do_not_crash(tmp_path, monkeypatch):
+    import requests
+    import agent.subscribers as sub
+    monkeypatch.setattr(sub.time, "sleep", lambda s: None)
+
+    class Flaky(FakeTG):
+        n = 0
+
+        def post(self, url, data=None, timeout=None):
+            Flaky.n += 1
+            if Flaky.n <= 2:
+                raise requests.ConnectionError("Connection reset by peer")
+            return super().post(url, data, timeout)
+
+    tg = Flaky([upd(1, 11, "/start")])
+    s = Subscribers(str(tmp_path / "a.json"))
+    st = s.poll("tok", "X", session=tg)
+    assert st["new"] == 1 and s.chat_ids == ["11"]
+
+    class Down:
+        def post(self, *a, **k):
+            raise requests.ConnectionError("down")
+    s2 = Subscribers(str(tmp_path / "b.json"))
+    assert s2.poll("tok", "X", session=Down()) == {"new": 0, "left": 0}

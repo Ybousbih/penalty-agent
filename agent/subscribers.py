@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import time
 
 import requests
 
@@ -25,12 +26,22 @@ HELP = "Commandes : /start (s'abonner) · /pronos (derniers pronostics) · /stop
 
 
 def _call(token, method, session=None, **params):
+    """Appel à l'API Telegram, avec nouveaux essais en cas de coupure réseau
+    (ne fait jamais planter l'agent)."""
     s = session or requests
-    r = s.post(API.format(token=token, method=method), data=params, timeout=30)
-    try:
-        return r.json()
-    except ValueError:
-        return {"ok": False, "description": r.text[:200]}
+    for attempt in range(4):
+        try:
+            r = s.post(API.format(token=token, method=method), data=params, timeout=30)
+        except requests.RequestException as e:
+            log.warning("Telegram %s : coupure réseau (%s), nouvel essai dans %d s", method, e, 5 * (attempt + 1))
+            time.sleep(5 * (attempt + 1))
+            continue
+        try:
+            return r.json()
+        except ValueError:
+            return {"ok": False, "description": r.text[:200]}
+    log.error("Telegram %s : injoignable après plusieurs essais", method)
+    return {"ok": False, "description": "Telegram injoignable"}
 
 
 def send(token, chat_id, text, session=None) -> bool:
