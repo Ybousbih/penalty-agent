@@ -1,9 +1,22 @@
 date;heure;ligue;domicile;exterieur;arbitre;proba_penalty_%;cote_juste;proba_pen_domicile_%;proba_pen_exterieur_%;moyenne_ligue_%;facteur_arbitre;dom_obtient;dom_concede;ext_obtient;ext_concede;peu_de_donnees;proba_dom_marque_sur_penalty_%;proba_ext_marque_sur_penalty_%;proba_dom_marque_%;proba_ext_marque_%;proba_les_2_marquent_%;cote_juste_les_2_marquent
-17/12/2026;17:00;Saudi Pro League;Al Hilal;Abha;;46.2;2.17;39.6;10.8;33.7;1.00;1.09;0.99;1.08;1.03;;30.6;7.2;86.0;61.5;56.0;1.79
-16/12/2026;15:30;Saudi Pro League;Al Fateh;Al Kholood;;37.1;2.70;22.9;18.4;33.7;1.00;0.96;1.01;1.15;1.10;;17.9;11.3;78.8;79.3;60.8;1.64
-16/12/2026;15:45;Saudi Pro League;Al Shabab;Neom SC;;36.8;2.71;24.4;16.4;33.7;1.00;1.14;1.05;1.01;0.96;;20.5;12.7;77.0;70.4;56.6;1.77
-17/12/2026;15:45;Saudi Pro League;Al Riyadh;Al Ittihad;;32.6;3.07;15.1;20.6;33.7;1.00;0.95;1.01;1.05;0.94;;10.8;16.8;71.0;82.3;58.8;1.70
-16/12/2026;17:00;Saudi Pro League;Al Fayha;Al Nassr;;31.6;3.17;13.4;21.0;33.7;1.00;0.85;1.05;0.99;0.97;;10.4;15.3;73.7;81.2;59.4;1.68
-16/12/2026;18:00;Greek Super League;Atromitos;AEK Athens;;28.6;3.49;15.6;15.5;27.8;1.00;0.95;1.05;1.03;1.06;;11.0;12.6;79.1;72.7;58.3;1.72
-16/12/2026;11:00;Japanese J.League;Kashima Antlers;Machida Zelvia;;17.7;5.64;11.8;6.7;17.4;1.00;1.00;1.02;0.94;1.03;;9.6;5.0;74.3;76.9;58.1;1.72
-16/12/2026;11:00;Japanese J.League;Gamba Osaka;Kashiwa Reysol;;16.3;6.14;9.9;7.1;17.4;1.00;0.96;0.96;0.96;1.01;;7.1;5.2;72.8;74.8;56.7;1.76
+17/12/2026;17:00;Saudi Pro League;Al Hilal;Abha;;46.3;2.16;39.7;10.9;34.0;1.00;1.09;0.99;1.08;1.02;;30.7;7.2;86.0;61.6;56.0;1.79
+17/12/2026;21:00;UEFA Conference League;FC Twente;Kairat Almaty;;40.1;2.50;38.2;3.0;21.4;1.00;1.37;0.66;0.77;1.19;oui;32.7;2.4;90.2;49.7;51.9;1.93
+17/12/2026;15:45;Saudi Pro League;Al Riyadh;Al Ittihad;;32.7;3.05;15.1;20.7;34.0;1.00;0.94;1.00;1.04;0.94;;10.8;16.9;71.1;82.2;58.8;1.70
+17/12/2026;21:00;UEFA Conference League;AS Monaco;Lincoln Red Imps;;31.7;3.16;29.1;3.6;21.4;1.00;0.95;1.03;0.58;1.42;oui;24.3;2.7;90.9;53.8;54.0;1.85
+17/12/2026;21:00;UEFA Conference League;CSKA Sofia;FC Thun;;29.8;3.35;24.4;7.2;21.4;1.00;1.16;1.02;0.94;1.22;oui;19.1;5.6;89.4;69.2;60.5;1.65
+17/12/2026;21:00;UEFA Conference League;Jablonec;Iberia 1999;;26.1;3.83;21.9;5.4;21.4;1.00;0.96;1.20;0.64;1.28;oui;17.1;4.2;81.4;56.7;52.6;1.90
+17/12/2026;21:00;UEFA Conference League;FC Nordsjælland;KuPS Kuopio;;26.1;3.83;22.9;4.1;21.4;1.00;0.77;1.02;0.70;1.38;oui;18.4;2.8;89.9;53.5;53.6;1.87
+17/12/2026;21:00;UEFA Conference League;KAA Gent;SK Brann;;25.3;3.95;19.1;7.7;21.4;1.00;1.08;0.93;1.20;1.00;;14.0;6.2;82.2;65.5;56.5;1.77
+17/12/2026;21:00;UEFA Conference League;Ajax Amsterdam;Getafe;;25.1;3.99;22.0;3.9;21.4;1.00;1.03;0.93;0.81;0.90;;16.7;2.9;88.7;50.7;52.0;1.92
+17/12/2026;21:00;UEFA Conference League;Borac Banja Luka;Riga FC;;24.5;4.08;17.3;8.7;21.4;1.00;0.90;1.32;1.01;1.03;oui;13.4;6.9;80.1;74.7;59.5;1.68
+17/12/2026;21:00;UEFA Conference League;Atalanta;Mjällby AIF;;24.5;4.09;17.7;8.3;21.4;1.00;1.19;1.06;1.17;0.80;;14.6;6.4;85.1;73.1;60.7;1.65
+17/12/2026;21:00;English League Two;Crewe Alexandra;Salford City;;23.2;4.31;14.8;9.9;23.7;1.00;0.98;1.04;0.94;0.98;;11.1;7.4;78.1;73.9;58.4;1.71
+17/12/2026;21:00;UEFA Conference League;Panathinaikos;Brighton & Hove Albion;;22.7;4.41;16.7;7.2;21.4;1.00;1.20;0.87;1.15;0.84;;13.6;5.7;73.1;67.2;54.1;1.85
+17/12/2026;21:00;UEFA Conference League;FC Midtjylland;Hajduk Split;;22.3;4.48;18.6;4.6;21.4;1.00;0.97;1.08;0.78;0.87;oui;15.0;3.3;83.4;54.3;52.1;1.92
+17/12/2026;21:00;UEFA Conference League;Braga;Egnatia;;21.7;4.61;18.0;4.5;21.4;1.00;1.14;0.83;0.87;0.83;oui;14.9;3.4;76.9;60.8;52.9;1.89
+17/12/2026;21:00;UEFA Conference League;FC Lugano;Sint-Truidense;;21.1;4.75;13.2;9.1;21.4;1.00;0.97;1.10;1.09;0.88;oui;10.5;6.8;77.6;80.5;60.8;1.64
+17/12/2026;21:00;UEFA Conference League;Red Star Belgrade;Trabzonspor;;20.8;4.82;14.4;7.4;21.4;1.00;1.05;0.72;1.22;0.99;;11.3;5.8;73.7;69.3;55.1;1.82
+17/12/2026;21:00;UEFA Conference League;Inter D'Escaldes;AGF;;20.6;4.85;10.2;11.5;21.4;1.00;0.66;1.47;0.96;1.11;oui;8.0;9.1;63.7;84.8;56.5;1.77
+17/12/2026;21:00;UEFA Conference League;Pafos;Heart of Midlothian;;20.3;4.93;9.5;11.9;21.4;1.00;0.80;1.34;1.07;0.86;oui;7.3;10.0;71.9;88.8;61.5;1.63
+17/12/2026;21:00;UEFA Conference League;Kauno Zalgiris;SC Freiburg;;19.2;5.21;9.3;10.9;21.4;1.00;0.85;1.29;0.99;0.83;oui;7.3;8.8;63.0;82.8;55.6;1.80
+17/12/2026;21:00;UEFA Conference League;Universitatea Craiova;F.C. København;;16.5;6.07;11.5;5.6;21.4;1.00;0.86;0.95;0.90;0.82;;9.0;4.4;66.9;71.3;53.4;1.87
