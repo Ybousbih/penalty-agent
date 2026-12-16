@@ -1,0 +1,7 @@
+date;heure;ligue;domicile;exterieur;arbitre;proba_penalty_%;cote_juste;proba_pen_domicile_%;proba_pen_exterieur_%;moyenne_ligue_%;facteur_arbitre;dom_obtient;dom_concede;ext_obtient;ext_concede;peu_de_donnees;proba_dom_marque_sur_penalty_%;proba_ext_marque_sur_penalty_%;proba_dom_marque_%;proba_ext_marque_%;proba_les_2_marquent_%;cote_juste_les_2_marquent
+16/12/2026;15:30;Saudi Pro League;Al Fateh;Al Kholood;;37.1;2.70;22.9;18.4;33.7;1.00;0.96;1.01;1.15;1.10;;17.9;11.3;78.8;79.3;60.8;1.64
+16/12/2026;15:45;Saudi Pro League;Al Shabab;Neom SC;;36.8;2.71;24.4;16.4;33.7;1.00;1.14;1.05;1.01;0.96;;20.5;12.7;77.0;70.4;56.6;1.77
+16/12/2026;17:00;Saudi Pro League;Al Fayha;Al Nassr;;31.6;3.17;13.4;21.0;33.7;1.00;0.85;1.05;0.99;0.97;;10.4;15.3;73.7;81.2;59.4;1.68
+16/12/2026;18:00;Greek Super League;Atromitos;AEK Athens;;28.6;3.49;15.6;15.5;27.8;1.00;0.95;1.05;1.03;1.06;;11.0;12.6;79.1;72.7;58.3;1.72
+16/12/2026;11:00;Japanese J.League;Kashima Antlers;Machida Zelvia;;17.7;5.64;11.8;6.7;17.4;1.00;1.00;1.02;0.94;1.03;;9.6;5.0;74.3;76.9;58.1;1.72
+16/12/2026;11:00;Japanese J.League;Gamba Osaka;Kashiwa Reysol;;16.3;6.14;9.9;7.1;17.4;1.00;0.96;0.96;0.96;1.01;;7.1;5.2;72.8;74.8;56.7;1.76
