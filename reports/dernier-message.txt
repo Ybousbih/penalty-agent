@@ -1,5 +1,5 @@
-⚽ <b>Agent Penalty</b> — sam. 19/12 07:25
-133 matchs à venir analysés · 2 ≥ 35 % · base : 17901 matchs terminés
+⚽ <b>Agent Penalty</b> — sam. 19/12 13:44
+123 matchs à venir analysés · 2 ≥ 35 % · base : 17912 matchs terminés
 
 1. <b>Barcelona – Real Sociedad</b>
    Spanish LALIGA · sam. 21:00
@@ -20,10 +20,10 @@
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
 • <b>Barcelona</b> 40 % · cote juste 2.50 — Barcelona – Real Sociedad (sam. 21:00)
 • <b>Panathinaikos</b> 26 % · cote juste 3.86 — Panathinaikos – Iraklis (dim. 16:30)
-• <b>Bayer Leverkusen</b> 24 % · cote juste 4.16 — Bayer Leverkusen – Eintracht Frankfurt (sam. 15:30)
 • <b>Olympiacos</b> 24 % · cote juste 4.22 — Olympiacos – Panetolikos (dim. 16:00)
-• <b>Sevilla</b> 22 % · cote juste 4.52 — Sevilla – Racing Santander (sam. 14:00)
+• <b>PSV Eindhoven</b> 23 % · cote juste 4.26 — PSV Eindhoven – PEC Zwolle (dim. 20:00)
+• <b>Bayer Leverkusen</b> 23 % · cote juste 4.41 — Bayer Leverkusen – Eintracht Frankfurt (sam. 15:30)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 38 picks, penalty dans 34 % (prévu 40 %) → rentable si cote moy. > 2.92
-🔄 Collecte : 380 requêtes
+🔄 Collecte : 353 requêtes
