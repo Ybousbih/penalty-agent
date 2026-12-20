@@ -1,29 +1,35 @@
-⚽ <b>Agent Penalty</b> — sam. 19/12 13:44
-123 matchs à venir analysés · 2 ≥ 35 % · base : 17912 matchs terminés
+⚽ <b>Agent Penalty</b> — dim. 20/12 07:25
+54 matchs à venir analysés · 3 ≥ 35 % · base : 17997 matchs terminés
 
-1. <b>Barcelona – Real Sociedad</b>
-   Spanish LALIGA · sam. 21:00
-   🎯 <b>48 %</b> · cote juste <b>2.08</b> · moy. ligue 27 %
-   ⚽ Pen. marqué : Barcelona 40 % · Real Sociedad 5 %
-   🥅 Les 2 marquent 61 % · dom. marque 97 % · ext. marque 65 %
-   Barcelona concède ×0.69 · Barcelona obtient ×1.40 · Real Sociedad concède ×1.17 · arbitre pas encore désigné
-   👤 Barcelona : tireur Raphinha 6/6, obtient Adeyemi (3), face à Martin qui concède (2) | Real Sociedad : tireur Oyarzabal 4/4
+1. <b>Al Riyadh – Al Hilal</b>
+   Saudi Pro League · lun. 15:45
+   🎯 <b>39 %</b> · cote juste <b>2.58</b> · moy. ligue 34 %
+   ⚽ Pen. marqué : Al Riyadh 9 % · Al Hilal 22 %
+   🥅 Les 2 marquent 59 % · dom. marque 66 % · ext. marque 88 %
+   Al Hilal obtient ×1.19 · arbitre pas encore désigné
 
-2. <b>Panathinaikos – Iraklis</b>
+2. <b>Al Ittihad – Al Shabab</b>
+   Saudi Pro League · lun. 18:00
+   🎯 <b>38 %</b> · cote juste <b>2.63</b> · moy. ligue 34 %
+   ⚽ Pen. marqué : Al Ittihad 23 % · Al Shabab 12 %
+   🥅 Les 2 marquent 59 % · dom. marque 79 % · ext. marque 75 %
+   arbitre pas encore désigné
+
+3. <b>Panathinaikos – Iraklis</b>
    Greek Super League · dim. 16:30
-   🎯 <b>37 %</b> · cote juste <b>2.72</b> · moy. ligue 28 %
+   🎯 <b>37 %</b> · cote juste <b>2.74</b> · moy. ligue 27 %
    ⚽ Pen. marqué : Panathinaikos 26 % · Iraklis 6 %
    🥅 Les 2 marquent 55 % · dom. marque 90 % · ext. marque 56 %
-   Panathinaikos obtient ×1.21 · arbitre pas encore désigné
+   Panathinaikos obtient ×1.22 · arbitre pas encore désigné
    👤 Panathinaikos : tireur Dessers 2/2, obtient Dessers (3)
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>Barcelona</b> 40 % · cote juste 2.50 — Barcelona – Real Sociedad (sam. 21:00)
-• <b>Panathinaikos</b> 26 % · cote juste 3.86 — Panathinaikos – Iraklis (dim. 16:30)
-• <b>Olympiacos</b> 24 % · cote juste 4.22 — Olympiacos – Panetolikos (dim. 16:00)
-• <b>PSV Eindhoven</b> 23 % · cote juste 4.26 — PSV Eindhoven – PEC Zwolle (dim. 20:00)
-• <b>Bayer Leverkusen</b> 23 % · cote juste 4.41 — Bayer Leverkusen – Eintracht Frankfurt (sam. 15:30)
+• <b>Panathinaikos</b> 26 % · cote juste 3.89 — Panathinaikos – Iraklis (dim. 16:30)
+• <b>Olympiacos</b> 23 % · cote juste 4.26 — Olympiacos – Panetolikos (dim. 16:00)
+• <b>PSV Eindhoven</b> 23 % · cote juste 4.29 — PSV Eindhoven – PEC Zwolle (dim. 20:00)
+• <b>Al Ittihad</b> 23 % · cote juste 4.37 — Al Ittihad – Al Shabab (lun. 18:00)
+• <b>Al Hilal</b> 22 % · cote juste 4.62 — Al Riyadh – Al Hilal (lun. 15:45)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
-📊 Bilan 30 j : 38 picks, penalty dans 34 % (prévu 40 %) → rentable si cote moy. > 2.92
-🔄 Collecte : 353 requêtes
+📊 Bilan 30 j : 39 picks, penalty dans 33 % (prévu 40 %) → rentable si cote moy. > 3.00
+🔄 Collecte : 431 requêtes
