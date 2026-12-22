@@ -1,4 +1,4 @@
-⚽ <b>Agent Penalty</b> — mar. 22/12 07:25
+⚽ <b>Agent Penalty</b> — mar. 22/12 15:34
 4 matchs à venir analysés · 1 ≥ 35 % · base : 18056 matchs terminés
 
 1. <b>Sporting CP – Estoril</b>
@@ -18,5 +18,5 @@
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 43 picks, penalty dans 35 % (prévu 40 %) → rentable si cote moy. > 2.87
-🔄 Collecte : 372 requêtes
+🔄 Collecte : 359 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
