@@ -1,45 +1,22 @@
-⚽ <b>Agent Penalty</b> — lun. 21/12 17:07
-10 matchs à venir analysés · 4 ≥ 35 % · base : 18048 matchs terminés
+⚽ <b>Agent Penalty</b> — mar. 22/12 07:25
+4 matchs à venir analysés · 1 ≥ 35 % · base : 18056 matchs terminés
 
 1. <b>Sporting CP – Estoril</b>
    Portuguese Primeira Liga · mar. 21:45
-   🎯 <b>40 %</b> · cote juste <b>2.47</b> · moy. ligue 27 %
-   ⚽ Pen. marqué : Sporting CP 32 % · Estoril 6 %
-   🥅 Les 2 marquent 55 % · dom. marque 90 % · ext. marque 59 %
-   Sporting CP concède ×0.83 · Sporting CP obtient ×1.19 · Estoril concède ×1.18 · arbitre pas encore désigné
-   👤 Sporting CP : tireur Suarez 8/8, obtient Araujo (2) | Estoril : face à Inacio qui concède (2)
-
-2. <b>Rio Ave – Benfica</b>
-   Portuguese Primeira Liga · lun. 19:45
-   🎯 <b>39 %</b> · cote juste <b>2.56</b> · moy. ligue 27 %
-   ⚽ Pen. marqué : Rio Ave 5 % · Benfica 31 %
-   🥅 Les 2 marquent 53 % · dom. marque 54 % · ext. marque 94 %
-   Benfica obtient ×1.47 · Rio Ave obtient ×0.71 · Benfica concède ×0.72 · arbitre pas encore désigné
-   👤 Rio Ave : tireur Blesa 2/2, obtient Blesa (2) | Benfica : tireur Pavlidis 6/6
-
-3. <b>Al Ittihad – Al Shabab</b>
-   Saudi Pro League · lun. 18:00
-   🎯 <b>37 %</b> · cote juste <b>2.74</b> · moy. ligue 34 %
-   ⚽ Pen. marqué : Al Ittihad 21 % · Al Shabab 12 %
-   🥅 Les 2 marquent 59 % · dom. marque 80 % · ext. marque 75 %
-   arbitre pas encore désigné
-
-4. <b>Braga – Académico de Viseu</b>
-   Portuguese Primeira Liga · mar. 19:45
-   🎯 <b>35 %</b> · cote juste <b>2.85</b> · moy. ligue 27 %
-   ⚽ Pen. marqué : Braga 24 % · Académico de Viseu 7 %
-   🥅 Les 2 marquent 57 % · dom. marque 86 % · ext. marque 66 %
-   Académico de Viseu concède ×1.29 · Braga concède ×0.78 · Braga obtient ×1.16 · arbitre pas encore désigné
-   👤 Braga : tireur Horta 2/2
+   🎯 <b>37 %</b> · cote juste <b>2.72</b> · moy. ligue 29 %
+   ⚽ Pen. marqué : Sporting CP 27 % · Estoril 8 %
+   🥅 Les 2 marquent 55 % · dom. marque 89 % · ext. marque 60 %
+   Sporting CP concède ×0.82 · Sporting CP obtient ×1.21 · Estoril concède ×1.19 · arbitre pas encore désigné
+   👤 Sporting CP : tireur Suarez 9/9, obtient Araujo (2) | Estoril : tireur Begraoui 2/2, face à Inacio qui concède (2)
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>Sporting CP</b> 32 % · cote juste 3.14 — Sporting CP – Estoril (mar. 21:45)
-• <b>Benfica</b> 31 % · cote juste 3.22 — Rio Ave – Benfica (lun. 19:45)
-• <b>Braga</b> 24 % · cote juste 4.17 — Braga – Académico de Viseu (mar. 19:45)
-• <b>Al Ittihad</b> 21 % · cote juste 4.68 — Al Ittihad – Al Shabab (lun. 18:00)
-• <b>Trabzonspor</b> 18 % · cote juste 5.46 — Trabzonspor – Kocaelispor (lun. 18:00)
+• <b>Sporting CP</b> 27 % · cote juste 3.70 — Sporting CP – Estoril (mar. 21:45)
+• <b>Braga</b> 23 % · cote juste 4.34 — Braga – Académico de Viseu (mar. 19:45)
+• <b>Olympiacos</b> 17 % · cote juste 5.81 — Olympiacos – AEK Athens (mer. 19:00)
+• <b>Mansfield Town</b> 9 % · cote juste 11.10 — Mansfield Town – Leyton Orient (mar. 20:45)
+• <b>Estoril</b> 8 % · cote juste 12.84 — Sporting CP – Estoril (mar. 21:45)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
-📊 Bilan 30 j : 40 picks, penalty dans 32 % (prévu 40 %) → rentable si cote moy. > 3.08
-🔄 Collecte : 343 requêtes
+📊 Bilan 30 j : 43 picks, penalty dans 35 % (prévu 40 %) → rentable si cote moy. > 2.87
+🔄 Collecte : 372 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
