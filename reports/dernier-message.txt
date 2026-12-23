@@ -1,22 +1,21 @@
-⚽ <b>Agent Penalty</b> — mar. 22/12 15:34
-4 matchs à venir analysés · 1 ≥ 35 % · base : 18056 matchs terminés
+⚽ <b>Agent Penalty</b> — mer. 23/12 07:25
+1 matchs à venir analysés · 0 ≥ 35 % · base : 18059 matchs terminés
 
-1. <b>Sporting CP – Estoril</b>
-   Portuguese Primeira Liga · mar. 21:45
-   🎯 <b>37 %</b> · cote juste <b>2.72</b> · moy. ligue 29 %
-   ⚽ Pen. marqué : Sporting CP 27 % · Estoril 8 %
-   🥅 Les 2 marquent 55 % · dom. marque 89 % · ext. marque 60 %
-   Sporting CP concède ×0.82 · Sporting CP obtient ×1.21 · Estoril concède ×1.19 · arbitre pas encore désigné
-   👤 Sporting CP : tireur Suarez 9/9, obtient Araujo (2) | Estoril : tireur Begraoui 2/2, face à Inacio qui concède (2)
+Aucun match au-dessus du seuil. Les 5 plus probables :
+
+1. <b>Olympiacos – AEK Athens</b>
+   Greek Super League · mer. 19:00
+   🎯 <b>29 %</b> · cote juste <b>3.46</b> · moy. ligue 28 %
+   ⚽ Pen. marqué : Olympiacos 17 % · AEK Athens 7 %
+   🥅 Les 2 marquent 53 % · dom. marque 85 % · ext. marque 58 %
+   Olympiacos concède ×0.75 · Olympiacos obtient ×1.15 · arbitre pas encore désigné
+   👤 AEK Athens : tireur Jovic 2/2
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>Sporting CP</b> 27 % · cote juste 3.70 — Sporting CP – Estoril (mar. 21:45)
-• <b>Braga</b> 23 % · cote juste 4.34 — Braga – Académico de Viseu (mar. 19:45)
 • <b>Olympiacos</b> 17 % · cote juste 5.81 — Olympiacos – AEK Athens (mer. 19:00)
-• <b>Mansfield Town</b> 9 % · cote juste 11.10 — Mansfield Town – Leyton Orient (mar. 20:45)
-• <b>Estoril</b> 8 % · cote juste 12.84 — Sporting CP – Estoril (mar. 21:45)
+• <b>AEK Athens</b> 7 % · cote juste 13.88 — Olympiacos – AEK Athens (mer. 19:00)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
-📊 Bilan 30 j : 43 picks, penalty dans 35 % (prévu 40 %) → rentable si cote moy. > 2.87
-🔄 Collecte : 359 requêtes
+📊 Bilan 30 j : 45 picks, penalty dans 36 % (prévu 40 %) → rentable si cote moy. > 2.81
+🔄 Collecte : 389 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
