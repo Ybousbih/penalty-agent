@@ -6,7 +6,9 @@ date;heure;ligue;domicile;exterieur;arbitre;proba_penalty_%;cote_juste;proba_pen
 26/12/2026;16:00;Scottish Premiership;Falkirk;Dundee United;;29.3;3.42;18.8;12.9;29.6;1.00;0.96;0.99;0.98;1.02;;15.3;9.3;79.8;72.6;57.9;1.73
 26/12/2026;18:15;Belgian Pro League;OH Leuven;KVC Westerlo;;29.2;3.42;16.8;14.9;28.3;1.00;0.98;1.07;1.03;0.98;;11.7;11.4;82.9;73.2;59.5;1.68
 26/12/2026;18:45;Scottish Premiership;Kilmarnock;Rangers;;29.2;3.43;16.4;15.2;29.6;1.00;0.96;0.99;0.96;1.08;;12.1;12.2;72.7;84.7;60.1;1.66
+26/12/2026;20:45;Belgian Pro League;RAAL La Louvière;Waasland-Beveren;;28.9;3.46;17.4;13.9;28.3;1.00;0.99;1.05;0.98;1.02;;11.6;10.9;80.4;75.7;59.6;1.68
 26/12/2026;16:00;Scottish Premiership;St Johnstone;Aberdeen;;28.9;3.46;19.8;11.3;29.6;1.00;1.01;1.01;0.84;1.03;;15.3;8.3;82.4;76.8;61.1;1.64
+26/12/2026;20:45;Belgian Pro League;Standard Liege;Union St.-Gilloise;;28.7;3.48;13.6;17.5;28.3;1.00;1.01;1.00;1.16;0.87;;11.1;14.0;70.8;82.9;58.3;1.71
 26/12/2026;16:00;English League Two;Rotherham United;Rochdale;;25.5;3.92;16.6;10.6;24.3;1.00;1.05;1.04;0.97;1.00;;13.4;8.3;80.3;73.4;58.4;1.71
 26/12/2026;16:00;English League Two;Cheltenham Town;Port Vale;;25.3;3.95;16.4;10.7;24.3;1.00;1.04;1.03;1.00;0.99;;11.8;8.2;79.4;75.0;58.9;1.70
 26/12/2026;16:00;English League Two;Barnet;Colchester United;;25.2;3.96;17.2;9.7;24.3;1.00;1.01;0.98;1.03;1.00;;13.9;6.7;81.1;62.9;53.7;1.86
@@ -29,6 +31,7 @@ date;heure;ligue;domicile;exterieur;arbitre;proba_penalty_%;cote_juste;proba_pen
 26/12/2026;16:00;English Premier League;Everton;Sunderland;;20.5;4.88;12.4;9.3;20.8;1.00;0.94;1.07;0.97;0.99;;9.6;7.3;77.3;66.2;53.8;1.86
 26/12/2026;13:30;English Premier League;Aston Villa;Leeds United;;20.1;4.98;12.8;8.3;20.8;1.00;1.02;0.94;1.01;0.93;;10.3;6.8;77.0;66.2;53.7;1.86
 26/12/2026;16:00;English Premier League;Tottenham Hotspur;AFC Bournemouth;;19.9;5.03;11.4;9.6;20.8;1.00;1.01;0.89;1.14;0.90;;8.8;7.7;74.4;69.7;54.2;1.84
+26/12/2026;21:00;English Premier League;Newcastle United;Manchester City;;19.8;5.06;9.0;11.8;20.8;1.00;0.98;1.02;1.19;0.76;;7.1;9.7;73.6;79.7;58.3;1.72
 26/12/2026;16:00;English League One;Luton Town;Bromley;;19.8;5.06;13.2;7.5;18.9;1.00;1.09;0.98;0.98;0.96;;10.7;5.9;84.2;68.3;57.6;1.74
 26/12/2026;16:00;English League Championship;West Ham United;Norwich City;;19.7;5.07;13.3;7.4;17.7;1.00;1.19;0.99;0.99;0.97;;10.0;5.9;84.4;72.0;59.6;1.68
 26/12/2026;16:00;English League One;Milton Keynes Dons;Leyton Orient;;19.5;5.12;13.0;7.5;18.9;1.00;0.99;0.97;0.99;1.04;;10.2;5.6;78.9;70.8;56.6;1.77

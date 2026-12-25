@@ -1,5 +1,5 @@
-⚽ <b>Agent Penalty</b> — ven. 25/12 07:25
-52 matchs à venir analysés · 0 ≥ 35 % · base : 18060 matchs terminés
+⚽ <b>Agent Penalty</b> — ven. 25/12 15:16
+55 matchs à venir analysés · 0 ≥ 35 % · base : 18060 matchs terminés
 
 Aucun match au-dessus du seuil. Les 5 plus probables :
 
@@ -48,5 +48,5 @@ Aucun match au-dessus du seuil. Les 5 plus probables :
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 45 picks, penalty dans 36 % (prévu 40 %) → rentable si cote moy. > 2.81
-🔄 Collecte : 373 requêtes
+🔄 Collecte : 355 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
