@@ -1,5 +1,5 @@
-⚽ <b>Agent Penalty</b> — ven. 25/12 15:16
-55 matchs à venir analysés · 0 ≥ 35 % · base : 18060 matchs terminés
+⚽ <b>Agent Penalty</b> — sam. 26/12 07:25
+73 matchs à venir analysés · 0 ≥ 35 % · base : 18060 matchs terminés
 
 Aucun match au-dessus du seuil. Les 5 plus probables :
 
@@ -11,42 +11,42 @@ Aucun match au-dessus du seuil. Les 5 plus probables :
    Club Brugge concède ×1.25 · arbitre pas encore désigné
    👤 Club Brugge : tireur Tresoldi 2/2
 
-2. <b>Celtic – Motherwell</b>
+2. <b>Heart of Midlothian – Hibernian</b>
+   Scottish Premiership · dim. 13:00
+   🎯 <b>33 %</b> · cote juste <b>2.99</b> · moy. ligue 30 %
+   ⚽ Pen. marqué : Heart of Midlothian 20 % · Hibernian 9 %
+   🥅 Les 2 marquent 61 % · dom. marque 88 % · ext. marque 72 %
+   Heart of Midlothian obtient ×1.20 · Heart of Midlothian concède ×0.88 · arbitre pas encore désigné
+
+3. <b>Celtic – Motherwell</b>
    Scottish Premiership · sam. 16:00
    🎯 <b>32 %</b> · cote juste <b>3.12</b> · moy. ligue 30 %
    ⚽ Pen. marqué : Celtic 16 % · Motherwell 12 %
    🥅 Les 2 marquent 60 % · dom. marque 84 % · ext. marque 73 %
    Celtic concède ×1.18 · arbitre pas encore désigné
 
-3. <b>Dundee – St Mirren</b>
+4. <b>Dundee – St Mirren</b>
    Scottish Premiership · sam. 16:00
    🎯 <b>31 %</b> · cote juste <b>3.23</b> · moy. ligue 30 %
    ⚽ Pen. marqué : Dundee 14 % · St Mirren 10 %
    🥅 Les 2 marquent 60 % · dom. marque 79 % · ext. marque 77 %
    arbitre pas encore désigné
 
-4. <b>KV Kortrijk – Cercle Brugge KSV</b>
-   Belgian Pro League · sam. 16:00
-   🎯 <b>30 %</b> · cote juste <b>3.35</b> · moy. ligue 28 %
-   ⚽ Pen. marqué : KV Kortrijk 13 % · Cercle Brugge KSV 11 %
-   🥅 Les 2 marquent 60 % · dom. marque 79 % · ext. marque 77 %
-   arbitre pas encore désigné
-
-5. <b>Falkirk – Dundee United</b>
-   Scottish Premiership · sam. 16:00
-   🎯 <b>29 %</b> · cote juste <b>3.42</b> · moy. ligue 30 %
-   ⚽ Pen. marqué : Falkirk 15 % · Dundee United 9 %
-   🥅 Les 2 marquent 58 % · dom. marque 80 % · ext. marque 73 %
-   arbitre pas encore désigné
+5. <b>KAA Gent – Antwerp</b>
+   Belgian Pro League · dim. 18:30
+   🎯 <b>31 %</b> · cote juste <b>3.27</b> · moy. ligue 28 %
+   ⚽ Pen. marqué : KAA Gent 15 % · Antwerp 9 %
+   🥅 Les 2 marquent 56 % · dom. marque 84 % · ext. marque 66 %
+   KAA Gent concède ×0.89 · KAA Gent obtient ×1.11 · arbitre pas encore désigné
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
+• <b>Heart of Midlothian</b> 20 % · cote juste 5.04 — Heart of Midlothian – Hibernian (dim. 13:00)
 • <b>Club Brugge</b> 17 % · cote juste 5.72 — Club Brugge – Royal Charleroi SC (sam. 13:30)
+• <b>Santa Clara</b> 16 % · cote juste 6.38 — Santa Clara – Estrela (dim. 16:30)
 • <b>Celtic</b> 16 % · cote juste 6.38 — Celtic – Motherwell (sam. 16:00)
 • <b>St Johnstone</b> 15 % · cote juste 6.52 — St Johnstone – Aberdeen (sam. 16:00)
-• <b>Falkirk</b> 15 % · cote juste 6.54 — Falkirk – Dundee United (sam. 16:00)
-• <b>Dundee</b> 14 % · cote juste 6.95 — Dundee – St Mirren (sam. 16:00)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 45 picks, penalty dans 36 % (prévu 40 %) → rentable si cote moy. > 2.81
-🔄 Collecte : 355 requêtes
+🔄 Collecte : 353 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
