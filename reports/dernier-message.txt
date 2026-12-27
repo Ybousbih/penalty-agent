@@ -1,53 +1,22 @@
-⚽ <b>Agent Penalty</b> — dim. 27/12 07:25
-22 matchs à venir analysés · 0 ≥ 35 % · base : 18115 matchs terminés
+⚽ <b>Agent Penalty</b> — dim. 27/12 14:55
+19 matchs à venir analysés · 1 ≥ 35 % · base : 18118 matchs terminés
 
-Aucun match au-dessus du seuil. Les 5 plus probables :
-
-1. <b>Heart of Midlothian – Hibernian</b>
-   Scottish Premiership · dim. 13:00
-   🎯 <b>33 %</b> · cote juste <b>3.03</b> · moy. ligue 29 %
-   ⚽ Pen. marqué : Heart of Midlothian 19 % · Hibernian 9 %
-   🥅 Les 2 marquent 62 % · dom. marque 88 % · ext. marque 73 %
-   Heart of Midlothian obtient ×1.21 · Heart of Midlothian concède ×0.88 · arbitre pas encore désigné
-
-2. <b>KAA Gent – Antwerp</b>
-   Belgian Pro League · dim. 18:30
-   🎯 <b>30 %</b> · cote juste <b>3.29</b> · moy. ligue 28 %
-   ⚽ Pen. marqué : KAA Gent 15 % · Antwerp 8 %
-   🥅 Les 2 marquent 57 % · dom. marque 83 % · ext. marque 67 %
-   KAA Gent concède ×0.89 · KAA Gent obtient ×1.11 · arbitre pas encore désigné
-
-3. <b>Racing Genk – Lommel SK</b>
-   Belgian Pro League · dim. 16:00
-   🎯 <b>28 %</b> · cote juste <b>3.56</b> · moy. ligue 28 %
-   ⚽ Pen. marqué : Racing Genk 14 % · Lommel SK 9 %
-   🥅 Les 2 marquent 59 % · dom. marque 82 % · ext. marque 72 %
-   arbitre pas encore désigné
-
-4. <b>Santa Clara – Estrela</b>
-   Portuguese Primeira Liga · dim. 16:30
-   🎯 <b>28 %</b> · cote juste <b>3.61</b> · moy. ligue 29 %
-   ⚽ Pen. marqué : Santa Clara 16 % · Estrela 9 %
-   🥅 Les 2 marquent 55 % · dom. marque 79 % · ext. marque 67 %
-   Santa Clara concède ×0.88 · arbitre pas encore désigné
-   👤 Santa Clara : tireur Fernando 2/2
-
-5. <b>Maritimo – Braga</b>
-   Portuguese Primeira Liga · lun. 19:00
-   🎯 <b>28 %</b> · cote juste <b>3.61</b> · moy. ligue 29 %
-   ⚽ Pen. marqué : Maritimo 8 % · Braga 16 %
-   🥅 Les 2 marquent 57 % · dom. marque 66 % · ext. marque 85 %
-   Braga concède ×0.76 · Braga obtient ×1.20 · Maritimo obtient ×0.90 · arbitre pas encore désigné
-   👤 Braga : tireur Horta 3/3, obtient Martinez (2)
+1. <b>FC Porto – C.D. Nacional</b>
+   Portuguese Primeira Liga · lun. 21:45
+   🎯 <b>36 %</b> · cote juste <b>2.76</b> · moy. ligue 29 %
+   ⚽ Pen. marqué : FC Porto 26 % · C.D. Nacional 7 %
+   🥅 Les 2 marquent 53 % · dom. marque 88 % · ext. marque 56 %
+   FC Porto obtient ×1.27 · FC Porto concède ×0.80 · C.D. Nacional obtient ×0.86 · arbitre pas encore désigné
+   👤 FC Porto : tireur Aghehowa 3/3, obtient Silva (2), face à Vitor qui concède (2)
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>Heart of Midlothian</b> 19 % · cote juste 5.13 — Heart of Midlothian – Hibernian (dim. 13:00)
+• <b>FC Porto</b> 26 % · cote juste 3.90 — FC Porto – C.D. Nacional (lun. 21:45)
 • <b>Braga</b> 16 % · cote juste 6.24 — Maritimo – Braga (lun. 19:00)
-• <b>Santa Clara</b> 16 % · cote juste 6.38 — Santa Clara – Estrela (dim. 16:30)
+• <b>Gil Vicente</b> 16 % · cote juste 6.33 — Gil Vicente – Arouca (lun. 19:45)
+• <b>Santa Clara</b> 15 % · cote juste 6.54 — Santa Clara – Estrela (dim. 16:30)
 • <b>KAA Gent</b> 15 % · cote juste 6.69 — KAA Gent – Antwerp (dim. 18:30)
-• <b>Racing Genk</b> 14 % · cote juste 7.11 — Racing Genk – Lommel SK (dim. 16:00)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 45 picks, penalty dans 36 % (prévu 40 %) → rentable si cote moy. > 2.81
-🔄 Collecte : 403 requêtes
+🔄 Collecte : 347 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
