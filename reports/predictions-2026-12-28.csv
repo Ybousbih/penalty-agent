@@ -1,7 +1,46 @@
 date;heure;ligue;domicile;exterieur;arbitre;proba_penalty_%;cote_juste;proba_pen_domicile_%;proba_pen_exterieur_%;moyenne_ligue_%;facteur_arbitre;dom_obtient;dom_concede;ext_obtient;ext_concede;peu_de_donnees;proba_dom_marque_sur_penalty_%;proba_ext_marque_sur_penalty_%;proba_dom_marque_%;proba_ext_marque_%;proba_les_2_marquent_%;cote_juste_les_2_marquent
-28/12/2026;21:45;Portuguese Primeira Liga;FC Porto;C.D. Nacional;;36.3;2.76;30.4;8.4;28.8;1.00;1.27;0.80;0.86;1.12;;25.7;6.6;88.1;55.9;52.6;1.90
-28/12/2026;19:00;Portuguese Primeira Liga;Maritimo;Braga;;27.7;3.61;10.7;19.0;28.8;1.00;0.90;1.03;1.20;0.76;;8.5;16.0;66.1;85.0;56.8;1.76
-28/12/2026;19:45;Portuguese Primeira Liga;Gil Vicente;Arouca;;27.6;3.63;19.3;10.2;28.8;1.00;1.03;0.86;0.89;1.05;;15.8;8.5;71.6;64.1;50.6;1.98
-28/12/2026;09:00;Australian A-League Men;Sydney FC;Macarthur FC;;21.0;4.77;16.0;5.9;19.4;1.00;1.01;0.91;0.89;1.15;;12.8;4.6;81.8;64.4;54.7;1.83
-29/12/2026;19:00;English League Championship;Wrexham;Blackburn Rovers;;14.7;6.81;10.0;5.2;17.3;1.00;0.82;0.90;0.87;1.07;;7.6;4.2;77.4;59.8;50.9;1.97
-29/12/2026;09:45;Australian A-League Men;Melbourne Victory;Wellington Phoenix;;13.4;7.44;7.6;6.3;19.4;1.00;0.69;1.00;0.92;0.87;;5.8;4.7;67.8;73.1;52.8;1.89
+28/12/2026;21:45;Portuguese Primeira Liga;FC Porto;C.D. Nacional;;37.9;2.64;33.5;6.5;26.9;1.00;1.27;0.83;0.85;1.07;;27.7;5.1;88.1;55.9;52.7;1.90
+29/12/2026;21:45;Portuguese Primeira Liga;Benfica;Sporting CP;;29.6;3.38;21.2;10.7;26.9;1.00;1.52;0.70;1.17;0.84;;18.6;9.3;85.6;72.5;59.8;1.67
+29/12/2026;20:45;English League Two;Grimsby Town;Oldham Athletic;;26.8;3.74;19.5;9.0;24.1;1.00;1.03;1.01;0.99;1.03;;14.1;6.2;81.5;66.2;55.2;1.81
+28/12/2026;19:45;Portuguese Primeira Liga;Gil Vicente;Arouca;João Gonçalves;26.4;3.79;18.4;9.7;26.9;1.03;1.01;0.87;0.91;1.02;;14.9;8.0;71.6;64.1;50.8;1.97
+29/12/2026;20:45;English League Two;Accrington Stanley;Rotherham United;;26.3;3.80;19.1;8.8;24.1;1.00;0.98;0.98;1.04;1.03;;14.1;7.0;83.6;67.6;56.7;1.76
+29/12/2026;20:45;English League Two;Crewe Alexandra;Tranmere Rovers;;26.3;3.81;18.3;9.8;24.1;1.00;1.03;1.04;0.99;1.02;;14.2;6.8;78.6;73.0;57.2;1.75
+29/12/2026;20:45;English League Two;Colchester United;Crawley Town;;26.3;3.81;19.3;8.7;24.1;1.00;1.03;1.00;1.00;0.99;;13.5;6.4;77.2;65.1;53.2;1.88
+28/12/2026;19:00;Portuguese Primeira Liga;Maritimo;Braga;Miguel Fonseca;26.0;3.84;8.4;19.2;26.9;0.95;0.91;1.02;1.21;0.77;;6.6;15.9;66.1;85.0;56.5;1.77
+29/12/2026;20:45;English League Two;Port Vale;Bristol Rovers;;24.9;4.02;17.4;9.1;24.1;1.00;1.00;0.99;0.98;1.00;;13.2;6.7;81.2;64.5;54.4;1.84
+29/12/2026;20:45;English League Two;Newport County;Shrewsbury Town;;24.9;4.02;17.9;8.5;24.1;1.00;1.01;0.99;0.98;0.96;;13.4;6.6;84.2;66.5;56.4;1.77
+29/12/2026;19:45;Portuguese Primeira Liga;Casa Pia;FC Famalicao;;24.7;4.05;10.1;16.2;26.9;1.00;0.79;1.18;0.89;0.98;;8.0;13.1;67.2;76.6;53.9;1.86
+29/12/2026;20:45;English League Two;York City;Fleetwood Town;;24.7;4.05;16.9;9.4;24.1;1.00;1.01;1.00;0.98;0.99;;12.2;7.2;78.9;70.7;56.3;1.78
+29/12/2026;20:45;English League Two;Northampton Town;Cheltenham Town;;24.2;4.13;15.7;10.1;24.1;1.00;0.98;0.95;1.04;1.02;;12.0;7.1;76.4;70.0;55.0;1.82
+29/12/2026;20:45;English League Two;Walsall;Chesterfield;;24.2;4.14;16.1;9.6;24.1;1.00;0.98;0.99;0.98;1.01;;11.9;6.7;77.6;70.6;55.7;1.80
+29/12/2026;20:45;English League Two;Gillingham;Barnet;;24.0;4.17;14.3;11.3;24.1;1.00;1.04;1.01;0.99;0.98;;11.6;9.0;75.8;75.2;56.9;1.76
+29/12/2026;20:45;English League Two;Swindon Town;Exeter City;;23.5;4.26;15.7;9.2;24.1;1.00;0.98;1.00;0.97;0.96;;11.0;7.2;70.3;64.1;50.4;1.99
+29/12/2026;20:45;English League Championship;West Bromwich Albion;Preston North End;;23.3;4.28;19.6;4.7;17.6;1.00;1.17;0.86;0.87;1.18;;15.2;3.7;86.7;53.1;50.9;1.96
+29/12/2026;20:45;English League Two;Rochdale;Salford City;;23.1;4.33;14.2;10.4;24.1;1.00;0.98;1.00;0.96;1.00;;11.0;7.9;77.3;74.0;57.1;1.75
+29/12/2026;20:45;English League Championship;Middlesbrough;Bolton Wanderers;;22.5;4.44;18.5;5.0;17.6;1.00;1.26;0.74;1.03;1.06;;14.5;4.0;87.8;64.1;56.6;1.77
+29/12/2026;21:00;English League Championship;Birmingham City;Cardiff City;;22.3;4.48;14.8;8.8;17.6;1.00;1.08;0.97;1.26;1.11;;11.6;7.3;86.6;76.6;62.2;1.61
+29/12/2026;21:15;English League Championship;Southampton;West Ham United;;22.1;4.52;14.2;9.3;17.6;1.00;1.14;1.11;1.24;0.94;;11.2;6.9;80.6;80.1;61.2;1.63
+29/12/2026;20:45;English League One;Cambridge United;Doncaster Rovers;;20.7;4.84;14.5;7.3;19.3;1.00;0.97;1.00;1.03;1.02;;10.9;5.2;77.5;71.0;55.9;1.79
+29/12/2026;21:00;English League One;Reading;Peterborough United;;20.5;4.87;14.5;7.0;19.3;1.00;1.01;1.01;1.02;0.95;;9.6;5.6;83.9;66.9;56.5;1.77
+29/12/2026;21:15;English Premier League;Everton;Manchester City;;20.0;5.00;7.6;13.4;19.9;1.00;0.95;1.06;1.19;0.77;;5.8;10.7;68.8;84.7;57.7;1.73
+29/12/2026;20:45;English League One;Wycombe Wanderers;Stevenage;;19.9;5.01;12.9;8.1;19.3;1.00;0.99;1.02;0.98;1.02;;9.4;5.9;75.1;68.7;54.0;1.85
+29/12/2026;20:45;English League One;Barnsley;Burton Albion;;19.6;5.11;12.4;8.2;19.3;1.00;0.99;0.99;1.00;1.02;;9.6;5.5;78.5;75.8;58.3;1.71
+29/12/2026;20:45;English League One;Stockport County;Huddersfield Town;;19.4;5.16;12.9;7.5;19.3;1.00;0.99;0.98;0.97;1.00;;9.5;5.8;79.3;70.7;56.4;1.77
+29/12/2026;20:45;English League Championship;Norwich City;Charlton Athletic;;19.4;5.16;15.1;5.0;17.6;1.00;0.99;0.98;0.85;1.09;;11.9;3.8;84.6;62.9;54.9;1.82
+29/12/2026;20:30;English Premier League;Tottenham Hotspur;Brighton & Hove Albion;;19.3;5.18;9.0;11.3;19.9;1.00;1.04;0.89;1.28;0.81;;6.9;8.9;62.7;75.7;51.7;1.93
+29/12/2026;20:45;English League One;AFC Wimbledon;Luton Town;;19.2;5.20;9.7;10.5;19.3;1.00;0.99;0.95;1.08;0.99;;7.5;8.6;71.0;80.9;57.2;1.75
+29/12/2026;20:45;English League One;Blackpool;Bradford City;;19.0;5.26;10.7;9.3;19.3;1.00;1.00;1.01;1.00;0.97;;7.2;7.0;67.4;69.8;51.4;1.94
+29/12/2026;20:45;English League One;Leyton Orient;Leicester City;;18.8;5.33;12.2;7.5;19.3;1.00;0.99;1.03;0.89;1.00;;9.0;5.8;76.5;71.3;55.6;1.80
+29/12/2026;20:45;English League One;Plymouth Argyle;Milton Keynes Dons;;18.7;5.36;10.7;8.9;19.3;1.00;0.99;1.00;0.98;0.98;;8.3;6.9;76.4;77.7;58.3;1.72
+29/12/2026;20:45;English League One;Sheffield Wednesday;Mansfield Town;;18.6;5.38;8.8;10.8;19.3;1.00;0.78;1.22;0.98;1.01;;6.5;7.8;71.3;73.3;54.3;1.84
+29/12/2026;20:45;English League One;Wigan Athletic;Notts County;;18.4;5.45;9.9;9.4;19.3;1.00;0.96;0.97;1.00;0.99;;7.5;7.1;67.0;70.9;51.7;1.93
+29/12/2026;20:45;English League One;Bromley;Oxford United;;17.9;5.58;11.1;7.7;19.3;1.00;0.98;0.98;0.87;1.03;;8.6;5.9;70.1;76.8;55.2;1.81
+29/12/2026;20:45;English League Championship;Burnley;Lincoln City;;17.4;5.74;9.4;8.9;17.6;1.00;0.84;1.23;0.89;1.10;;6.9;7.0;77.4;74.8;57.4;1.74
+29/12/2026;20:30;English Premier League;Hull City;Leeds United;;17.1;5.86;9.1;8.8;19.9;1.00;0.79;1.10;0.98;0.91;;7.5;7.0;65.4;68.5;50.2;1.99
+29/12/2026;20:45;English League Championship;Millwall;Portsmouth;;16.5;6.05;11.6;5.6;17.6;1.00;1.10;0.96;0.90;0.85;;9.1;4.3;74.8;65.2;52.4;1.91
+29/12/2026;20:45;English League Championship;Watford;Wolverhampton Wanderers;;16.0;6.24;7.1;9.6;17.6;1.00;0.89;1.13;1.14;0.74;;5.4;7.4;66.4;82.2;55.6;1.80
+29/12/2026;20:45;English League Championship;Derby County;Sheffield United;;16.0;6.27;8.3;8.4;17.6;1.00;0.86;1.20;0.93;0.91;;6.3;6.5;67.5;76.0;53.8;1.86
+29/12/2026;20:45;English League Championship;Swansea City;Queens Park Rangers;;15.9;6.27;10.2;6.4;17.6;1.00;0.95;1.00;0.97;0.88;;8.4;5.1;77.6;69.0;55.1;1.82
+29/12/2026;19:00;English League Championship;Wrexham;Blackburn Rovers;;15.5;6.47;11.3;4.7;17.6;1.00;0.82;0.88;0.86;1.08;;8.6;3.8;77.4;59.9;51.1;1.96
+29/12/2026;20:45;English League Championship;Bristol City;Stoke City;;15.4;6.49;9.0;7.0;17.6;1.00;0.87;1.03;0.89;1.01;;7.1;5.5;68.8;74.1;53.6;1.86
+29/12/2026;09:45;Australian A-League Men;Melbourne Victory;Wellington Phoenix;;13.8;7.25;8.3;6.0;19.6;1.00;0.70;1.00;0.91;0.88;;6.3;4.5;67.7;73.1;52.8;1.89

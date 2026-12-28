@@ -1,22 +1,22 @@
-⚽ <b>Agent Penalty</b> — lun. 28/12 07:25
-6 matchs à venir analysés · 1 ≥ 35 % · base : 18135 matchs terminés
+⚽ <b>Agent Penalty</b> — lun. 28/12 18:13
+45 matchs à venir analysés · 1 ≥ 35 % · base : 18136 matchs terminés
 
 1. <b>FC Porto – C.D. Nacional</b>
    Portuguese Primeira Liga · lun. 21:45
-   🎯 <b>36 %</b> · cote juste <b>2.76</b> · moy. ligue 29 %
-   ⚽ Pen. marqué : FC Porto 26 % · C.D. Nacional 7 %
+   🎯 <b>38 %</b> · cote juste <b>2.64</b> · moy. ligue 27 %
+   ⚽ Pen. marqué : FC Porto 28 % · C.D. Nacional 5 %
    🥅 Les 2 marquent 53 % · dom. marque 88 % · ext. marque 56 %
-   FC Porto obtient ×1.27 · FC Porto concède ×0.80 · C.D. Nacional obtient ×0.86 · arbitre pas encore désigné
-   👤 FC Porto : tireur Aghehowa 3/3, obtient Silva (2), face à Vitor qui concède (2)
+   FC Porto obtient ×1.27 · FC Porto concède ×0.83 · C.D. Nacional obtient ×0.85 · arbitre pas encore désigné
+   👤 FC Porto : tireur Aghehowa 2/2, obtient Silva (2), face à Vitor qui concède (2)
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>FC Porto</b> 26 % · cote juste 3.89 — FC Porto – C.D. Nacional (lun. 21:45)
-• <b>Braga</b> 16 % · cote juste 6.26 — Maritimo – Braga (lun. 19:00)
-• <b>Gil Vicente</b> 16 % · cote juste 6.32 — Gil Vicente – Arouca (lun. 19:45)
-• <b>Sydney FC</b> 13 % · cote juste 7.83 — Sydney FC – Macarthur FC (lun. 09:00)
-• <b>Arouca</b> 9 % · cote juste 11.70 — Gil Vicente – Arouca (lun. 19:45)
+• <b>FC Porto</b> 28 % · cote juste 3.62 — FC Porto – C.D. Nacional (lun. 21:45)
+• <b>Benfica</b> 19 % · cote juste 5.38 — Benfica – Sporting CP (mar. 21:45)
+• <b>Braga</b> 16 % · cote juste 6.31 — Maritimo – Braga (lun. 19:00)
+• <b>West Bromwich Albion</b> 15 % · cote juste 6.57 — West Bromwich Albion – Preston North End (mar. 20:45)
+• <b>Gil Vicente</b> 15 % · cote juste 6.73 — Gil Vicente – Arouca (lun. 19:45)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 45 picks, penalty dans 36 % (prévu 40 %) → rentable si cote moy. > 2.81
-🔄 Collecte : 371 requêtes
+🔄 Collecte : 351 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.

@@ -6,14 +6,14 @@ Chaque coefficient est réglé sur les 8 semaines précédant la période (sans 
 
 | Étape | Coefficient retenu | Gain vs moyenne | 10 % + probables : réel (prévu) | Matchs ≥33 % | Matchs ≥35 % | Équipe marque sur pen. |
 |---|---|---|---|---|---|---|
-| Version actuelle | — | -0.15 % | 31 % (35 %) | 63 → 35 % | 31 → 35 % | +0.85 % |
-| + présence dans la surface | inchangé | -0.15 % | 31 % (35 %) | 63 → 35 % | 31 → 35 % | +0.85 % |
-| + poids des saisons | inchangé | -0.15 % | 31 % (35 %) | 63 → 35 % | 31 → 35 % | +0.85 % |
-| + ancienneté des matchs | half_life_days=365.0 | -0.14 % | 29 % (34 %) | 50 → 32 % | 27 → 33 % | +0.87 % |
-| + effectif (continuité) | inchangé | -0.14 % | 29 % (34 %) | 50 → 32 % | 27 → 33 % | +0.87 % |
-| + domicile / extérieur | inchangé | -0.14 % | 29 % (34 %) | 50 → 32 % | 27 → 33 % | +0.87 % |
-| + mois de la rencontre | inchangé | -0.14 % | 29 % (34 %) | 50 → 32 % | 27 → 33 % | +0.87 % |
-| + écart de niveau | dominance_beta=1.0 | -0.22 % | 31 % (36 %) | 66 → 33 % | 35 → 26 % | +0.91 % |
+| Version actuelle | — | -0.22 % | 31 % (36 %) | 66 → 33 % | 35 → 26 % | +0.91 % |
+| + présence dans la surface | inchangé | -0.22 % | 31 % (36 %) | 66 → 33 % | 35 → 26 % | +0.91 % |
+| + poids des saisons | inchangé | -0.22 % | 31 % (36 %) | 66 → 33 % | 35 → 26 % | +0.91 % |
+| + ancienneté des matchs | inchangé | -0.22 % | 31 % (36 %) | 66 → 33 % | 35 → 26 % | +0.91 % |
+| + effectif (continuité) | inchangé | -0.22 % | 31 % (36 %) | 66 → 33 % | 35 → 26 % | +0.91 % |
+| + domicile / extérieur | inchangé | -0.22 % | 31 % (36 %) | 66 → 33 % | 35 → 26 % | +0.91 % |
+| + mois de la rencontre | inchangé | -0.22 % | 31 % (36 %) | 66 → 33 % | 35 → 26 % | +0.91 % |
+| + écart de niveau | inchangé | -0.22 % | 31 % (36 %) | 66 → 33 % | 35 → 26 % | +0.91 % |
 | + xG | inchangé | -0.22 % | 31 % (36 %) | 66 → 33 % | 35 → 26 % | +0.91 % |
 
 ### Buts (l'équipe marque / les deux marquent)
@@ -28,10 +28,10 @@ Chaque coefficient est réglé sur les 8 semaines précédant la période (sans 
 
 ### Poids de la saison dernière (log-loss sur les 8 semaines avant la période, plus bas = mieux)
 
-- saison dernière = 0.3 : 0.54575
-- saison dernière = 0.5 (1 vs 2) : 0.54597
-- saison dernière = 0.714 (ta proposition : 1 vs 1,4) : 0.54630
-- saison dernière = 1.0 (même poids) : 0.54675
+- saison dernière = 0.3 : 0.54574
+- saison dernière = 0.5 (1 vs 2) : 0.54578
+- saison dernière = 0.714 (ta proposition : 1 vs 1,4) : 0.54592
+- saison dernière = 1.0 (même poids) : 0.54616
 
 **Réglages finaux penalties** : `{'team_prior': 60, 'referee_prior': 25, 'prev_season_weight': 0.3, 'half_life_days': 365.0, 'box_gamma': 0.0, 'venue_mix': 0.0, 'dominance_beta': 1.0, 'dominance_cap': 1.2, 'continuity_eta': 0.0, 'month_tau': 0.0, 'xg_gamma': 1.0, 'player_kappa': 0.0, 'shrink': 1.25}`
 
