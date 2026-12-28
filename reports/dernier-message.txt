@@ -1,5 +1,5 @@
-⚽ <b>Agent Penalty</b> — dim. 27/12 14:55
-19 matchs à venir analysés · 1 ≥ 35 % · base : 18118 matchs terminés
+⚽ <b>Agent Penalty</b> — lun. 28/12 07:25
+6 matchs à venir analysés · 1 ≥ 35 % · base : 18135 matchs terminés
 
 1. <b>FC Porto – C.D. Nacional</b>
    Portuguese Primeira Liga · lun. 21:45
@@ -10,13 +10,13 @@
    👤 FC Porto : tireur Aghehowa 3/3, obtient Silva (2), face à Vitor qui concède (2)
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>FC Porto</b> 26 % · cote juste 3.90 — FC Porto – C.D. Nacional (lun. 21:45)
-• <b>Braga</b> 16 % · cote juste 6.24 — Maritimo – Braga (lun. 19:00)
-• <b>Gil Vicente</b> 16 % · cote juste 6.33 — Gil Vicente – Arouca (lun. 19:45)
-• <b>Santa Clara</b> 15 % · cote juste 6.54 — Santa Clara – Estrela (dim. 16:30)
-• <b>KAA Gent</b> 15 % · cote juste 6.69 — KAA Gent – Antwerp (dim. 18:30)
+• <b>FC Porto</b> 26 % · cote juste 3.89 — FC Porto – C.D. Nacional (lun. 21:45)
+• <b>Braga</b> 16 % · cote juste 6.26 — Maritimo – Braga (lun. 19:00)
+• <b>Gil Vicente</b> 16 % · cote juste 6.32 — Gil Vicente – Arouca (lun. 19:45)
+• <b>Sydney FC</b> 13 % · cote juste 7.83 — Sydney FC – Macarthur FC (lun. 09:00)
+• <b>Arouca</b> 9 % · cote juste 11.70 — Gil Vicente – Arouca (lun. 19:45)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 45 picks, penalty dans 36 % (prévu 40 %) → rentable si cote moy. > 2.81
-🔄 Collecte : 347 requêtes
+🔄 Collecte : 371 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.

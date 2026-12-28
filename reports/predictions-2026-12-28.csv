@@ -1,0 +1,7 @@
+date;heure;ligue;domicile;exterieur;arbitre;proba_penalty_%;cote_juste;proba_pen_domicile_%;proba_pen_exterieur_%;moyenne_ligue_%;facteur_arbitre;dom_obtient;dom_concede;ext_obtient;ext_concede;peu_de_donnees;proba_dom_marque_sur_penalty_%;proba_ext_marque_sur_penalty_%;proba_dom_marque_%;proba_ext_marque_%;proba_les_2_marquent_%;cote_juste_les_2_marquent
+28/12/2026;21:45;Portuguese Primeira Liga;FC Porto;C.D. Nacional;;36.3;2.76;30.4;8.4;28.8;1.00;1.27;0.80;0.86;1.12;;25.7;6.6;88.1;55.9;52.6;1.90
+28/12/2026;19:00;Portuguese Primeira Liga;Maritimo;Braga;;27.7;3.61;10.7;19.0;28.8;1.00;0.90;1.03;1.20;0.76;;8.5;16.0;66.1;85.0;56.8;1.76
+28/12/2026;19:45;Portuguese Primeira Liga;Gil Vicente;Arouca;;27.6;3.63;19.3;10.2;28.8;1.00;1.03;0.86;0.89;1.05;;15.8;8.5;71.6;64.1;50.6;1.98
+28/12/2026;09:00;Australian A-League Men;Sydney FC;Macarthur FC;;21.0;4.77;16.0;5.9;19.4;1.00;1.01;0.91;0.89;1.15;;12.8;4.6;81.8;64.4;54.7;1.83
+29/12/2026;19:00;English League Championship;Wrexham;Blackburn Rovers;;14.7;6.81;10.0;5.2;17.3;1.00;0.82;0.90;0.87;1.07;;7.6;4.2;77.4;59.8;50.9;1.97
+29/12/2026;09:45;Australian A-League Men;Melbourne Victory;Wellington Phoenix;;13.4;7.44;7.6;6.3;19.4;1.00;0.69;1.00;0.92;0.87;;5.8;4.7;67.8;73.1;52.8;1.89
