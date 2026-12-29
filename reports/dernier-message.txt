@@ -1,22 +1,52 @@
-⚽ <b>Agent Penalty</b> — lun. 28/12 18:13
-45 matchs à venir analysés · 1 ≥ 35 % · base : 18136 matchs terminés
+⚽ <b>Agent Penalty</b> — mar. 29/12 07:25
+43 matchs à venir analysés · 0 ≥ 35 % · base : 18139 matchs terminés
 
-1. <b>FC Porto – C.D. Nacional</b>
-   Portuguese Primeira Liga · lun. 21:45
-   🎯 <b>38 %</b> · cote juste <b>2.64</b> · moy. ligue 27 %
-   ⚽ Pen. marqué : FC Porto 28 % · C.D. Nacional 5 %
-   🥅 Les 2 marquent 53 % · dom. marque 88 % · ext. marque 56 %
-   FC Porto obtient ×1.27 · FC Porto concède ×0.83 · C.D. Nacional obtient ×0.85 · arbitre pas encore désigné
-   👤 FC Porto : tireur Aghehowa 2/2, obtient Silva (2), face à Vitor qui concède (2)
+Aucun match au-dessus du seuil. Les 5 plus probables :
+
+1. <b>Benfica – Sporting CP</b>
+   Portuguese Primeira Liga · mar. 21:45
+   🎯 <b>29 %</b> · cote juste <b>3.42</b> · moy. ligue 27 %
+   ⚽ Pen. marqué : Benfica 18 % · Sporting CP 9 %
+   🥅 Les 2 marquent 60 % · dom. marque 85 % · ext. marque 72 %
+   Benfica obtient ×1.52 · Benfica concède ×0.70 · Sporting CP concède ×0.84 · arbitre pas encore désigné
+   👤 Benfica : tireur Pavlidis 7/7, face à Inacio qui concède (2) | Sporting CP : tireur Suarez 7/7, obtient Araujo (2)
+
+2. <b>Grimsby Town – Oldham Athletic</b>
+   English League Two · mar. 20:45
+   🎯 <b>27 %</b> · cote juste <b>3.74</b> · moy. ligue 24 %
+   ⚽ Pen. marqué : Grimsby Town 14 % · Oldham Athletic 6 %
+   🥅 Les 2 marquent 55 % · dom. marque 82 % · ext. marque 66 %
+   arbitre pas encore désigné
+
+3. <b>Accrington Stanley – Rotherham United</b>
+   English League Two · mar. 20:45
+   🎯 <b>26 %</b> · cote juste <b>3.80</b> · moy. ligue 24 %
+   ⚽ Pen. marqué : Accrington Stanley 14 % · Rotherham United 7 %
+   🥅 Les 2 marquent 57 % · dom. marque 84 % · ext. marque 68 %
+   arbitre pas encore désigné
+
+4. <b>Crewe Alexandra – Tranmere Rovers</b>
+   English League Two · mar. 20:45
+   🎯 <b>26 %</b> · cote juste <b>3.81</b> · moy. ligue 24 %
+   ⚽ Pen. marqué : Crewe Alexandra 14 % · Tranmere Rovers 7 %
+   🥅 Les 2 marquent 57 % · dom. marque 79 % · ext. marque 73 %
+   arbitre pas encore désigné
+
+5. <b>Colchester United – Crawley Town</b>
+   English League Two · mar. 20:45
+   🎯 <b>26 %</b> · cote juste <b>3.81</b> · moy. ligue 24 %
+   ⚽ Pen. marqué : Colchester United 14 % · Crawley Town 6 %
+   🥅 Les 2 marquent 53 % · dom. marque 77 % · ext. marque 65 %
+   arbitre pas encore désigné
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>FC Porto</b> 28 % · cote juste 3.62 — FC Porto – C.D. Nacional (lun. 21:45)
-• <b>Benfica</b> 19 % · cote juste 5.38 — Benfica – Sporting CP (mar. 21:45)
-• <b>Braga</b> 16 % · cote juste 6.31 — Maritimo – Braga (lun. 19:00)
+• <b>Benfica</b> 18 % · cote juste 5.45 — Benfica – Sporting CP (mar. 21:45)
 • <b>West Bromwich Albion</b> 15 % · cote juste 6.57 — West Bromwich Albion – Preston North End (mar. 20:45)
-• <b>Gil Vicente</b> 15 % · cote juste 6.73 — Gil Vicente – Arouca (lun. 19:45)
+• <b>Middlesbrough</b> 14 % · cote juste 6.90 — Middlesbrough – Bolton Wanderers (mar. 20:45)
+• <b>Crewe Alexandra</b> 14 % · cote juste 7.05 — Crewe Alexandra – Tranmere Rovers (mar. 20:45)
+• <b>Accrington Stanley</b> 14 % · cote juste 7.08 — Accrington Stanley – Rotherham United (mar. 20:45)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
-📊 Bilan 30 j : 45 picks, penalty dans 36 % (prévu 40 %) → rentable si cote moy. > 2.81
-🔄 Collecte : 351 requêtes
+📊 Bilan 30 j : 46 picks, penalty dans 35 % (prévu 40 %) → rentable si cote moy. > 2.88
+🔄 Collecte : 358 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
