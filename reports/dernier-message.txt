@@ -1,52 +1,28 @@
-⚽ <b>Agent Penalty</b> — mar. 29/12 16:25
-56 matchs à venir analysés · 0 ≥ 35 % · base : 18140 matchs terminés
+⚽ <b>Agent Penalty</b> — mer. 30/12 07:25
+19 matchs à venir analysés · 2 ≥ 35 % · base : 18181 matchs terminés
 
-Aucun match au-dessus du seuil. Les 5 plus probables :
-
-1. <b>Rangers – Dundee</b>
-   Scottish Premiership · mer. 20:45
-   🎯 <b>33 %</b> · cote juste <b>3.04</b> · moy. ligue 29 %
-   ⚽ Pen. marqué : Rangers 21 % · Dundee 7 %
-   🥅 Les 2 marquent 59 % · dom. marque 88 % · ext. marque 69 %
+1. <b>Al Kholood – Al Hazem</b>
+   Saudi Pro League · jeu. 16:10
+   🎯 <b>37 %</b> · cote juste <b>2.70</b> · moy. ligue 34 %
+   ⚽ Pen. marqué : Al Kholood 15 % · Al Hazem 13 %
+   🥅 Les 2 marquent 62 % · dom. marque 83 % · ext. marque 79 %
    arbitre pas encore désigné
 
-2. <b>Hibernian – St Mirren</b>
-   Scottish Premiership · mer. 20:45
-   🎯 <b>32 %</b> · cote juste <b>3.09</b> · moy. ligue 29 %
-   ⚽ Pen. marqué : Hibernian 18 % · St Mirren 8 %
-   🥅 Les 2 marquent 58 % · dom. marque 80 % · ext. marque 74 %
+2. <b>Al Ittihad – Al Taawoun</b>
+   Saudi Pro League · jeu. 18:00
+   🎯 <b>36 %</b> · cote juste <b>2.75</b> · moy. ligue 34 %
+   ⚽ Pen. marqué : Al Ittihad 22 % · Al Taawoun 9 %
+   🥅 Les 2 marquent 57 % · dom. marque 81 % · ext. marque 70 %
    arbitre pas encore désigné
-
-3. <b>St Johnstone – Heart of Midlothian</b>
-   Scottish Premiership · mer. 20:45
-   🎯 <b>30 %</b> · cote juste <b>3.29</b> · moy. ligue 29 %
-   ⚽ Pen. marqué : St Johnstone 10 % · Heart of Midlothian 15 %
-   🥅 Les 2 marquent 64 % · dom. marque 78 % · ext. marque 90 %
-   Heart of Midlothian obtient ×1.19 · Heart of Midlothian concède ×0.89 · arbitre pas encore désigné
-
-4. <b>Dundee United – Celtic</b>
-   Scottish Premiership · mer. 20:45
-   🎯 <b>30 %</b> · cote juste <b>3.31</b> · moy. ligue 29 %
-   ⚽ Pen. marqué : Dundee United 13 % · Celtic 12 %
-   🥅 Les 2 marquent 61 % · dom. marque 77 % · ext. marque 83 %
-   Celtic concède ×1.17 · arbitre pas encore désigné
-
-5. <b>Benfica – Sporting CP</b>
-   Portuguese Primeira Liga · mar. 21:45
-   🎯 <b>29 %</b> · cote juste <b>3.42</b> · moy. ligue 27 %
-   ⚽ Pen. marqué : Benfica 18 % · Sporting CP 9 %
-   🥅 Les 2 marquent 60 % · dom. marque 85 % · ext. marque 72 %
-   Benfica obtient ×1.52 · Benfica concède ×0.70 · Sporting CP concède ×0.84 · arbitre pas encore désigné
-   👤 Benfica : tireur Pavlidis 7/7, face à Inacio qui concède (2) | Sporting CP : tireur Suarez 7/7, obtient Araujo (2)
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>Rangers</b> 21 % · cote juste 4.88 — Rangers – Dundee (mer. 20:45)
-• <b>Benfica</b> 18 % · cote juste 5.45 — Benfica – Sporting CP (mar. 21:45)
+• <b>Al Ittihad</b> 22 % · cote juste 4.62 — Al Ittihad – Al Taawoun (jeu. 18:00)
+• <b>Rangers</b> 20 % · cote juste 4.88 — Rangers – Dundee (mer. 20:45)
+• <b>Al Ettifaq</b> 20 % · cote juste 5.02 — Al Ettifaq – Al Fayha (jeu. 14:10)
 • <b>Hibernian</b> 18 % · cote juste 5.52 — Hibernian – St Mirren (mer. 20:45)
-• <b>Heart of Midlothian</b> 15 % · cote juste 6.51 — St Johnstone – Heart of Midlothian (mer. 20:45)
-• <b>West Bromwich Albion</b> 15 % · cote juste 6.56 — West Bromwich Albion – Preston North End (mar. 20:45)
+• <b>Heart of Midlothian</b> 15 % · cote juste 6.50 — St Johnstone – Heart of Midlothian (mer. 20:45)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 46 picks, penalty dans 35 % (prévu 40 %) → rentable si cote moy. > 2.88
-🔄 Collecte : 353 requêtes
+🔄 Collecte : 406 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
