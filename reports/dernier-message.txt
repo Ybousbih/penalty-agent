@@ -1,5 +1,5 @@
-⚽ <b>Agent Penalty</b> — mer. 30/12 07:25
-19 matchs à venir analysés · 2 ≥ 35 % · base : 18181 matchs terminés
+⚽ <b>Agent Penalty</b> — mer. 30/12 15:42
+18 matchs à venir analysés · 2 ≥ 35 % · base : 18182 matchs terminés
 
 1. <b>Al Kholood – Al Hazem</b>
    Saudi Pro League · jeu. 16:10
@@ -18,11 +18,11 @@
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
 • <b>Al Ittihad</b> 22 % · cote juste 4.62 — Al Ittihad – Al Taawoun (jeu. 18:00)
 • <b>Rangers</b> 20 % · cote juste 4.88 — Rangers – Dundee (mer. 20:45)
-• <b>Al Ettifaq</b> 20 % · cote juste 5.02 — Al Ettifaq – Al Fayha (jeu. 14:10)
+• <b>Al Ettifaq</b> 20 % · cote juste 5.03 — Al Ettifaq – Al Fayha (jeu. 14:10)
 • <b>Hibernian</b> 18 % · cote juste 5.52 — Hibernian – St Mirren (mer. 20:45)
-• <b>Heart of Midlothian</b> 15 % · cote juste 6.50 — St Johnstone – Heart of Midlothian (mer. 20:45)
+• <b>Heart of Midlothian</b> 15 % · cote juste 6.51 — St Johnstone – Heart of Midlothian (mer. 20:45)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 46 picks, penalty dans 35 % (prévu 40 %) → rentable si cote moy. > 2.88
-🔄 Collecte : 406 requêtes
+🔄 Collecte : 363 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
