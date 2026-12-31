@@ -1,5 +1,5 @@
-⚽ <b>Agent Penalty</b> — mer. 30/12 15:42
-18 matchs à venir analysés · 2 ≥ 35 % · base : 18182 matchs terminés
+⚽ <b>Agent Penalty</b> — jeu. 31/12 07:25
+40 matchs à venir analysés · 3 ≥ 35 % · base : 18196 matchs terminés
 
 1. <b>Al Kholood – Al Hazem</b>
    Saudi Pro League · jeu. 16:10
@@ -15,14 +15,21 @@
    🥅 Les 2 marquent 57 % · dom. marque 81 % · ext. marque 70 %
    arbitre pas encore désigné
 
+3. <b>Neom SC – Al Ahli</b>
+   Saudi Pro League · ven. 15:00
+   🎯 <b>36 %</b> · cote juste <b>2.77</b> · moy. ligue 34 %
+   ⚽ Pen. marqué : Neom SC 15 % · Al Ahli 18 %
+   🥅 Les 2 marquent 59 % · dom. marque 75 % · ext. marque 82 %
+   Al Ahli obtient ×1.12 · arbitre pas encore désigné
+
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>Al Ittihad</b> 22 % · cote juste 4.62 — Al Ittihad – Al Taawoun (jeu. 18:00)
-• <b>Rangers</b> 20 % · cote juste 4.88 — Rangers – Dundee (mer. 20:45)
+• <b>Al Ittihad</b> 22 % · cote juste 4.63 — Al Ittihad – Al Taawoun (jeu. 18:00)
 • <b>Al Ettifaq</b> 20 % · cote juste 5.03 — Al Ettifaq – Al Fayha (jeu. 14:10)
-• <b>Hibernian</b> 18 % · cote juste 5.52 — Hibernian – St Mirren (mer. 20:45)
-• <b>Heart of Midlothian</b> 15 % · cote juste 6.51 — St Johnstone – Heart of Midlothian (mer. 20:45)
+• <b>Al Ahli</b> 18 % · cote juste 5.69 — Neom SC – Al Ahli (ven. 15:00)
+• <b>Middlesbrough</b> 17 % · cote juste 5.74 — Middlesbrough – Preston North End (ven. 16:00)
+• <b>Abha</b> 15 % · cote juste 6.47 — Abha – Al Fateh (ven. 13:50)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 46 picks, penalty dans 35 % (prévu 40 %) → rentable si cote moy. > 2.88
-🔄 Collecte : 363 requêtes
+🔄 Collecte : 386 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
