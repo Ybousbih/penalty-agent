@@ -1,9 +1,9 @@
-⚽ <b>Agent Penalty</b> — ven. 01/01 07:25
-74 matchs à venir analysés · 4 ≥ 35 % · base : 18201 matchs terminés
+⚽ <b>Agent Penalty</b> — ven. 01/01 16:21
+49 matchs à venir analysés · 3 ≥ 35 % · base : 18204 matchs terminés
 
 1. <b>Al Qadsiah – Al Khaleej</b>
    Saudi Pro League · sam. 17:30
-   🎯 <b>38 %</b> · cote juste <b>2.63</b> · moy. ligue 34 %
+   🎯 <b>38 %</b> · cote juste <b>2.61</b> · moy. ligue 34 %
    ⚽ Pen. marqué : Al Qadsiah 24 % · Al Khaleej 8 %
    🥅 Les 2 marquent 60 % · dom. marque 90 % · ext. marque 70 %
    arbitre pas encore désigné
@@ -15,28 +15,21 @@
    🥅 Les 2 marquent 61 % · dom. marque 89 % · ext. marque 72 %
    Heart of Midlothian obtient ×1.20 · Heart of Midlothian concède ×0.90 · arbitre pas encore désigné
 
-3. <b>Neom SC – Al Ahli</b>
-   Saudi Pro League · ven. 15:00
-   🎯 <b>36 %</b> · cote juste <b>2.76</b> · moy. ligue 34 %
-   ⚽ Pen. marqué : Neom SC 15 % · Al Ahli 18 %
-   🥅 Les 2 marquent 59 % · dom. marque 75 % · ext. marque 82 %
-   Al Ahli obtient ×1.12 · arbitre pas encore désigné
-
-4. <b>Al Faisaly – Al Riyadh</b>
+3. <b>Al Faisaly – Al Riyadh</b>
    Saudi Pro League · sam. 14:30
-   🎯 <b>35 %</b> · cote juste <b>2.84</b> · moy. ligue 34 %
-   ⚽ Pen. marqué : Al Faisaly 18 % · Al Riyadh 10 %
+   🎯 <b>35 %</b> · cote juste <b>2.83</b> · moy. ligue 34 %
+   ⚽ Pen. marqué : Al Faisaly 19 % · Al Riyadh 10 %
    🥅 Les 2 marquent 59 % · dom. marque 83 % · ext. marque 73 %
    arbitre pas encore désigné
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
 • <b>Heart of Midlothian</b> 25 % · cote juste 4.05 — Heart of Midlothian – Kilmarnock (sam. 16:00)
-• <b>Al Qadsiah</b> 24 % · cote juste 4.14 — Al Qadsiah – Al Khaleej (sam. 17:30)
+• <b>Al Qadsiah</b> 24 % · cote juste 4.09 — Al Qadsiah – Al Khaleej (sam. 17:30)
+• <b>Toulouse</b> 22 % · cote juste 4.47 — Toulouse – Angers (sam. 21:00)
 • <b>AS Roma</b> 21 % · cote juste 4.68 — AS Roma – Frosinone (sam. 18:00)
-• <b>Arsenal</b> 19 % · cote juste 5.27 — Arsenal – Ipswich Town (sam. 16:00)
-• <b>Al Faisaly</b> 18 % · cote juste 5.41 — Al Faisaly – Al Riyadh (sam. 14:30)
+• <b>Barcelona</b> 21 % · cote juste 4.69 — Espanyol – Barcelona (sam. 21:00)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 48 picks, penalty dans 35 % (prévu 40 %) → rentable si cote moy. > 2.82
-🔄 Collecte : 364 requêtes
+🔄 Collecte : 354 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
