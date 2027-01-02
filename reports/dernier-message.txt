@@ -1,5 +1,5 @@
-⚽ <b>Agent Penalty</b> — sam. 02/01 07:25
-66 matchs à venir analysés · 5 ≥ 35 % · base : 18236 matchs terminés
+⚽ <b>Agent Penalty</b> — sam. 02/01 15:01
+61 matchs à venir analysés · 4 ≥ 35 % · base : 18238 matchs terminés
 
 1. <b>Real Madrid – Getafe</b>
    Spanish LALIGA · dim. 16:15
@@ -31,21 +31,14 @@
    🥅 Les 2 marquent 61 % · dom. marque 89 % · ext. marque 72 %
    Heart of Midlothian obtient ×1.20 · Heart of Midlothian concède ×0.90 · arbitre pas encore désigné
 
-5. <b>Al Faisaly – Al Riyadh</b>
-   Saudi Pro League · sam. 14:30
-   🎯 <b>35 %</b> · cote juste <b>2.85</b> · moy. ligue 34 %
-   ⚽ Pen. marqué : Al Faisaly 19 % · Al Riyadh 9 %
-   🥅 Les 2 marquent 59 % · dom. marque 83 % · ext. marque 73 %
-   arbitre pas encore désigné
-
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
 • <b>Real Madrid</b> 33 % · cote juste 3.07 — Real Madrid – Getafe (dim. 16:15)
-• <b>Internazionale</b> 29 % · cote juste 3.40 — Internazionale – Sassuolo (dim. 12:30)
+• <b>Internazionale</b> 29 % · cote juste 3.41 — Internazionale – Sassuolo (dim. 12:30)
 • <b>Heart of Midlothian</b> 25 % · cote juste 4.06 — Heart of Midlothian – Kilmarnock (sam. 16:00)
 • <b>Al Qadsiah</b> 24 % · cote juste 4.12 — Al Qadsiah – Al Khaleej (sam. 17:30)
 • <b>Toulouse</b> 22 % · cote juste 4.47 — Toulouse – Angers (sam. 21:00)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
 📊 Bilan 30 j : 46 picks, penalty dans 35 % (prévu 39 %) → rentable si cote moy. > 2.88
-🔄 Collecte : 392 requêtes
+🔄 Collecte : 357 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
