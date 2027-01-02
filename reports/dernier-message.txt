@@ -1,35 +1,51 @@
-⚽ <b>Agent Penalty</b> — ven. 01/01 16:21
-49 matchs à venir analysés · 3 ≥ 35 % · base : 18204 matchs terminés
+⚽ <b>Agent Penalty</b> — sam. 02/01 07:25
+66 matchs à venir analysés · 5 ≥ 35 % · base : 18236 matchs terminés
 
-1. <b>Al Qadsiah – Al Khaleej</b>
+1. <b>Real Madrid – Getafe</b>
+   Spanish LALIGA · dim. 16:15
+   🎯 <b>41 %</b> · cote juste <b>2.46</b> · moy. ligue 26 %
+   ⚽ Pen. marqué : Real Madrid 33 % · Getafe 5 %
+   🥅 Les 2 marquent 53 % · dom. marque 91 % · ext. marque 55 %
+   Real Madrid obtient ×1.35 · Real Madrid concède ×0.85 · arbitre pas encore désigné
+   👤 Real Madrid : tireur Mbappe 6/6, obtient Mbappe (4), face à Romero qui concède (2)
+
+2. <b>Internazionale – Sassuolo</b>
+   Italian Serie A · dim. 12:30
+   🎯 <b>39 %</b> · cote juste <b>2.57</b> · moy. ligue 23 %
+   ⚽ Pen. marqué : Internazionale 29 % · Sassuolo 5 %
+   🥅 Les 2 marquent 61 % · dom. marque 95 % · ext. marque 67 %
+   Internazionale obtient ×1.42 · Sassuolo concède ×1.21 · Internazionale concède ×0.85 · arbitre pas encore désigné
+   👤 Internazionale : tireur Sucic 3/3
+
+3. <b>Al Qadsiah – Al Khaleej</b>
    Saudi Pro League · sam. 17:30
-   🎯 <b>38 %</b> · cote juste <b>2.61</b> · moy. ligue 34 %
+   🎯 <b>38 %</b> · cote juste <b>2.63</b> · moy. ligue 34 %
    ⚽ Pen. marqué : Al Qadsiah 24 % · Al Khaleej 8 %
    🥅 Les 2 marquent 60 % · dom. marque 90 % · ext. marque 70 %
    arbitre pas encore désigné
 
-2. <b>Heart of Midlothian – Kilmarnock</b>
+4. <b>Heart of Midlothian – Kilmarnock</b>
    Scottish Premiership · sam. 16:00
    🎯 <b>37 %</b> · cote juste <b>2.71</b> · moy. ligue 30 %
    ⚽ Pen. marqué : Heart of Midlothian 25 % · Kilmarnock 7 %
    🥅 Les 2 marquent 61 % · dom. marque 89 % · ext. marque 72 %
    Heart of Midlothian obtient ×1.20 · Heart of Midlothian concède ×0.90 · arbitre pas encore désigné
 
-3. <b>Al Faisaly – Al Riyadh</b>
+5. <b>Al Faisaly – Al Riyadh</b>
    Saudi Pro League · sam. 14:30
-   🎯 <b>35 %</b> · cote juste <b>2.83</b> · moy. ligue 34 %
-   ⚽ Pen. marqué : Al Faisaly 19 % · Al Riyadh 10 %
+   🎯 <b>35 %</b> · cote juste <b>2.85</b> · moy. ligue 34 %
+   ⚽ Pen. marqué : Al Faisaly 19 % · Al Riyadh 9 %
    🥅 Les 2 marquent 59 % · dom. marque 83 % · ext. marque 73 %
    arbitre pas encore désigné
 
 ⚽ <b>Équipe qui marque sur penalty</b> (meilleures chances)
-• <b>Heart of Midlothian</b> 25 % · cote juste 4.05 — Heart of Midlothian – Kilmarnock (sam. 16:00)
-• <b>Al Qadsiah</b> 24 % · cote juste 4.09 — Al Qadsiah – Al Khaleej (sam. 17:30)
+• <b>Real Madrid</b> 33 % · cote juste 3.07 — Real Madrid – Getafe (dim. 16:15)
+• <b>Internazionale</b> 29 % · cote juste 3.40 — Internazionale – Sassuolo (dim. 12:30)
+• <b>Heart of Midlothian</b> 25 % · cote juste 4.06 — Heart of Midlothian – Kilmarnock (sam. 16:00)
+• <b>Al Qadsiah</b> 24 % · cote juste 4.12 — Al Qadsiah – Al Khaleej (sam. 17:30)
 • <b>Toulouse</b> 22 % · cote juste 4.47 — Toulouse – Angers (sam. 21:00)
-• <b>AS Roma</b> 21 % · cote juste 4.68 — AS Roma – Frosinone (sam. 18:00)
-• <b>Barcelona</b> 21 % · cote juste 4.69 — Espanyol – Barcelona (sam. 21:00)
 
 💡 Ne joue que si la cote du bookmaker est <b>supérieure</b> à la cote juste.
-📊 Bilan 30 j : 48 picks, penalty dans 35 % (prévu 40 %) → rentable si cote moy. > 2.82
-🔄 Collecte : 354 requêtes
+📊 Bilan 30 j : 46 picks, penalty dans 35 % (prévu 39 %) → rentable si cote moy. > 2.88
+🔄 Collecte : 392 requêtes
 ⚠️ Au dernier backtest, le modèle ne battait pas la simple moyenne de la ligue : prudence, considère les % comme indicatifs.
